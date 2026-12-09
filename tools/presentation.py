@@ -3,7 +3,7 @@
 No file writes or plugin calls happen on import. The integrator supplies scenes,
 actors, palettes and frame metadata, then embeds these native event lists.
 """
-from common import E, V, IDS, uid, num, var, setv, mathv, inp, wait, pos, show, hide, frame, text, transition
+from common import E, V, IDS, uid, num, var, setv, mathv, inp, wait, hide, text, transition
 
 BANANA_COUNT = 12
 FAILURE_REASONS = {
@@ -22,12 +22,6 @@ def compare(name, op, value, yes, no=None):
 
 def loop_condition(condition, body):
     return E('EVENT_LOOP_WHILE', {'condition': condition}, true=body)
-
-
-def loop_frames(count, body):
-    return [setv('timer', 0), loop_condition(
-        {'type': 'lt', 'valueA': var('timer'), 'valueB': num(count)},
-        body + [mathv('timer', '{timer}+1'), wait(1)])]
 
 
 def release_gate(buttons=('a', 'b', 'start')):
@@ -99,39 +93,6 @@ def title_script():
             E('EVENT_RNG_SEED'),
             E('EVENT_SET_VALUE',{'variable':V['tower_side'],'value':{'type':'rnd','value':num(2)}}),
             setv('entry_pending', 1), setv('phase', 1), transition('intro_orbit',1)]
-
-
-def _intro_hold(frames, animate_exhaust=False):
-    body = []
-    if animate_exhaust:
-        body += [mathv('temp', '({timer}/8)%4'), E('EVENT_ACTOR_SET_FRAME',
-            {'actorId': IDS['exhaust'], 'frame': var('temp')})]
-    return loop_frames(frames, body)
-
-
-def intro_ship_script():
-    return [setv('phase', 1), hide('player'), overlay_hide(), text_settings(),
-            pos('exhaust', 72, 108), show('exhaust'), overlay(15),
-            draw('LIVE / RETURN FLIGHT\n10% LANDING RESERVE\nENTRY CAMERA')] + \
-            _intro_hold(105, True) + [hide('exhaust'), overlay_hide()] + \
-            release_gate() + [transition('flight')]
-
-
-def intro_tower_script():
-    # Retain the editable legacy scene, but omit its camera shot from play.
-    return [transition('flight')]
-
-
-def _hud_text():
-    # Spaces deliberately clear the previous value when its digit count shrinks.
-    return ('F' + value('fuel_percent') + ' V' + value('speed') + ' D' + value('drift') + '    \n'
-            'ALT' + value('altitude') + ' ARM' + value('arm_percent') + '%   \n')
-
-
-def _hud_draw():
-    return compare('mode', '==', 1,
-        [draw(_hud_text() + 'B:CLOSE START:PAUSE')],
-        [draw(_hud_text() + 'AUTO CATCH / START')])
 
 
 def hud_init():
@@ -209,6 +170,5 @@ def results():
 
 if __name__ == '__main__':
     import json
-    builders = (title_script, intro_ship_script, intro_tower_script,
-                hud_init, hud_update, pause, results)
+    builders = (title_script, hud_init, hud_update, pause, results)
     print(json.dumps({fn.__name__: fn() for fn in builders}, indent=2))

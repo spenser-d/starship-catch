@@ -77,5 +77,6 @@ flight plates. `tools/opening_design.py` shares ship geometry between opening
 poses and flight. `tools/orbital_intro.py` assembles the moving cloud bridge and
 matching live-flight sky, preserving framing through the handoff.
 
-Legacy close-up ship and tower backgrounds remain as source resources; the
-current launch uses the unskippable orbit → entry → flight sequence.
+The launch uses the unskippable orbit → entry → flight sequence. Retired
+close-up ship/tower backgrounds and unused patch sheets have been removed,
+including their generation paths.

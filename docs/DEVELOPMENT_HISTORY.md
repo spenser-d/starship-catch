@@ -100,3 +100,12 @@ and sampled scanlines stayed within the ten-object hardware limit. Verification
 and a genuine recorded view are in `artifacts/steady-tower-verification.json`
 and `artifacts/steady-tower-right.gif`. The compiled allocation uses162of164
 sprite tiles per bank, recorded in `artifacts/steady-tower-graphics-budget.json`.
+
+## Repository cleanup
+
+The cleanup removes the unreachable starter workshop and legacy ship/tower
+intro scenes, along with unused background/patch assets and their generators.
+The eight reachable scenes retain the same gameplay behavior. The rebuilt ROM,
+official browser export, and native regression observations are documented in
+[repository-cleanup-verification.json](../artifacts/repository-cleanup-verification.json).
+Earlier reports may refer to those retired source files as historical evidence.

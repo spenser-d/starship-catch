@@ -1,11 +1,11 @@
 {
   "_resourceType": "scene",
   "id": "d7fbaeb0-4b42-5038-992b-5317116731af",
-  "_index": 7,
+  "_index": 5,
   "type": "STARSHIP",
   "name": "Secured Right",
   "symbol": "scene_secured_right",
-  "x": 1680,
+  "x": 1200,
   "y": 0,
   "width": 20,
   "height": 48,

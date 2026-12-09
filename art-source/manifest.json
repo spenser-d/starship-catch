@@ -107,8 +107,7 @@
     "sprite_steel"
   ],
   "masked_source_reindex_counts": {
-    "title": 610,
-    "intro_ship": 1628
+    "title": 610
   },
   "backgrounds": {
     "flight": {
@@ -139,34 +138,6 @@
         "5": 4,
         "6": 20,
         "7": 120
-      }
-    },
-    "intro_ship": {
-      "size": [
-        160,
-        144
-      ],
-      "unique_tiles": 86,
-      "palette_tile_counts": {
-        "0": 212,
-        "1": 20,
-        "3": 48,
-        "6": 20,
-        "7": 60
-      }
-    },
-    "intro_tower": {
-      "size": [
-        160,
-        144
-      ],
-      "unique_tiles": 142,
-      "palette_tile_counts": {
-        "0": 220,
-        "1": 40,
-        "2": 20,
-        "6": 20,
-        "7": 60
       }
     },
     "secured": {
@@ -459,59 +430,6 @@
       75,
       272
     ],
-    "rear_patch_origin": [
-      40,
-      272
-    ],
-    "intro_ship_origin": [
-      64,
-      16
-    ],
-    "intro_ship_scale": 2,
-    "intro_exhaust_actor_origin": [
-      72,
-      108
-    ]
-  },
-  "rear_patches": {
-    "file": "assets/backgrounds/arms_rear_patches.png",
-    "sheet": [
-      224,
-      24
-    ],
-    "stage": [
-      56,
-      24
-    ],
-    "world_origin": [
-      40,
-      272
-    ],
-    "tile_origin": [
-      5,
-      34
-    ],
-    "unique_tiles": 21
-  },
-  "secured_patch": {
-    "file": "assets/tilesets/secured_patch.png",
-    "size": [
-      56,
-      64
-    ],
-    "world_origin": [
-      40,
-      272
-    ],
-    "tile_origin": [
-      5,
-      34
-    ],
-    "tile_region": [
-      7,
-      8
-    ],
-    "unique_tiles": 20,
-    "note": "Background-only: closed rear arm and underlying coast; no ship or foreground arm."
+    "world_ship_target_note": "Base art reference; live catches use the full receiving span"
   }
 }

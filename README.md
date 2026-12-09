@@ -71,14 +71,18 @@ explains native sprites, palettes, and source previews.
 ## Verification
 
 The current ROM and browser build identities are recorded in
-[steady-tower-verification.json](artifacts/steady-tower-verification.json).
-Native emulator checks cover both tower sides, camera scrolling, pause/resume,
-and ascent. Both reference approaches score 100% with 78 fuel units remaining.
-The [graphics budget](artifacts/steady-tower-graphics-budget.json) records
-162 of 164 available sprite tiles per bank and the playtest reports no sampled
-scanlines over the ten-object limit. Physical hardware has not been tested.
+[repository-cleanup-verification.json](artifacts/repository-cleanup-verification.json).
+The cleanup build passes project health, reference simulation, and native C
+parity checks. A native emulator playthrough verifies the continuous opening,
+Normal's 100% catch, banana celebration, results prompt, and retry. Reference
+checks cover both modes and the mirrored tower layout.
 
-Watch a [recorded gameplay demo](artifacts/steady-tower-right.gif). Earlier
-reports and clips are indexed in the [development history](docs/DEVELOPMENT_HISTORY.md).
+The active artwork and flight engine are unchanged from the prior verified
+build. Its [graphics budget](artifacts/steady-tower-graphics-budget.json) records
+162 of 164 available sprite tiles per bank. Physical hardware has not been tested.
+
+Watch a [recorded gameplay demo from the prior build](artifacts/steady-tower-right.gif).
+Earlier reports and clips are indexed in the
+[development history](docs/DEVELOPMENT_HISTORY.md).
 
 Inspired by SpaceX catch footage.

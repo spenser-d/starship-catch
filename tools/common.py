@@ -13,7 +13,7 @@ NAMES += ['entry_pending']
 NAMES += ['engine_stage','engine_count','vertical_fraction','fuel_fraction','side_fraction','main_impulse','main_paid']
 NAMES += ['tower_side']
 V = {name: str(i+1) for i,name in enumerate(NAMES)}
-IDS = {name:uid(name) for name in ['flight','title','intro_ship','intro_tower','ship','exhaust','arms','banana','ship_sprite','exhaust_sprite','arms_sprite','banana_sprite','flight_bg','title_bg','intro_ship_bg','intro_tower_bg','steel_palette','exhaust_palette','banana_palette','coast_palette']}
+IDS = {name:uid(name) for name in ['flight','title','ship','exhaust','arms','banana','ship_sprite','exhaust_sprite','arms_sprite','banana_sprite','flight_bg','title_bg','steel_palette','exhaust_palette','banana_palette','coast_palette']}
 IDS.update({name:uid(name) for name in ['secured','secured_bg','rear_tip','rear_tip_sprite']})
 IDS.update({name:uid(name) for name in ['intro_orbit','intro_orbit_bg','orbit_ship','orbit_ship_sprite']})
 IDS.update({name:uid(name) for name in ['intro_entry','intro_entry_bg','orbit_plume','orbit_plume_sprite']})

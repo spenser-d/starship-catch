@@ -1,0 +1,172 @@
+{
+  "change": "Remove unreachable starter/legacy intro scenes, unused patch assets, their source previews, and retired generator/fallback code.",
+  "scenes": {
+    "before": 11,
+    "after": 8,
+    "removed": [
+      "start",
+      "intro_ship",
+      "intro_tower"
+    ],
+    "dependencyAudit": "Strong project refresh; complete incoming-reference coverage with zero incoming scene references before deletion."
+  },
+  "assets": {
+    "before": 31,
+    "after": 25,
+    "removed": [
+      "backgrounds/workshop",
+      "backgrounds/intro_ship",
+      "backgrounds/intro_tower",
+      "backgrounds/arms_rear_patches",
+      "tilesets/arms_rear_patches",
+      "tilesets/secured_patch"
+    ],
+    "dependencyAudit": "Complete incoming-reference coverage with zero incoming references after scene removal.",
+    "preserved": "Default player sprite and font remain referenced by settings."
+  },
+  "sourceChecks": {
+    "projectHealth": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "regeneration": "build_art.py and assemble.py passed; retired resources stay absent.",
+    "liveArt": "All retained runtime artwork is byte-identical to the previous commit.",
+    "liveScenes": "Same event semantics, resource IDs, actor placement, and stable variable registry; generated event IDs and editor scene order changed.",
+    "flightEngine": "Unchanged.",
+    "referenceSimulation": "Passed Normal, Hard, and mirrored Hard: 548 updates, score1000, fuel78.",
+    "nativeCParity": "Passed, including 2000 varied states."
+  },
+  "nativeBuild": {
+    "path": "build/rom/starship-catch.gb",
+    "sha256": "8d73af97de4493ac931a9d26cef8a35e398efabfa11d7411f352a1212f5f06cc",
+    "sizeBytes": 262144,
+    "valid": true,
+    "identity": {
+      "romSha256": "8d73af97de4493ac931a9d26cef8a35e398efabfa11d7411f352a1212f5f06cc",
+      "projectRevision": "eeedceeef8d33c8865daaefb1f5ac787b0f835d1ff645791712a8abbba60455a",
+      "sourceFingerprint": "121c26ec0dcf8274c875a82874ffbea4519ed59205c6978fda95a137c3e7650a",
+      "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+      "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+    }
+  },
+  "webBuild": {
+    "path": "build/web",
+    "sourceRevision": "0f579500eadab390b1b63ddeaaf5ed34e95ea4894238b7debdfd9270ff65c0bf",
+    "rom": {
+      "path": "rom/starship-catch.gbc",
+      "sha256": "f3bf5dfe67e7efda787f3256f2cf9706580a981359fce29728b26458002535d2",
+      "sizeBytes": 262144
+    },
+    "inventorySha256": "95b2846d083ff8c7845f36395e366e8df43988b5aad33e82fa495665166ff7ad"
+  },
+  "nativePlaytest": {
+    "runtime": "PyBoy 2.7.0",
+    "romSha256": "8d73af97de4493ac931a9d26cef8a35e398efabfa11d7411f352a1212f5f06cc",
+    "mode": "Normal",
+    "towerSide": "left",
+    "opening": "Observed orbit, entry, continuous flight handoff.",
+    "handoffFrame": 579,
+    "catch": {
+      "frame": 1197,
+      "updates": 548,
+      "values": {
+        "phase": 3,
+        "entry_pending": 0,
+        "mode": 0,
+        "tower_side": 0,
+        "tick": 20,
+        "timer": 48,
+        "fuel": 78,
+        "score": 1000,
+        "x": 964,
+        "y": 7424,
+        "arms": 24,
+        "outcome": 1
+      },
+      "samples": [
+        {
+          "frame": 700,
+          "updates": 107,
+          "values": {
+            "phase": 2,
+            "entry_pending": 0,
+            "mode": 0,
+            "tower_side": 0,
+            "tick": 11,
+            "timer": 48,
+            "fuel": 171,
+            "score": 0,
+            "x": 1020,
+            "y": 1917,
+            "arms": 0,
+            "outcome": 0
+          }
+        },
+        {
+          "frame": 1031,
+          "updates": 401,
+          "values": {
+            "phase": 2,
+            "entry_pending": 0,
+            "mode": 0,
+            "tower_side": 0,
+            "tick": 17,
+            "timer": 48,
+            "fuel": 169,
+            "score": 0,
+            "x": 964,
+            "y": 6621,
+            "arms": 12,
+            "outcome": 0
+          }
+        },
+        {
+          "frame": 1197,
+          "updates": 548,
+          "values": {
+            "phase": 3,
+            "entry_pending": 0,
+            "mode": 0,
+            "tower_side": 0,
+            "tick": 20,
+            "timer": 48,
+            "fuel": 78,
+            "score": 1000,
+            "x": 964,
+            "y": 7424,
+            "arms": 24,
+            "outcome": 1
+          }
+        }
+      ]
+    },
+    "celebration": "Observed banana burst and A: RESULTS after settling.",
+    "results": {
+      "frame": 1568,
+      "values": {
+        "phase": 5,
+        "score": 1000,
+        "best_normal": 1000,
+        "fuel": 78,
+        "tower_side": 0
+      }
+    },
+    "retry": {
+      "frame": 1645,
+      "values": {
+        "phase": 2,
+        "entry_pending": 0,
+        "score": 0,
+        "best_normal": 1000,
+        "fuel": 180,
+        "tower_side": 0
+      }
+    },
+    "recording": "New recording unavailable because retained recording quota was reached; existing recordings preserved. Checks used live emulator frames and source observations."
+  },
+  "browserPreview": {
+    "updated": false,
+    "reason": "Browser recording close acknowledgement is UNKNOWN; existing owner/state preserved. Official web export compiled successfully."
+  },
+  "physicalHardwareTested": false
+}

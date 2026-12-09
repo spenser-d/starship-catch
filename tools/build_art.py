@@ -200,29 +200,6 @@ def flight(stage=0,complete=False):
     for y in range(0,boundary,144):out.blit(crop(native,0,0,160,min(144,boundary-y)),0,y)
     return out
 
-def intro_ship():
-    out=Canvas(160,144,SRC[2])
-    clouds(out,[(-8,32,28),(103,48,30),(-8,80,28),(103,96,30)])
-    # A cropped close shot, with the long ship filling most of the frame.
-    out.blit(ship(-1).scale(2),64,16)
-    out.rect(0,126,160,18,SRC[1]); out.rect(0,126,160,1,SRC[3])
-    for x in range(0,160,19): out.rect(x,134,5,1,SRC[2])
-    # Broadcast safe areas, camera framing brackets, and clean telemetry.
-    out.rect(0,0,160,13,SRC[0]); label(out,'SHIP CAM / 01',6,4)
-    out.rect(0,137,160,7,SRC[0]); label(out,'DESCENT / LIVE',6,138)
-    for x,sign in [(48,1),(109,-1)]:
-        out.line(x,25,x+sign*6,25,SRC[1]); out.line(x,25,x,32,SRC[1])
-        out.line(x,115,x+sign*6,115,SRC[1]); out.line(x,108,x,115,SRC[1])
-    return out
-
-def intro_tower():
-    out=base.background()
-    out.blit(arms(0,False),43,32); out.blit(arms(0,True),43,32)
-    out.rect(0,0,160,13,SRC[0]); label(out,'STARBASE / LIVE',6,4)
-    # The usable chopstick span is intentionally free of a single-point marker.
-    out.rect(0,135,160,9,SRC[0]); label(out,'CATCH ARMS READY',6,137)
-    return out
-
 def title():
     out=base.background()
     out.blit(arms(0,False),43,32)
@@ -316,12 +293,10 @@ def build():
     previous=ROOT/'art-source/previews/art-board.png'
     before=ROOT/'art-source/previews/before-gray-art-board.png'
     if previous.exists() and not before.exists(): before.write_bytes(previous.read_bytes())
-    backgrounds={'flight':flight(),'title':title(),'intro_ship':intro_ship(),'intro_tower':intro_tower()}
+    backgrounds={'flight':flight(),'title':title()}
     reindex_changes={}
     backgrounds['title'],reindex_changes['title']=reindex_baked_background(
         backgrounds['title'],'title',[(ship(),96,45),(base.flame(0),96,91)])
-    backgrounds['intro_ship'],reindex_changes['intro_ship']=reindex_baked_background(
-        backgrounds['intro_ship'],'intro_ship',[(ship(-1).scale(2),64,16)])
     sprites={'ship':(base.horizontal(ship_frames()),16,48),
              'exhaust':(base.horizontal(exhaust_frames()),16,32),
              'arms':(base.horizontal([arms(t,True) for t in range(4)]),48,24),
@@ -334,9 +309,7 @@ def build():
             'anchors':{'ship_pivot':[8,24],'ship_catch_lugs':[[3,13],[12,13]],
                        'exhaust_origin':[0,46],'world_ship_target':[72,272],
                        'world_arms_origin':[43,272],'world_rear_tip_origin':[75,272],
-                       'rear_patch_origin':[40,272],
-                       'intro_ship_origin':[64,16],'intro_ship_scale':2,
-                       'intro_exhaust_actor_origin':[72,108]}}
+                       'world_ship_target_note':'Base art reference; live catches use the full receiving span'}}
     for name,im in backgrounds.items():
         assert set(im.p)<=set(SRC),name
         im.save('assets/backgrounds/'+name+'.png')
@@ -393,27 +366,6 @@ def build():
             contact.blit(display(frames[group*5+pose],True),10+pose*36,group*56+7)
     contact.save('art-source/previews/ship-rcs-contact-native.png')
     contact.scale(3).save('art-source/previews/ship-rcs-contact-3x.png')
-    arms_contact=Canvas(328,312,base.DARK)
-    for stage,caption in enumerate(['OPEN','CLOSING 1','CLOSING 2','CLOSED']):
-        x=(stage%2)*168;y=(stage//2)*156
-        glyph=Canvas(160,5);base.text(glyph,caption,0,0,base.CREAM)
-        arms_contact.blit(glyph,x,y+2)
-        scene=display_bg(base.background(),'intro_tower')
-        scene.blit(display(arms(stage,False),True),43,32)
-        scene.blit(display(ship_idle_ports(),True),72,32)
-        scene.blit(display(arms(stage,True),True),43,32)
-        arms_contact.blit(scene,x,y+12)
-    arms_contact.save('art-source/previews/arms-sweep-contact-native.png')
-    arms_contact.scale(3).save('art-source/previews/arms-sweep-contact-3x.png')
-    # Four tile-aligned opaque patches, including underlying scene pixels.
-    patches=[crop(flight(stage,complete=True),40,272,56,24) for stage in range(4)]
-    patchsheet=base.horizontal(patches)
-    patchsheet.save('assets/backgrounds/arms_rear_patches.png')
-    patchsheet.save('assets/tilesets/arms_rear_patches.png')
-    for stage,patch in enumerate(patches): patch.save('art-source/rear-patch-'+str(stage)+'.png')
-    report['rear_patches']={'file':'assets/backgrounds/arms_rear_patches.png',
-          'sheet':[224,24],'stage':[56,24],'world_origin':[40,272],
-          'tile_origin':[5,34],'unique_tiles':tile_count(patchsheet)}
     # Retain the old authored composition as a source reference. The runtime
     # secured scene now keeps the caught ship at its actual horizontal position.
     old_secured=ROOT/'assets/backgrounds/secured.png'
@@ -435,16 +387,10 @@ def build():
         'layers':['coast and tower','closed rear arm'],
         'runtime_layers_required':['ship actor at actual catch x','foreground closed arm actor'],
         'note':'No baked ship or foreground arm; legacy world_ship_target is an art reference, not a required landing point.'}
-    secured_patch=crop(secured,40,272,56,64)
-    secured_patch.save('assets/tilesets/secured_patch.png')
-    crop(secured_display,40,272,56,64).scale(4).save('art-source/previews/secured-patch-4x.png')
-    report['secured_patch']={'file':'assets/tilesets/secured_patch.png',
-          'size':[56,64],'world_origin':[40,272],'tile_origin':[5,34],
-          'tile_region':[7,8],'unique_tiles':tile_count(secured_patch),
-          'note':'Background-only: closed rear arm and underlying coast; no ship or foreground arm.'}
     board=Canvas(496,352,base.DARK)
-    for i,name in enumerate(['title','intro_ship','intro_tower']):
-        board.blit(display_bg(backgrounds[name],name),i*168,8)
+    board.blit(display_bg(backgrounds['title'],'title'),0,8)
+    board.blit(crop(display_bg(backgrounds['flight'],'flight'),0,240+TOWER_OFFSET,160,144),168,8)
+    board.blit(crop(secured_display,0,240,160,144),336,8)
     final=copy(secured_display)
     final.blit(display(ship_idle_ports(),True),60,272)
     final.blit(display(arms(3),True),43,272)

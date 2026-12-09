@@ -1,11 +1,11 @@
 {
   "_resourceType": "scene",
   "id": "de9bd1a2-93fc-5369-8b2f-f531a6a9bc7d",
-  "_index": 6,
+  "_index": 4,
   "type": "STARSHIP",
   "name": "Flight Right",
   "symbol": "scene_flight_right",
-  "x": 1440,
+  "x": 960,
   "y": 0,
   "width": 20,
   "height": 72,

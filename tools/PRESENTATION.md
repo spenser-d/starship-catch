@@ -12,9 +12,6 @@ the unskippable orbital animation and entry bridge. Phase 8 runs moving entry in
 the flight scene, then hands control to phase 2 without a second confirmation.
 Held launch input is consumed before thrust or pause can activate.
 
-The legacy `intro_ship_script()` and `intro_tower_script()` builders are retained
-for their existing resources, but they are not part of the launch sequence.
-
 ## HUD and pause
 
 `hud_init()` requests native HUD initialization. Drawing occurs in
@@ -37,7 +34,7 @@ After settling or celebration, a fresh A press at the secured prompt opens the
 CAUGHT / BEST screen. Held landing thrust cannot acknowledge both screens.
 Results then offer retry or main menu. Session bests are separate for each mode.
 
-See the [current verification report](../artifacts/steady-tower-verification.json)
+See the [current verification report](../artifacts/repository-cleanup-verification.json)
 and [development history](../docs/DEVELOPMENT_HISTORY.md) for build-specific
 native emulator evidence. Source-level checks do not establish rendered timing
 or hardware behavior.

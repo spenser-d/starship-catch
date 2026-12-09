@@ -1,11 +1,11 @@
 {
   "_resourceType": "scene",
   "id": "44f5a955-9a1d-5c40-bcf6-5635ea8b2328",
-  "_index": 9,
+  "_index": 7,
   "type": "TOPDOWN",
   "name": "Intro Entry Right",
   "symbol": "scene_intro_entry_right",
-  "x": 2160,
+  "x": 1680,
   "y": 0,
   "width": 20,
   "height": 50,
@@ -35,7 +35,7 @@
   "autoFadeSpeed": 0,
   "script": [
     {
-      "id": "a66b3cbe-9116-581c-b153-f18798de3e73",
+      "id": "2256b99a-9110-5cd9-a8d9-f85a98d9c8d0",
       "command": "EVENT_PALETTE_SET_BACKGROUND",
       "args": {
         "palette0": "6fbaaf9c-1522-56d3-b3e9-b4865c4abc35",
@@ -49,7 +49,7 @@
       }
     },
     {
-      "id": "78f00485-fb70-5bcd-ac21-7317a99ad02d",
+      "id": "8260ee0d-2721-566f-8257-77795c358a90",
       "command": "EVENT_SET_VALUE",
       "args": {
         "variable": "2",
@@ -60,12 +60,12 @@
       }
     },
     {
-      "id": "2af0c137-68f1-50a1-8665-7be865e38a66",
+      "id": "169760dd-343c-550b-9218-3e437840d68e",
       "command": "EVENT_OVERLAY_HIDE",
       "args": {}
     },
     {
-      "id": "5f58faf7-5286-5a62-8a15-4cfe07c992a5",
+      "id": "a2fc50a1-5dca-5ff2-ace4-09d663060f4a",
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
@@ -73,7 +73,7 @@
       }
     },
     {
-      "id": "41be26f5-329d-598e-b43a-2d811f072f8f",
+      "id": "bb1da84f-ce1d-5f1f-a2f7-bc9d32c4c772",
       "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
       "args": {
         "actorId": "player",
@@ -81,17 +81,373 @@
       }
     },
     {
-      "id": "efc656d1-8a49-55bf-956c-0403a4bf6dbd",
+      "id": "53bd9985-4188-56a6-a914-7a7182c5b29d",
       "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
       "args": {
         "actorId": "player"
       }
     },
     {
-      "id": "9611aad3-6a6a-56c6-97e4-bbcfb3c2107a",
+      "id": "6f4d6a11-65ba-537e-bfe5-4e08c77f6fa5",
       "command": "EVENT_ACTOR_SHOW",
       "args": {
         "actorId": "player"
+      }
+    },
+    {
+      "id": "2a5c61a8-2a8e-5663-a907-aee841e59670",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "13",
+        "value": {
+          "type": "number",
+          "value": 72
+        }
+      }
+    },
+    {
+      "id": "afb65499-2c9e-5fc7-bd2f-ffa512adaf02",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "70c61a16-1541-5c2c-947a-0858326e1e3a",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 40
+              }
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "7ff243cd-6404-555d-9068-63f7c2bd0896",
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "player",
+        "x": {
+          "type": "variable",
+          "value": "13"
+        },
+        "y": {
+          "type": "number",
+          "value": 19
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "7429feaf-d2b0-529a-b6c6-0ed32e82155e",
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "player",
+        "frame": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "9269818a-574c-54df-b53a-9c669345b6e6",
+      "command": "EVENT_CAMERA_SET_POSITION",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "b5216b58-22f1-5e75-a80f-d66c85d19fe4",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "ff3ada8f-bac1-5915-857f-057fc4d569ab",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "13",
+        "value": {
+          "type": "number",
+          "value": 72
+        }
+      }
+    },
+    {
+      "id": "b02479bb-27c8-564d-8d7f-881719573d2b",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "93ed34de-105f-5b4a-a93a-22f0bc978f84",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 40
+              }
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "6ae772d0-a3ae-5d0d-a477-718ffc4e082a",
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "player",
+        "x": {
+          "type": "variable",
+          "value": "13"
+        },
+        "y": {
+          "type": "number",
+          "value": 21
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "ec39dbbf-e35c-5eb4-a8d1-4fe1b3f5b8ef",
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "player",
+        "frame": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "f789e7b2-0986-57d5-84d6-2c5124e99ea5",
+      "command": "EVENT_CAMERA_SET_POSITION",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 2
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "faf53ad3-7d68-5bfa-99eb-d4a69f46709a",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "e226d571-7e31-5035-9aed-a7630f833926",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "13",
+        "value": {
+          "type": "number",
+          "value": 72
+        }
+      }
+    },
+    {
+      "id": "0b2ca6ca-55b3-599f-a0b7-a869568d3bfe",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "933b9458-7b60-5203-bc35-cd9314db5be4",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 40
+              }
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "7782c162-e0bf-51f0-99cd-a60fcb8ce996",
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "player",
+        "x": {
+          "type": "variable",
+          "value": "13"
+        },
+        "y": {
+          "type": "number",
+          "value": 22
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "540f84b9-57fd-58e1-adbd-c7148ae33e08",
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "player",
+        "frame": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "65ef9095-6412-532f-bde1-298a3f55bf47",
+      "command": "EVENT_CAMERA_SET_POSITION",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 3
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "e7bdffbd-2de5-52ed-82a9-cf1337c06a8f",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "78f00485-fb70-5bcd-ac21-7317a99ad02d",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "13",
+        "value": {
+          "type": "number",
+          "value": 72
+        }
+      }
+    },
+    {
+      "id": "5f58faf7-5286-5a62-8a15-4cfe07c992a5",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "2af0c137-68f1-50a1-8665-7be865e38a66",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 40
+              }
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "41be26f5-329d-598e-b43a-2d811f072f8f",
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "player",
+        "x": {
+          "type": "variable",
+          "value": "13"
+        },
+        "y": {
+          "type": "number",
+          "value": 24
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "efc656d1-8a49-55bf-956c-0403a4bf6dbd",
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "player",
+        "frame": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "9611aad3-6a6a-56c6-97e4-bbcfb3c2107a",
+      "command": "EVENT_CAMERA_SET_POSITION",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 5
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "a66b3cbe-9116-581c-b153-f18798de3e73",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 1
+        }
       }
     },
     {
@@ -101,7 +457,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 72
+          "value": 73
         }
       }
     },
@@ -122,7 +478,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 40
+                "value": 39
               }
             }
           }
@@ -141,7 +497,7 @@
         },
         "y": {
           "type": "number",
-          "value": 19
+          "value": 25
         },
         "units": "pixels"
       }
@@ -167,7 +523,7 @@
         },
         "y": {
           "type": "number",
-          "value": 0
+          "value": 6
         },
         "units": "pixels"
       }
@@ -190,7 +546,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 72
+          "value": 73
         }
       }
     },
@@ -211,7 +567,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 40
+                "value": 39
               }
             }
           }
@@ -230,7 +586,7 @@
         },
         "y": {
           "type": "number",
-          "value": 21
+          "value": 27
         },
         "units": "pixels"
       }
@@ -256,7 +612,7 @@
         },
         "y": {
           "type": "number",
-          "value": 2
+          "value": 8
         },
         "units": "pixels"
       }
@@ -279,7 +635,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 72
+          "value": 73
         }
       }
     },
@@ -300,7 +656,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 40
+                "value": 39
               }
             }
           }
@@ -319,7 +675,7 @@
         },
         "y": {
           "type": "number",
-          "value": 22
+          "value": 28
         },
         "units": "pixels"
       }
@@ -345,7 +701,7 @@
         },
         "y": {
           "type": "number",
-          "value": 3
+          "value": 9
         },
         "units": "pixels"
       }
@@ -368,7 +724,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 72
+          "value": 73
         }
       }
     },
@@ -389,7 +745,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 40
+                "value": 39
               }
             }
           }
@@ -408,7 +764,7 @@
         },
         "y": {
           "type": "number",
-          "value": 24
+          "value": 30
         },
         "units": "pixels"
       }
@@ -434,7 +790,7 @@
         },
         "y": {
           "type": "number",
-          "value": 5
+          "value": 11
         },
         "units": "pixels"
       }
@@ -497,7 +853,7 @@
         },
         "y": {
           "type": "number",
-          "value": 25
+          "value": 31
         },
         "units": "pixels"
       }
@@ -523,7 +879,7 @@
         },
         "y": {
           "type": "number",
-          "value": 6
+          "value": 12
         },
         "units": "pixels"
       }
@@ -586,7 +942,7 @@
         },
         "y": {
           "type": "number",
-          "value": 27
+          "value": 33
         },
         "units": "pixels"
       }
@@ -612,7 +968,7 @@
         },
         "y": {
           "type": "number",
-          "value": 8
+          "value": 14
         },
         "units": "pixels"
       }
@@ -675,7 +1031,7 @@
         },
         "y": {
           "type": "number",
-          "value": 28
+          "value": 34
         },
         "units": "pixels"
       }
@@ -701,7 +1057,7 @@
         },
         "y": {
           "type": "number",
-          "value": 9
+          "value": 15
         },
         "units": "pixels"
       }
@@ -764,7 +1120,7 @@
         },
         "y": {
           "type": "number",
-          "value": 30
+          "value": 36
         },
         "units": "pixels"
       }
@@ -790,7 +1146,7 @@
         },
         "y": {
           "type": "number",
-          "value": 11
+          "value": 17
         },
         "units": "pixels"
       }
@@ -813,7 +1169,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 73
+          "value": 74
         }
       }
     },
@@ -834,7 +1190,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 39
+                "value": 38
               }
             }
           }
@@ -853,7 +1209,7 @@
         },
         "y": {
           "type": "number",
-          "value": 31
+          "value": 37
         },
         "units": "pixels"
       }
@@ -879,7 +1235,7 @@
         },
         "y": {
           "type": "number",
-          "value": 12
+          "value": 18
         },
         "units": "pixels"
       }
@@ -902,7 +1258,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 73
+          "value": 74
         }
       }
     },
@@ -923,7 +1279,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 39
+                "value": 38
               }
             }
           }
@@ -942,7 +1298,7 @@
         },
         "y": {
           "type": "number",
-          "value": 33
+          "value": 39
         },
         "units": "pixels"
       }
@@ -968,7 +1324,7 @@
         },
         "y": {
           "type": "number",
-          "value": 14
+          "value": 20
         },
         "units": "pixels"
       }
@@ -991,7 +1347,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 73
+          "value": 74
         }
       }
     },
@@ -1012,7 +1368,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 39
+                "value": 38
               }
             }
           }
@@ -1031,7 +1387,7 @@
         },
         "y": {
           "type": "number",
-          "value": 34
+          "value": 40
         },
         "units": "pixels"
       }
@@ -1057,7 +1413,7 @@
         },
         "y": {
           "type": "number",
-          "value": 15
+          "value": 21
         },
         "units": "pixels"
       }
@@ -1080,7 +1436,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 73
+          "value": 74
         }
       }
     },
@@ -1101,7 +1457,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 39
+                "value": 38
               }
             }
           }
@@ -1120,7 +1476,7 @@
         },
         "y": {
           "type": "number",
-          "value": 36
+          "value": 42
         },
         "units": "pixels"
       }
@@ -1146,7 +1502,7 @@
         },
         "y": {
           "type": "number",
-          "value": 17
+          "value": 23
         },
         "units": "pixels"
       }
@@ -1209,7 +1565,7 @@
         },
         "y": {
           "type": "number",
-          "value": 37
+          "value": 43
         },
         "units": "pixels"
       }
@@ -1235,7 +1591,7 @@
         },
         "y": {
           "type": "number",
-          "value": 18
+          "value": 24
         },
         "units": "pixels"
       }
@@ -1298,7 +1654,7 @@
         },
         "y": {
           "type": "number",
-          "value": 39
+          "value": 45
         },
         "units": "pixels"
       }
@@ -1310,7 +1666,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -1324,7 +1680,7 @@
         },
         "y": {
           "type": "number",
-          "value": 20
+          "value": 26
         },
         "units": "pixels"
       }
@@ -1387,7 +1743,7 @@
         },
         "y": {
           "type": "number",
-          "value": 40
+          "value": 46
         },
         "units": "pixels"
       }
@@ -1399,7 +1755,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -1413,7 +1769,7 @@
         },
         "y": {
           "type": "number",
-          "value": 21
+          "value": 27
         },
         "units": "pixels"
       }
@@ -1476,7 +1832,7 @@
         },
         "y": {
           "type": "number",
-          "value": 42
+          "value": 48
         },
         "units": "pixels"
       }
@@ -1488,7 +1844,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -1502,7 +1858,7 @@
         },
         "y": {
           "type": "number",
-          "value": 23
+          "value": 29
         },
         "units": "pixels"
       }
@@ -1525,7 +1881,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 74
+          "value": 75
         }
       }
     },
@@ -1546,7 +1902,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 38
+                "value": 37
               }
             }
           }
@@ -1565,7 +1921,7 @@
         },
         "y": {
           "type": "number",
-          "value": 43
+          "value": 49
         },
         "units": "pixels"
       }
@@ -1577,7 +1933,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -1591,7 +1947,7 @@
         },
         "y": {
           "type": "number",
-          "value": 24
+          "value": 30
         },
         "units": "pixels"
       }
@@ -1614,7 +1970,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 74
+          "value": 75
         }
       }
     },
@@ -1635,7 +1991,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 38
+                "value": 37
               }
             }
           }
@@ -1654,7 +2010,7 @@
         },
         "y": {
           "type": "number",
-          "value": 45
+          "value": 51
         },
         "units": "pixels"
       }
@@ -1680,7 +2036,7 @@
         },
         "y": {
           "type": "number",
-          "value": 26
+          "value": 32
         },
         "units": "pixels"
       }
@@ -1703,7 +2059,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 74
+          "value": 75
         }
       }
     },
@@ -1724,7 +2080,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 38
+                "value": 37
               }
             }
           }
@@ -1743,7 +2099,7 @@
         },
         "y": {
           "type": "number",
-          "value": 46
+          "value": 52
         },
         "units": "pixels"
       }
@@ -1769,7 +2125,7 @@
         },
         "y": {
           "type": "number",
-          "value": 27
+          "value": 33
         },
         "units": "pixels"
       }
@@ -1792,7 +2148,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 74
+          "value": 75
         }
       }
     },
@@ -1813,7 +2169,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 38
+                "value": 37
               }
             }
           }
@@ -1832,7 +2188,7 @@
         },
         "y": {
           "type": "number",
-          "value": 48
+          "value": 54
         },
         "units": "pixels"
       }
@@ -1858,7 +2214,7 @@
         },
         "y": {
           "type": "number",
-          "value": 29
+          "value": 35
         },
         "units": "pixels"
       }
@@ -1921,7 +2277,7 @@
         },
         "y": {
           "type": "number",
-          "value": 49
+          "value": 55
         },
         "units": "pixels"
       }
@@ -1947,7 +2303,7 @@
         },
         "y": {
           "type": "number",
-          "value": 30
+          "value": 36
         },
         "units": "pixels"
       }
@@ -2010,7 +2366,7 @@
         },
         "y": {
           "type": "number",
-          "value": 51
+          "value": 57
         },
         "units": "pixels"
       }
@@ -2036,7 +2392,7 @@
         },
         "y": {
           "type": "number",
-          "value": 32
+          "value": 38
         },
         "units": "pixels"
       }
@@ -2099,7 +2455,7 @@
         },
         "y": {
           "type": "number",
-          "value": 52
+          "value": 58
         },
         "units": "pixels"
       }
@@ -2125,7 +2481,7 @@
         },
         "y": {
           "type": "number",
-          "value": 33
+          "value": 39
         },
         "units": "pixels"
       }
@@ -2188,7 +2544,7 @@
         },
         "y": {
           "type": "number",
-          "value": 54
+          "value": 60
         },
         "units": "pixels"
       }
@@ -2214,7 +2570,7 @@
         },
         "y": {
           "type": "number",
-          "value": 35
+          "value": 41
         },
         "units": "pixels"
       }
@@ -2237,7 +2593,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 75
+          "value": 76
         }
       }
     },
@@ -2258,7 +2614,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 37
+                "value": 36
               }
             }
           }
@@ -2277,7 +2633,7 @@
         },
         "y": {
           "type": "number",
-          "value": 55
+          "value": 61
         },
         "units": "pixels"
       }
@@ -2303,7 +2659,7 @@
         },
         "y": {
           "type": "number",
-          "value": 36
+          "value": 42
         },
         "units": "pixels"
       }
@@ -2326,7 +2682,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 75
+          "value": 76
         }
       }
     },
@@ -2347,7 +2703,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 37
+                "value": 36
               }
             }
           }
@@ -2366,7 +2722,7 @@
         },
         "y": {
           "type": "number",
-          "value": 57
+          "value": 63
         },
         "units": "pixels"
       }
@@ -2392,7 +2748,7 @@
         },
         "y": {
           "type": "number",
-          "value": 38
+          "value": 44
         },
         "units": "pixels"
       }
@@ -2415,7 +2771,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 75
+          "value": 76
         }
       }
     },
@@ -2436,7 +2792,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 37
+                "value": 36
               }
             }
           }
@@ -2455,7 +2811,7 @@
         },
         "y": {
           "type": "number",
-          "value": 58
+          "value": 64
         },
         "units": "pixels"
       }
@@ -2481,7 +2837,7 @@
         },
         "y": {
           "type": "number",
-          "value": 39
+          "value": 45
         },
         "units": "pixels"
       }
@@ -2504,7 +2860,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 75
+          "value": 76
         }
       }
     },
@@ -2525,7 +2881,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 37
+                "value": 36
               }
             }
           }
@@ -2544,7 +2900,7 @@
         },
         "y": {
           "type": "number",
-          "value": 60
+          "value": 66
         },
         "units": "pixels"
       }
@@ -2570,7 +2926,7 @@
         },
         "y": {
           "type": "number",
-          "value": 41
+          "value": 47
         },
         "units": "pixels"
       }
@@ -2633,7 +2989,7 @@
         },
         "y": {
           "type": "number",
-          "value": 61
+          "value": 66
         },
         "units": "pixels"
       }
@@ -2659,7 +3015,7 @@
         },
         "y": {
           "type": "number",
-          "value": 42
+          "value": 48
         },
         "units": "pixels"
       }
@@ -2722,7 +3078,7 @@
         },
         "y": {
           "type": "number",
-          "value": 63
+          "value": 68
         },
         "units": "pixels"
       }
@@ -2748,7 +3104,7 @@
         },
         "y": {
           "type": "number",
-          "value": 44
+          "value": 50
         },
         "units": "pixels"
       }
@@ -2811,7 +3167,7 @@
         },
         "y": {
           "type": "number",
-          "value": 64
+          "value": 69
         },
         "units": "pixels"
       }
@@ -2837,7 +3193,7 @@
         },
         "y": {
           "type": "number",
-          "value": 45
+          "value": 51
         },
         "units": "pixels"
       }
@@ -2900,7 +3256,7 @@
         },
         "y": {
           "type": "number",
-          "value": 66
+          "value": 71
         },
         "units": "pixels"
       }
@@ -2926,7 +3282,7 @@
         },
         "y": {
           "type": "number",
-          "value": 47
+          "value": 53
         },
         "units": "pixels"
       }
@@ -2949,7 +3305,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 76
+          "value": 77
         }
       }
     },
@@ -2970,7 +3326,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 36
+                "value": 35
               }
             }
           }
@@ -2989,7 +3345,7 @@
         },
         "y": {
           "type": "number",
-          "value": 66
+          "value": 72
         },
         "units": "pixels"
       }
@@ -3015,7 +3371,7 @@
         },
         "y": {
           "type": "number",
-          "value": 48
+          "value": 54
         },
         "units": "pixels"
       }
@@ -3038,7 +3394,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 76
+          "value": 77
         }
       }
     },
@@ -3059,7 +3415,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 36
+                "value": 35
               }
             }
           }
@@ -3078,7 +3434,7 @@
         },
         "y": {
           "type": "number",
-          "value": 68
+          "value": 74
         },
         "units": "pixels"
       }
@@ -3104,7 +3460,7 @@
         },
         "y": {
           "type": "number",
-          "value": 50
+          "value": 56
         },
         "units": "pixels"
       }
@@ -3127,7 +3483,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 76
+          "value": 77
         }
       }
     },
@@ -3148,7 +3504,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 36
+                "value": 35
               }
             }
           }
@@ -3167,7 +3523,7 @@
         },
         "y": {
           "type": "number",
-          "value": 69
+          "value": 75
         },
         "units": "pixels"
       }
@@ -3193,7 +3549,7 @@
         },
         "y": {
           "type": "number",
-          "value": 51
+          "value": 57
         },
         "units": "pixels"
       }
@@ -3216,7 +3572,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 76
+          "value": 77
         }
       }
     },
@@ -3237,7 +3593,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 36
+                "value": 35
               }
             }
           }
@@ -3256,7 +3612,7 @@
         },
         "y": {
           "type": "number",
-          "value": 71
+          "value": 77
         },
         "units": "pixels"
       }
@@ -3282,7 +3638,7 @@
         },
         "y": {
           "type": "number",
-          "value": 53
+          "value": 59
         },
         "units": "pixels"
       }
@@ -3345,7 +3701,7 @@
         },
         "y": {
           "type": "number",
-          "value": 72
+          "value": 78
         },
         "units": "pixels"
       }
@@ -3371,7 +3727,7 @@
         },
         "y": {
           "type": "number",
-          "value": 54
+          "value": 60
         },
         "units": "pixels"
       }
@@ -3434,7 +3790,7 @@
         },
         "y": {
           "type": "number",
-          "value": 74
+          "value": 80
         },
         "units": "pixels"
       }
@@ -3460,7 +3816,7 @@
         },
         "y": {
           "type": "number",
-          "value": 56
+          "value": 62
         },
         "units": "pixels"
       }
@@ -3523,7 +3879,7 @@
         },
         "y": {
           "type": "number",
-          "value": 75
+          "value": 81
         },
         "units": "pixels"
       }
@@ -3549,7 +3905,7 @@
         },
         "y": {
           "type": "number",
-          "value": 57
+          "value": 63
         },
         "units": "pixels"
       }
@@ -3612,7 +3968,7 @@
         },
         "y": {
           "type": "number",
-          "value": 77
+          "value": 83
         },
         "units": "pixels"
       }
@@ -3638,7 +3994,7 @@
         },
         "y": {
           "type": "number",
-          "value": 59
+          "value": 65
         },
         "units": "pixels"
       }
@@ -3661,7 +4017,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 77
+          "value": 78
         }
       }
     },
@@ -3682,7 +4038,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 35
+                "value": 34
               }
             }
           }
@@ -3701,7 +4057,7 @@
         },
         "y": {
           "type": "number",
-          "value": 78
+          "value": 84
         },
         "units": "pixels"
       }
@@ -3727,7 +4083,7 @@
         },
         "y": {
           "type": "number",
-          "value": 60
+          "value": 66
         },
         "units": "pixels"
       }
@@ -3750,7 +4106,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 77
+          "value": 78
         }
       }
     },
@@ -3771,7 +4127,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 35
+                "value": 34
               }
             }
           }
@@ -3790,7 +4146,7 @@
         },
         "y": {
           "type": "number",
-          "value": 80
+          "value": 86
         },
         "units": "pixels"
       }
@@ -3816,7 +4172,7 @@
         },
         "y": {
           "type": "number",
-          "value": 62
+          "value": 68
         },
         "units": "pixels"
       }
@@ -3839,7 +4195,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 77
+          "value": 78
         }
       }
     },
@@ -3860,7 +4216,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 35
+                "value": 34
               }
             }
           }
@@ -3879,7 +4235,7 @@
         },
         "y": {
           "type": "number",
-          "value": 81
+          "value": 87
         },
         "units": "pixels"
       }
@@ -3905,7 +4261,7 @@
         },
         "y": {
           "type": "number",
-          "value": 63
+          "value": 69
         },
         "units": "pixels"
       }
@@ -3928,7 +4284,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 77
+          "value": 78
         }
       }
     },
@@ -3949,7 +4305,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 35
+                "value": 34
               }
             }
           }
@@ -3968,7 +4324,7 @@
         },
         "y": {
           "type": "number",
-          "value": 83
+          "value": 89
         },
         "units": "pixels"
       }
@@ -3994,7 +4350,7 @@
         },
         "y": {
           "type": "number",
-          "value": 65
+          "value": 71
         },
         "units": "pixels"
       }
@@ -4057,7 +4413,7 @@
         },
         "y": {
           "type": "number",
-          "value": 84
+          "value": 90
         },
         "units": "pixels"
       }
@@ -4083,7 +4439,7 @@
         },
         "y": {
           "type": "number",
-          "value": 66
+          "value": 72
         },
         "units": "pixels"
       }
@@ -4146,7 +4502,7 @@
         },
         "y": {
           "type": "number",
-          "value": 86
+          "value": 92
         },
         "units": "pixels"
       }
@@ -4172,7 +4528,7 @@
         },
         "y": {
           "type": "number",
-          "value": 68
+          "value": 74
         },
         "units": "pixels"
       }
@@ -4235,7 +4591,7 @@
         },
         "y": {
           "type": "number",
-          "value": 87
+          "value": 93
         },
         "units": "pixels"
       }
@@ -4261,7 +4617,7 @@
         },
         "y": {
           "type": "number",
-          "value": 69
+          "value": 75
         },
         "units": "pixels"
       }
@@ -4324,7 +4680,7 @@
         },
         "y": {
           "type": "number",
-          "value": 89
+          "value": 95
         },
         "units": "pixels"
       }
@@ -4336,7 +4692,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 3
         }
       }
     },
@@ -4350,7 +4706,7 @@
         },
         "y": {
           "type": "number",
-          "value": 71
+          "value": 77
         },
         "units": "pixels"
       }
@@ -4373,7 +4729,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 78
+          "value": 79
         }
       }
     },
@@ -4394,7 +4750,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 34
+                "value": 33
               }
             }
           }
@@ -4413,7 +4769,7 @@
         },
         "y": {
           "type": "number",
-          "value": 90
+          "value": 96
         },
         "units": "pixels"
       }
@@ -4425,7 +4781,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 3
         }
       }
     },
@@ -4439,7 +4795,7 @@
         },
         "y": {
           "type": "number",
-          "value": 72
+          "value": 78
         },
         "units": "pixels"
       }
@@ -4462,7 +4818,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 78
+          "value": 79
         }
       }
     },
@@ -4483,7 +4839,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 34
+                "value": 33
               }
             }
           }
@@ -4502,7 +4858,7 @@
         },
         "y": {
           "type": "number",
-          "value": 92
+          "value": 98
         },
         "units": "pixels"
       }
@@ -4514,7 +4870,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 3
         }
       }
     },
@@ -4528,7 +4884,7 @@
         },
         "y": {
           "type": "number",
-          "value": 74
+          "value": 80
         },
         "units": "pixels"
       }
@@ -4551,7 +4907,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 78
+          "value": 79
         }
       }
     },
@@ -4572,7 +4928,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 34
+                "value": 33
               }
             }
           }
@@ -4591,7 +4947,7 @@
         },
         "y": {
           "type": "number",
-          "value": 93
+          "value": 100
         },
         "units": "pixels"
       }
@@ -4603,7 +4959,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 3
         }
       }
     },
@@ -4617,7 +4973,7 @@
         },
         "y": {
           "type": "number",
-          "value": 75
+          "value": 82
         },
         "units": "pixels"
       }
@@ -4640,7 +4996,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 78
+          "value": 79
         }
       }
     },
@@ -4661,7 +5017,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 34
+                "value": 33
               }
             }
           }
@@ -4680,7 +5036,7 @@
         },
         "y": {
           "type": "number",
-          "value": 95
+          "value": 101
         },
         "units": "pixels"
       }
@@ -4706,7 +5062,7 @@
         },
         "y": {
           "type": "number",
-          "value": 77
+          "value": 83
         },
         "units": "pixels"
       }
@@ -4769,7 +5125,7 @@
         },
         "y": {
           "type": "number",
-          "value": 96
+          "value": 103
         },
         "units": "pixels"
       }
@@ -4795,7 +5151,7 @@
         },
         "y": {
           "type": "number",
-          "value": 78
+          "value": 85
         },
         "units": "pixels"
       }
@@ -4858,7 +5214,7 @@
         },
         "y": {
           "type": "number",
-          "value": 98
+          "value": 104
         },
         "units": "pixels"
       }
@@ -4884,7 +5240,7 @@
         },
         "y": {
           "type": "number",
-          "value": 80
+          "value": 86
         },
         "units": "pixels"
       }
@@ -4947,7 +5303,7 @@
         },
         "y": {
           "type": "number",
-          "value": 100
+          "value": 106
         },
         "units": "pixels"
       }
@@ -4973,7 +5329,7 @@
         },
         "y": {
           "type": "number",
-          "value": 82
+          "value": 88
         },
         "units": "pixels"
       }
@@ -5036,7 +5392,7 @@
         },
         "y": {
           "type": "number",
-          "value": 101
+          "value": 107
         },
         "units": "pixels"
       }
@@ -5062,7 +5418,7 @@
         },
         "y": {
           "type": "number",
-          "value": 83
+          "value": 89
         },
         "units": "pixels"
       }
@@ -5085,7 +5441,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 79
+          "value": 80
         }
       }
     },
@@ -5106,7 +5462,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 33
+                "value": 32
               }
             }
           }
@@ -5125,7 +5481,7 @@
         },
         "y": {
           "type": "number",
-          "value": 103
+          "value": 109
         },
         "units": "pixels"
       }
@@ -5151,7 +5507,7 @@
         },
         "y": {
           "type": "number",
-          "value": 85
+          "value": 91
         },
         "units": "pixels"
       }
@@ -5174,7 +5530,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 79
+          "value": 80
         }
       }
     },
@@ -5195,7 +5551,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 33
+                "value": 32
               }
             }
           }
@@ -5214,7 +5570,7 @@
         },
         "y": {
           "type": "number",
-          "value": 104
+          "value": 110
         },
         "units": "pixels"
       }
@@ -5240,7 +5596,7 @@
         },
         "y": {
           "type": "number",
-          "value": 86
+          "value": 92
         },
         "units": "pixels"
       }
@@ -5263,7 +5619,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 79
+          "value": 80
         }
       }
     },
@@ -5284,7 +5640,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 33
+                "value": 32
               }
             }
           }
@@ -5303,7 +5659,7 @@
         },
         "y": {
           "type": "number",
-          "value": 106
+          "value": 112
         },
         "units": "pixels"
       }
@@ -5329,7 +5685,7 @@
         },
         "y": {
           "type": "number",
-          "value": 88
+          "value": 94
         },
         "units": "pixels"
       }
@@ -5352,7 +5708,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 79
+          "value": 80
         }
       }
     },
@@ -5373,7 +5729,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 33
+                "value": 32
               }
             }
           }
@@ -5392,7 +5748,7 @@
         },
         "y": {
           "type": "number",
-          "value": 107
+          "value": 113
         },
         "units": "pixels"
       }
@@ -5418,7 +5774,7 @@
         },
         "y": {
           "type": "number",
-          "value": 89
+          "value": 95
         },
         "units": "pixels"
       }
@@ -5481,7 +5837,7 @@
         },
         "y": {
           "type": "number",
-          "value": 109
+          "value": 115
         },
         "units": "pixels"
       }
@@ -5507,7 +5863,7 @@
         },
         "y": {
           "type": "number",
-          "value": 91
+          "value": 97
         },
         "units": "pixels"
       }
@@ -5570,7 +5926,7 @@
         },
         "y": {
           "type": "number",
-          "value": 110
+          "value": 116
         },
         "units": "pixels"
       }
@@ -5596,7 +5952,7 @@
         },
         "y": {
           "type": "number",
-          "value": 92
+          "value": 98
         },
         "units": "pixels"
       }
@@ -5659,7 +6015,7 @@
         },
         "y": {
           "type": "number",
-          "value": 112
+          "value": 118
         },
         "units": "pixels"
       }
@@ -5685,7 +6041,7 @@
         },
         "y": {
           "type": "number",
-          "value": 94
+          "value": 100
         },
         "units": "pixels"
       }
@@ -5748,7 +6104,7 @@
         },
         "y": {
           "type": "number",
-          "value": 113
+          "value": 119
         },
         "units": "pixels"
       }
@@ -5774,7 +6130,7 @@
         },
         "y": {
           "type": "number",
-          "value": 95
+          "value": 101
         },
         "units": "pixels"
       }
@@ -5797,7 +6153,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 80
+          "value": 81
         }
       }
     },
@@ -5818,7 +6174,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 32
+                "value": 31
               }
             }
           }
@@ -5837,7 +6193,7 @@
         },
         "y": {
           "type": "number",
-          "value": 115
+          "value": 121
         },
         "units": "pixels"
       }
@@ -5863,7 +6219,7 @@
         },
         "y": {
           "type": "number",
-          "value": 97
+          "value": 103
         },
         "units": "pixels"
       }
@@ -5886,7 +6242,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 80
+          "value": 81
         }
       }
     },
@@ -5907,7 +6263,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 32
+                "value": 31
               }
             }
           }
@@ -5926,7 +6282,7 @@
         },
         "y": {
           "type": "number",
-          "value": 116
+          "value": 122
         },
         "units": "pixels"
       }
@@ -5952,7 +6308,7 @@
         },
         "y": {
           "type": "number",
-          "value": 98
+          "value": 104
         },
         "units": "pixels"
       }
@@ -5975,7 +6331,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 80
+          "value": 81
         }
       }
     },
@@ -5996,7 +6352,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 32
+                "value": 31
               }
             }
           }
@@ -6015,7 +6371,7 @@
         },
         "y": {
           "type": "number",
-          "value": 118
+          "value": 124
         },
         "units": "pixels"
       }
@@ -6041,7 +6397,7 @@
         },
         "y": {
           "type": "number",
-          "value": 100
+          "value": 106
         },
         "units": "pixels"
       }
@@ -6064,7 +6420,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 80
+          "value": 81
         }
       }
     },
@@ -6085,7 +6441,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 32
+                "value": 31
               }
             }
           }
@@ -6104,7 +6460,7 @@
         },
         "y": {
           "type": "number",
-          "value": 119
+          "value": 125
         },
         "units": "pixels"
       }
@@ -6130,7 +6486,7 @@
         },
         "y": {
           "type": "number",
-          "value": 101
+          "value": 107
         },
         "units": "pixels"
       }
@@ -6193,7 +6549,7 @@
         },
         "y": {
           "type": "number",
-          "value": 121
+          "value": 127
         },
         "units": "pixels"
       }
@@ -6219,7 +6575,7 @@
         },
         "y": {
           "type": "number",
-          "value": 103
+          "value": 109
         },
         "units": "pixels"
       }
@@ -6282,7 +6638,7 @@
         },
         "y": {
           "type": "number",
-          "value": 122
+          "value": 128
         },
         "units": "pixels"
       }
@@ -6308,7 +6664,7 @@
         },
         "y": {
           "type": "number",
-          "value": 104
+          "value": 110
         },
         "units": "pixels"
       }
@@ -6371,7 +6727,7 @@
         },
         "y": {
           "type": "number",
-          "value": 124
+          "value": 130
         },
         "units": "pixels"
       }
@@ -6397,7 +6753,7 @@
         },
         "y": {
           "type": "number",
-          "value": 106
+          "value": 112
         },
         "units": "pixels"
       }
@@ -6460,7 +6816,7 @@
         },
         "y": {
           "type": "number",
-          "value": 125
+          "value": 131
         },
         "units": "pixels"
       }
@@ -6486,7 +6842,7 @@
         },
         "y": {
           "type": "number",
-          "value": 107
+          "value": 113
         },
         "units": "pixels"
       }
@@ -6509,7 +6865,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 81
+          "value": 82
         }
       }
     },
@@ -6530,7 +6886,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 31
+                "value": 30
               }
             }
           }
@@ -6549,7 +6905,7 @@
         },
         "y": {
           "type": "number",
-          "value": 127
+          "value": 133
         },
         "units": "pixels"
       }
@@ -6575,7 +6931,7 @@
         },
         "y": {
           "type": "number",
-          "value": 109
+          "value": 115
         },
         "units": "pixels"
       }
@@ -6598,7 +6954,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 81
+          "value": 82
         }
       }
     },
@@ -6619,7 +6975,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 31
+                "value": 30
               }
             }
           }
@@ -6638,7 +6994,7 @@
         },
         "y": {
           "type": "number",
-          "value": 128
+          "value": 134
         },
         "units": "pixels"
       }
@@ -6664,7 +7020,7 @@
         },
         "y": {
           "type": "number",
-          "value": 110
+          "value": 116
         },
         "units": "pixels"
       }
@@ -6687,7 +7043,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 81
+          "value": 82
         }
       }
     },
@@ -6708,7 +7064,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 31
+                "value": 30
               }
             }
           }
@@ -6727,7 +7083,7 @@
         },
         "y": {
           "type": "number",
-          "value": 130
+          "value": 136
         },
         "units": "pixels"
       }
@@ -6753,7 +7109,7 @@
         },
         "y": {
           "type": "number",
-          "value": 112
+          "value": 118
         },
         "units": "pixels"
       }
@@ -6776,7 +7132,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 81
+          "value": 82
         }
       }
     },
@@ -6797,7 +7153,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 31
+                "value": 30
               }
             }
           }
@@ -6816,7 +7172,7 @@
         },
         "y": {
           "type": "number",
-          "value": 131
+          "value": 137
         },
         "units": "pixels"
       }
@@ -6842,7 +7198,7 @@
         },
         "y": {
           "type": "number",
-          "value": 113
+          "value": 119
         },
         "units": "pixels"
       }
@@ -6905,7 +7261,7 @@
         },
         "y": {
           "type": "number",
-          "value": 133
+          "value": 139
         },
         "units": "pixels"
       }
@@ -6931,7 +7287,7 @@
         },
         "y": {
           "type": "number",
-          "value": 115
+          "value": 121
         },
         "units": "pixels"
       }
@@ -6994,7 +7350,7 @@
         },
         "y": {
           "type": "number",
-          "value": 134
+          "value": 140
         },
         "units": "pixels"
       }
@@ -7020,7 +7376,7 @@
         },
         "y": {
           "type": "number",
-          "value": 116
+          "value": 122
         },
         "units": "pixels"
       }
@@ -7083,7 +7439,7 @@
         },
         "y": {
           "type": "number",
-          "value": 136
+          "value": 142
         },
         "units": "pixels"
       }
@@ -7109,7 +7465,7 @@
         },
         "y": {
           "type": "number",
-          "value": 118
+          "value": 124
         },
         "units": "pixels"
       }
@@ -7172,7 +7528,7 @@
         },
         "y": {
           "type": "number",
-          "value": 137
+          "value": 143
         },
         "units": "pixels"
       }
@@ -7198,7 +7554,7 @@
         },
         "y": {
           "type": "number",
-          "value": 119
+          "value": 125
         },
         "units": "pixels"
       }
@@ -7221,7 +7577,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 82
+          "value": 83
         }
       }
     },
@@ -7242,7 +7598,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 30
+                "value": 29
               }
             }
           }
@@ -7261,7 +7617,7 @@
         },
         "y": {
           "type": "number",
-          "value": 139
+          "value": 145
         },
         "units": "pixels"
       }
@@ -7273,7 +7629,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 4
         }
       }
     },
@@ -7287,7 +7643,7 @@
         },
         "y": {
           "type": "number",
-          "value": 121
+          "value": 127
         },
         "units": "pixels"
       }
@@ -7310,7 +7666,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 82
+          "value": 83
         }
       }
     },
@@ -7331,7 +7687,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 30
+                "value": 29
               }
             }
           }
@@ -7350,7 +7706,7 @@
         },
         "y": {
           "type": "number",
-          "value": 140
+          "value": 146
         },
         "units": "pixels"
       }
@@ -7362,7 +7718,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 4
         }
       }
     },
@@ -7376,7 +7732,7 @@
         },
         "y": {
           "type": "number",
-          "value": 122
+          "value": 128
         },
         "units": "pixels"
       }
@@ -7399,7 +7755,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 82
+          "value": 83
         }
       }
     },
@@ -7420,7 +7776,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 30
+                "value": 29
               }
             }
           }
@@ -7439,7 +7795,7 @@
         },
         "y": {
           "type": "number",
-          "value": 142
+          "value": 148
         },
         "units": "pixels"
       }
@@ -7451,7 +7807,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 4
         }
       }
     },
@@ -7465,7 +7821,7 @@
         },
         "y": {
           "type": "number",
-          "value": 124
+          "value": 130
         },
         "units": "pixels"
       }
@@ -7488,7 +7844,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 82
+          "value": 83
         }
       }
     },
@@ -7509,7 +7865,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 30
+                "value": 29
               }
             }
           }
@@ -7528,7 +7884,7 @@
         },
         "y": {
           "type": "number",
-          "value": 143
+          "value": 149
         },
         "units": "pixels"
       }
@@ -7540,7 +7896,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 4
         }
       }
     },
@@ -7554,7 +7910,7 @@
         },
         "y": {
           "type": "number",
-          "value": 125
+          "value": 131
         },
         "units": "pixels"
       }
@@ -7617,7 +7973,7 @@
         },
         "y": {
           "type": "number",
-          "value": 145
+          "value": 151
         },
         "units": "pixels"
       }
@@ -7643,7 +7999,7 @@
         },
         "y": {
           "type": "number",
-          "value": 127
+          "value": 133
         },
         "units": "pixels"
       }
@@ -7706,7 +8062,7 @@
         },
         "y": {
           "type": "number",
-          "value": 146
+          "value": 152
         },
         "units": "pixels"
       }
@@ -7732,7 +8088,7 @@
         },
         "y": {
           "type": "number",
-          "value": 128
+          "value": 134
         },
         "units": "pixels"
       }
@@ -7795,7 +8151,7 @@
         },
         "y": {
           "type": "number",
-          "value": 148
+          "value": 154
         },
         "units": "pixels"
       }
@@ -7821,7 +8177,7 @@
         },
         "y": {
           "type": "number",
-          "value": 130
+          "value": 136
         },
         "units": "pixels"
       }
@@ -7884,7 +8240,7 @@
         },
         "y": {
           "type": "number",
-          "value": 149
+          "value": 155
         },
         "units": "pixels"
       }
@@ -7910,7 +8266,7 @@
         },
         "y": {
           "type": "number",
-          "value": 131
+          "value": 137
         },
         "units": "pixels"
       }
@@ -7933,7 +8289,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 83
+          "value": 84
         }
       }
     },
@@ -7954,7 +8310,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 29
+                "value": 28
               }
             }
           }
@@ -7973,7 +8329,7 @@
         },
         "y": {
           "type": "number",
-          "value": 151
+          "value": 157
         },
         "units": "pixels"
       }
@@ -7999,7 +8355,7 @@
         },
         "y": {
           "type": "number",
-          "value": 133
+          "value": 139
         },
         "units": "pixels"
       }
@@ -8022,7 +8378,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 83
+          "value": 84
         }
       }
     },
@@ -8043,7 +8399,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 29
+                "value": 28
               }
             }
           }
@@ -8062,7 +8418,7 @@
         },
         "y": {
           "type": "number",
-          "value": 152
+          "value": 158
         },
         "units": "pixels"
       }
@@ -8088,7 +8444,7 @@
         },
         "y": {
           "type": "number",
-          "value": 134
+          "value": 140
         },
         "units": "pixels"
       }
@@ -8111,7 +8467,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 83
+          "value": 84
         }
       }
     },
@@ -8132,7 +8488,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 29
+                "value": 28
               }
             }
           }
@@ -8151,7 +8507,7 @@
         },
         "y": {
           "type": "number",
-          "value": 154
+          "value": 160
         },
         "units": "pixels"
       }
@@ -8177,7 +8533,7 @@
         },
         "y": {
           "type": "number",
-          "value": 136
+          "value": 142
         },
         "units": "pixels"
       }
@@ -8200,7 +8556,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 83
+          "value": 84
         }
       }
     },
@@ -8221,7 +8577,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 29
+                "value": 28
               }
             }
           }
@@ -8240,7 +8596,7 @@
         },
         "y": {
           "type": "number",
-          "value": 155
+          "value": 161
         },
         "units": "pixels"
       }
@@ -8266,7 +8622,7 @@
         },
         "y": {
           "type": "number",
-          "value": 137
+          "value": 143
         },
         "units": "pixels"
       }
@@ -8329,7 +8685,7 @@
         },
         "y": {
           "type": "number",
-          "value": 157
+          "value": 162
         },
         "units": "pixels"
       }
@@ -8355,7 +8711,7 @@
         },
         "y": {
           "type": "number",
-          "value": 139
+          "value": 145
         },
         "units": "pixels"
       }
@@ -8418,7 +8774,7 @@
         },
         "y": {
           "type": "number",
-          "value": 158
+          "value": 163
         },
         "units": "pixels"
       }
@@ -8444,7 +8800,7 @@
         },
         "y": {
           "type": "number",
-          "value": 140
+          "value": 146
         },
         "units": "pixels"
       }
@@ -8507,7 +8863,7 @@
         },
         "y": {
           "type": "number",
-          "value": 160
+          "value": 165
         },
         "units": "pixels"
       }
@@ -8533,7 +8889,7 @@
         },
         "y": {
           "type": "number",
-          "value": 142
+          "value": 148
         },
         "units": "pixels"
       }
@@ -8596,7 +8952,7 @@
         },
         "y": {
           "type": "number",
-          "value": 161
+          "value": 166
         },
         "units": "pixels"
       }
@@ -8622,7 +8978,7 @@
         },
         "y": {
           "type": "number",
-          "value": 143
+          "value": 149
         },
         "units": "pixels"
       }
@@ -8645,7 +9001,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 84
+          "value": 85
         }
       }
     },
@@ -8666,7 +9022,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 28
+                "value": 27
               }
             }
           }
@@ -8685,7 +9041,7 @@
         },
         "y": {
           "type": "number",
-          "value": 162
+          "value": 168
         },
         "units": "pixels"
       }
@@ -8711,7 +9067,7 @@
         },
         "y": {
           "type": "number",
-          "value": 145
+          "value": 151
         },
         "units": "pixels"
       }
@@ -8734,7 +9090,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 84
+          "value": 85
         }
       }
     },
@@ -8755,7 +9111,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 28
+                "value": 27
               }
             }
           }
@@ -8774,7 +9130,7 @@
         },
         "y": {
           "type": "number",
-          "value": 163
+          "value": 169
         },
         "units": "pixels"
       }
@@ -8800,7 +9156,7 @@
         },
         "y": {
           "type": "number",
-          "value": 146
+          "value": 152
         },
         "units": "pixels"
       }
@@ -8823,7 +9179,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 84
+          "value": 85
         }
       }
     },
@@ -8844,7 +9200,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 28
+                "value": 27
               }
             }
           }
@@ -8863,7 +9219,7 @@
         },
         "y": {
           "type": "number",
-          "value": 165
+          "value": 171
         },
         "units": "pixels"
       }
@@ -8889,7 +9245,7 @@
         },
         "y": {
           "type": "number",
-          "value": 148
+          "value": 154
         },
         "units": "pixels"
       }
@@ -8912,7 +9268,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 84
+          "value": 85
         }
       }
     },
@@ -8933,7 +9289,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 28
+                "value": 27
               }
             }
           }
@@ -8952,7 +9308,7 @@
         },
         "y": {
           "type": "number",
-          "value": 166
+          "value": 172
         },
         "units": "pixels"
       }
@@ -8978,7 +9334,7 @@
         },
         "y": {
           "type": "number",
-          "value": 149
+          "value": 155
         },
         "units": "pixels"
       }
@@ -9041,7 +9397,7 @@
         },
         "y": {
           "type": "number",
-          "value": 168
+          "value": 174
         },
         "units": "pixels"
       }
@@ -9067,7 +9423,7 @@
         },
         "y": {
           "type": "number",
-          "value": 151
+          "value": 157
         },
         "units": "pixels"
       }
@@ -9130,7 +9486,7 @@
         },
         "y": {
           "type": "number",
-          "value": 169
+          "value": 175
         },
         "units": "pixels"
       }
@@ -9156,7 +9512,7 @@
         },
         "y": {
           "type": "number",
-          "value": 152
+          "value": 158
         },
         "units": "pixels"
       }
@@ -9219,7 +9575,7 @@
         },
         "y": {
           "type": "number",
-          "value": 171
+          "value": 177
         },
         "units": "pixels"
       }
@@ -9245,7 +9601,7 @@
         },
         "y": {
           "type": "number",
-          "value": 154
+          "value": 160
         },
         "units": "pixels"
       }
@@ -9308,7 +9664,7 @@
         },
         "y": {
           "type": "number",
-          "value": 172
+          "value": 179
         },
         "units": "pixels"
       }
@@ -9334,7 +9690,7 @@
         },
         "y": {
           "type": "number",
-          "value": 155
+          "value": 162
         },
         "units": "pixels"
       }
@@ -9357,7 +9713,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 85
+          "value": 86
         }
       }
     },
@@ -9378,7 +9734,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 27
+                "value": 26
               }
             }
           }
@@ -9397,7 +9753,7 @@
         },
         "y": {
           "type": "number",
-          "value": 174
+          "value": 180
         },
         "units": "pixels"
       }
@@ -9423,7 +9779,7 @@
         },
         "y": {
           "type": "number",
-          "value": 157
+          "value": 163
         },
         "units": "pixels"
       }
@@ -9446,7 +9802,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 85
+          "value": 86
         }
       }
     },
@@ -9467,7 +9823,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 27
+                "value": 26
               }
             }
           }
@@ -9486,7 +9842,7 @@
         },
         "y": {
           "type": "number",
-          "value": 175
+          "value": 182
         },
         "units": "pixels"
       }
@@ -9512,7 +9868,7 @@
         },
         "y": {
           "type": "number",
-          "value": 158
+          "value": 165
         },
         "units": "pixels"
       }
@@ -9535,7 +9891,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 85
+          "value": 86
         }
       }
     },
@@ -9556,7 +9912,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 27
+                "value": 26
               }
             }
           }
@@ -9575,7 +9931,7 @@
         },
         "y": {
           "type": "number",
-          "value": 177
+          "value": 183
         },
         "units": "pixels"
       }
@@ -9601,7 +9957,7 @@
         },
         "y": {
           "type": "number",
-          "value": 160
+          "value": 166
         },
         "units": "pixels"
       }
@@ -9624,7 +9980,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 85
+          "value": 86
         }
       }
     },
@@ -9645,7 +10001,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 27
+                "value": 26
               }
             }
           }
@@ -9664,7 +10020,7 @@
         },
         "y": {
           "type": "number",
-          "value": 179
+          "value": 185
         },
         "units": "pixels"
       }
@@ -9690,7 +10046,7 @@
         },
         "y": {
           "type": "number",
-          "value": 162
+          "value": 168
         },
         "units": "pixels"
       }
@@ -9753,7 +10109,7 @@
         },
         "y": {
           "type": "number",
-          "value": 180
+          "value": 186
         },
         "units": "pixels"
       }
@@ -9779,7 +10135,7 @@
         },
         "y": {
           "type": "number",
-          "value": 163
+          "value": 169
         },
         "units": "pixels"
       }
@@ -9842,7 +10198,7 @@
         },
         "y": {
           "type": "number",
-          "value": 182
+          "value": 188
         },
         "units": "pixels"
       }
@@ -9868,7 +10224,7 @@
         },
         "y": {
           "type": "number",
-          "value": 165
+          "value": 171
         },
         "units": "pixels"
       }
@@ -9931,7 +10287,7 @@
         },
         "y": {
           "type": "number",
-          "value": 183
+          "value": 189
         },
         "units": "pixels"
       }
@@ -9957,7 +10313,7 @@
         },
         "y": {
           "type": "number",
-          "value": 166
+          "value": 172
         },
         "units": "pixels"
       }
@@ -10020,7 +10376,7 @@
         },
         "y": {
           "type": "number",
-          "value": 185
+          "value": 191
         },
         "units": "pixels"
       }
@@ -10046,7 +10402,7 @@
         },
         "y": {
           "type": "number",
-          "value": 168
+          "value": 174
         },
         "units": "pixels"
       }
@@ -10069,7 +10425,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 86
+          "value": 87
         }
       }
     },
@@ -10090,7 +10446,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 26
+                "value": 25
               }
             }
           }
@@ -10109,7 +10465,7 @@
         },
         "y": {
           "type": "number",
-          "value": 186
+          "value": 192
         },
         "units": "pixels"
       }
@@ -10135,7 +10491,7 @@
         },
         "y": {
           "type": "number",
-          "value": 169
+          "value": 175
         },
         "units": "pixels"
       }
@@ -10158,7 +10514,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 86
+          "value": 87
         }
       }
     },
@@ -10179,7 +10535,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 26
+                "value": 25
               }
             }
           }
@@ -10198,7 +10554,7 @@
         },
         "y": {
           "type": "number",
-          "value": 188
+          "value": 194
         },
         "units": "pixels"
       }
@@ -10210,7 +10566,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 0
         }
       }
     },
@@ -10224,7 +10580,7 @@
         },
         "y": {
           "type": "number",
-          "value": 171
+          "value": 177
         },
         "units": "pixels"
       }
@@ -10247,7 +10603,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 86
+          "value": 87
         }
       }
     },
@@ -10268,7 +10624,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 26
+                "value": 25
               }
             }
           }
@@ -10287,7 +10643,7 @@
         },
         "y": {
           "type": "number",
-          "value": 189
+          "value": 195
         },
         "units": "pixels"
       }
@@ -10299,7 +10655,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 0
         }
       }
     },
@@ -10313,7 +10669,7 @@
         },
         "y": {
           "type": "number",
-          "value": 172
+          "value": 178
         },
         "units": "pixels"
       }
@@ -10336,7 +10692,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 86
+          "value": 87
         }
       }
     },
@@ -10357,7 +10713,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 26
+                "value": 25
               }
             }
           }
@@ -10376,7 +10732,7 @@
         },
         "y": {
           "type": "number",
-          "value": 191
+          "value": 197
         },
         "units": "pixels"
       }
@@ -10388,7 +10744,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 0
         }
       }
     },
@@ -10402,7 +10758,7 @@
         },
         "y": {
           "type": "number",
-          "value": 174
+          "value": 180
         },
         "units": "pixels"
       }
@@ -10465,7 +10821,7 @@
         },
         "y": {
           "type": "number",
-          "value": 192
+          "value": 198
         },
         "units": "pixels"
       }
@@ -10477,7 +10833,7 @@
         "actorId": "player",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 0
         }
       }
     },
@@ -10491,7 +10847,7 @@
         },
         "y": {
           "type": "number",
-          "value": 175
+          "value": 181
         },
         "units": "pixels"
       }
@@ -10554,7 +10910,7 @@
         },
         "y": {
           "type": "number",
-          "value": 194
+          "value": 200
         },
         "units": "pixels"
       }
@@ -10580,7 +10936,7 @@
         },
         "y": {
           "type": "number",
-          "value": 177
+          "value": 183
         },
         "units": "pixels"
       }
@@ -10643,7 +10999,7 @@
         },
         "y": {
           "type": "number",
-          "value": 195
+          "value": 201
         },
         "units": "pixels"
       }
@@ -10669,7 +11025,7 @@
         },
         "y": {
           "type": "number",
-          "value": 178
+          "value": 184
         },
         "units": "pixels"
       }
@@ -10732,7 +11088,7 @@
         },
         "y": {
           "type": "number",
-          "value": 197
+          "value": 203
         },
         "units": "pixels"
       }
@@ -10758,7 +11114,7 @@
         },
         "y": {
           "type": "number",
-          "value": 180
+          "value": 186
         },
         "units": "pixels"
       }
@@ -10781,7 +11137,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 87
+          "value": 88
         }
       }
     },
@@ -10802,7 +11158,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 25
+                "value": 24
               }
             }
           }
@@ -10821,7 +11177,7 @@
         },
         "y": {
           "type": "number",
-          "value": 198
+          "value": 204
         },
         "units": "pixels"
       }
@@ -10847,7 +11203,7 @@
         },
         "y": {
           "type": "number",
-          "value": 181
+          "value": 187
         },
         "units": "pixels"
       }
@@ -10870,7 +11226,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 87
+          "value": 88
         }
       }
     },
@@ -10891,7 +11247,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 25
+                "value": 24
               }
             }
           }
@@ -10910,7 +11266,7 @@
         },
         "y": {
           "type": "number",
-          "value": 200
+          "value": 206
         },
         "units": "pixels"
       }
@@ -10936,7 +11292,7 @@
         },
         "y": {
           "type": "number",
-          "value": 183
+          "value": 189
         },
         "units": "pixels"
       }
@@ -10959,7 +11315,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 87
+          "value": 88
         }
       }
     },
@@ -10980,7 +11336,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 25
+                "value": 24
               }
             }
           }
@@ -10999,7 +11355,7 @@
         },
         "y": {
           "type": "number",
-          "value": 201
+          "value": 207
         },
         "units": "pixels"
       }
@@ -11025,7 +11381,7 @@
         },
         "y": {
           "type": "number",
-          "value": 184
+          "value": 190
         },
         "units": "pixels"
       }
@@ -11048,7 +11404,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 87
+          "value": 88
         }
       }
     },
@@ -11069,7 +11425,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 25
+                "value": 24
               }
             }
           }
@@ -11088,7 +11444,7 @@
         },
         "y": {
           "type": "number",
-          "value": 203
+          "value": 209
         },
         "units": "pixels"
       }
@@ -11114,7 +11470,7 @@
         },
         "y": {
           "type": "number",
-          "value": 186
+          "value": 192
         },
         "units": "pixels"
       }
@@ -11177,7 +11533,7 @@
         },
         "y": {
           "type": "number",
-          "value": 204
+          "value": 210
         },
         "units": "pixels"
       }
@@ -11203,7 +11559,7 @@
         },
         "y": {
           "type": "number",
-          "value": 187
+          "value": 193
         },
         "units": "pixels"
       }
@@ -11266,7 +11622,7 @@
         },
         "y": {
           "type": "number",
-          "value": 206
+          "value": 212
         },
         "units": "pixels"
       }
@@ -11292,7 +11648,7 @@
         },
         "y": {
           "type": "number",
-          "value": 189
+          "value": 195
         },
         "units": "pixels"
       }
@@ -11355,7 +11711,7 @@
         },
         "y": {
           "type": "number",
-          "value": 207
+          "value": 213
         },
         "units": "pixels"
       }
@@ -11381,7 +11737,7 @@
         },
         "y": {
           "type": "number",
-          "value": 190
+          "value": 196
         },
         "units": "pixels"
       }
@@ -11444,7 +11800,7 @@
         },
         "y": {
           "type": "number",
-          "value": 209
+          "value": 215
         },
         "units": "pixels"
       }
@@ -11470,7 +11826,7 @@
         },
         "y": {
           "type": "number",
-          "value": 192
+          "value": 198
         },
         "units": "pixels"
       }
@@ -11493,7 +11849,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 88
+          "value": 89
         }
       }
     },
@@ -11514,7 +11870,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 24
+                "value": 23
               }
             }
           }
@@ -11533,7 +11889,7 @@
         },
         "y": {
           "type": "number",
-          "value": 210
+          "value": 216
         },
         "units": "pixels"
       }
@@ -11559,7 +11915,7 @@
         },
         "y": {
           "type": "number",
-          "value": 193
+          "value": 199
         },
         "units": "pixels"
       }
@@ -11582,7 +11938,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 88
+          "value": 89
         }
       }
     },
@@ -11603,7 +11959,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 24
+                "value": 23
               }
             }
           }
@@ -11622,7 +11978,7 @@
         },
         "y": {
           "type": "number",
-          "value": 212
+          "value": 218
         },
         "units": "pixels"
       }
@@ -11648,7 +12004,7 @@
         },
         "y": {
           "type": "number",
-          "value": 195
+          "value": 201
         },
         "units": "pixels"
       }
@@ -11671,7 +12027,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 88
+          "value": 89
         }
       }
     },
@@ -11692,7 +12048,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 24
+                "value": 23
               }
             }
           }
@@ -11711,7 +12067,7 @@
         },
         "y": {
           "type": "number",
-          "value": 213
+          "value": 219
         },
         "units": "pixels"
       }
@@ -11737,7 +12093,7 @@
         },
         "y": {
           "type": "number",
-          "value": 196
+          "value": 202
         },
         "units": "pixels"
       }
@@ -11760,7 +12116,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 88
+          "value": 89
         }
       }
     },
@@ -11781,7 +12137,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 24
+                "value": 23
               }
             }
           }
@@ -11800,7 +12156,7 @@
         },
         "y": {
           "type": "number",
-          "value": 215
+          "value": 221
         },
         "units": "pixels"
       }
@@ -11826,7 +12182,7 @@
         },
         "y": {
           "type": "number",
-          "value": 198
+          "value": 204
         },
         "units": "pixels"
       }
@@ -11889,7 +12245,7 @@
         },
         "y": {
           "type": "number",
-          "value": 216
+          "value": 222
         },
         "units": "pixels"
       }
@@ -11915,7 +12271,7 @@
         },
         "y": {
           "type": "number",
-          "value": 199
+          "value": 205
         },
         "units": "pixels"
       }
@@ -11978,7 +12334,7 @@
         },
         "y": {
           "type": "number",
-          "value": 218
+          "value": 224
         },
         "units": "pixels"
       }
@@ -12004,7 +12360,7 @@
         },
         "y": {
           "type": "number",
-          "value": 201
+          "value": 207
         },
         "units": "pixels"
       }
@@ -12067,7 +12423,7 @@
         },
         "y": {
           "type": "number",
-          "value": 219
+          "value": 225
         },
         "units": "pixels"
       }
@@ -12093,7 +12449,7 @@
         },
         "y": {
           "type": "number",
-          "value": 202
+          "value": 208
         },
         "units": "pixels"
       }
@@ -12156,7 +12512,7 @@
         },
         "y": {
           "type": "number",
-          "value": 221
+          "value": 227
         },
         "units": "pixels"
       }
@@ -12182,7 +12538,7 @@
         },
         "y": {
           "type": "number",
-          "value": 204
+          "value": 210
         },
         "units": "pixels"
       }
@@ -12205,7 +12561,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 89
+          "value": 90
         }
       }
     },
@@ -12226,7 +12582,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 23
+                "value": 22
               }
             }
           }
@@ -12245,7 +12601,7 @@
         },
         "y": {
           "type": "number",
-          "value": 222
+          "value": 228
         },
         "units": "pixels"
       }
@@ -12271,7 +12627,7 @@
         },
         "y": {
           "type": "number",
-          "value": 205
+          "value": 211
         },
         "units": "pixels"
       }
@@ -12294,7 +12650,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 89
+          "value": 90
         }
       }
     },
@@ -12315,7 +12671,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 23
+                "value": 22
               }
             }
           }
@@ -12334,7 +12690,7 @@
         },
         "y": {
           "type": "number",
-          "value": 224
+          "value": 230
         },
         "units": "pixels"
       }
@@ -12360,7 +12716,7 @@
         },
         "y": {
           "type": "number",
-          "value": 207
+          "value": 213
         },
         "units": "pixels"
       }
@@ -12383,7 +12739,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 89
+          "value": 90
         }
       }
     },
@@ -12404,7 +12760,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 23
+                "value": 22
               }
             }
           }
@@ -12423,7 +12779,7 @@
         },
         "y": {
           "type": "number",
-          "value": 225
+          "value": 231
         },
         "units": "pixels"
       }
@@ -12449,7 +12805,7 @@
         },
         "y": {
           "type": "number",
-          "value": 208
+          "value": 214
         },
         "units": "pixels"
       }
@@ -12472,7 +12828,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 89
+          "value": 90
         }
       }
     },
@@ -12493,7 +12849,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 23
+                "value": 22
               }
             }
           }
@@ -12512,7 +12868,7 @@
         },
         "y": {
           "type": "number",
-          "value": 227
+          "value": 233
         },
         "units": "pixels"
       }
@@ -12538,7 +12894,7 @@
         },
         "y": {
           "type": "number",
-          "value": 210
+          "value": 216
         },
         "units": "pixels"
       }
@@ -12601,7 +12957,7 @@
         },
         "y": {
           "type": "number",
-          "value": 228
+          "value": 234
         },
         "units": "pixels"
       }
@@ -12627,7 +12983,7 @@
         },
         "y": {
           "type": "number",
-          "value": 211
+          "value": 217
         },
         "units": "pixels"
       }
@@ -12690,7 +13046,7 @@
         },
         "y": {
           "type": "number",
-          "value": 230
+          "value": 236
         },
         "units": "pixels"
       }
@@ -12716,7 +13072,7 @@
         },
         "y": {
           "type": "number",
-          "value": 213
+          "value": 219
         },
         "units": "pixels"
       }
@@ -12779,7 +13135,7 @@
         },
         "y": {
           "type": "number",
-          "value": 231
+          "value": 237
         },
         "units": "pixels"
       }
@@ -12805,7 +13161,7 @@
         },
         "y": {
           "type": "number",
-          "value": 214
+          "value": 220
         },
         "units": "pixels"
       }
@@ -12868,7 +13224,7 @@
         },
         "y": {
           "type": "number",
-          "value": 233
+          "value": 239
         },
         "units": "pixels"
       }
@@ -12894,7 +13250,7 @@
         },
         "y": {
           "type": "number",
-          "value": 216
+          "value": 222
         },
         "units": "pixels"
       }
@@ -12917,7 +13273,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 90
+          "value": 91
         }
       }
     },
@@ -12938,7 +13294,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 22
+                "value": 21
               }
             }
           }
@@ -12957,7 +13313,7 @@
         },
         "y": {
           "type": "number",
-          "value": 234
+          "value": 240
         },
         "units": "pixels"
       }
@@ -12983,7 +13339,7 @@
         },
         "y": {
           "type": "number",
-          "value": 217
+          "value": 223
         },
         "units": "pixels"
       }
@@ -13006,7 +13362,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 90
+          "value": 91
         }
       }
     },
@@ -13027,7 +13383,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 22
+                "value": 21
               }
             }
           }
@@ -13046,7 +13402,7 @@
         },
         "y": {
           "type": "number",
-          "value": 236
+          "value": 242
         },
         "units": "pixels"
       }
@@ -13072,7 +13428,7 @@
         },
         "y": {
           "type": "number",
-          "value": 219
+          "value": 225
         },
         "units": "pixels"
       }
@@ -13095,7 +13451,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 90
+          "value": 91
         }
       }
     },
@@ -13116,7 +13472,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 22
+                "value": 21
               }
             }
           }
@@ -13135,7 +13491,7 @@
         },
         "y": {
           "type": "number",
-          "value": 237
+          "value": 243
         },
         "units": "pixels"
       }
@@ -13161,7 +13517,7 @@
         },
         "y": {
           "type": "number",
-          "value": 220
+          "value": 226
         },
         "units": "pixels"
       }
@@ -13184,7 +13540,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 90
+          "value": 91
         }
       }
     },
@@ -13205,7 +13561,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 22
+                "value": 21
               }
             }
           }
@@ -13224,7 +13580,7 @@
         },
         "y": {
           "type": "number",
-          "value": 239
+          "value": 245
         },
         "units": "pixels"
       }
@@ -13250,7 +13606,7 @@
         },
         "y": {
           "type": "number",
-          "value": 222
+          "value": 228
         },
         "units": "pixels"
       }
@@ -13313,7 +13669,7 @@
         },
         "y": {
           "type": "number",
-          "value": 240
+          "value": 246
         },
         "units": "pixels"
       }
@@ -13339,7 +13695,7 @@
         },
         "y": {
           "type": "number",
-          "value": 223
+          "value": 229
         },
         "units": "pixels"
       }
@@ -13402,7 +13758,7 @@
         },
         "y": {
           "type": "number",
-          "value": 242
+          "value": 248
         },
         "units": "pixels"
       }
@@ -13428,7 +13784,7 @@
         },
         "y": {
           "type": "number",
-          "value": 225
+          "value": 231
         },
         "units": "pixels"
       }
@@ -13491,7 +13847,7 @@
         },
         "y": {
           "type": "number",
-          "value": 243
+          "value": 249
         },
         "units": "pixels"
       }
@@ -13517,7 +13873,7 @@
         },
         "y": {
           "type": "number",
-          "value": 226
+          "value": 232
         },
         "units": "pixels"
       }
@@ -13580,7 +13936,7 @@
         },
         "y": {
           "type": "number",
-          "value": 245
+          "value": 251
         },
         "units": "pixels"
       }
@@ -13606,7 +13962,7 @@
         },
         "y": {
           "type": "number",
-          "value": 228
+          "value": 234
         },
         "units": "pixels"
       }
@@ -13629,7 +13985,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 91
+          "value": 92
         }
       }
     },
@@ -13650,7 +14006,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 21
+                "value": 20
               }
             }
           }
@@ -13669,7 +14025,7 @@
         },
         "y": {
           "type": "number",
-          "value": 246
+          "value": 252
         },
         "units": "pixels"
       }
@@ -13695,7 +14051,7 @@
         },
         "y": {
           "type": "number",
-          "value": 229
+          "value": 235
         },
         "units": "pixels"
       }
@@ -13718,7 +14074,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 91
+          "value": 92
         }
       }
     },
@@ -13739,7 +14095,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 21
+                "value": 20
               }
             }
           }
@@ -13758,7 +14114,7 @@
         },
         "y": {
           "type": "number",
-          "value": 248
+          "value": 254
         },
         "units": "pixels"
       }
@@ -13784,7 +14140,7 @@
         },
         "y": {
           "type": "number",
-          "value": 231
+          "value": 237
         },
         "units": "pixels"
       }
@@ -13807,7 +14163,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 91
+          "value": 92
         }
       }
     },
@@ -13828,7 +14184,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 21
+                "value": 20
               }
             }
           }
@@ -13847,7 +14203,7 @@
         },
         "y": {
           "type": "number",
-          "value": 249
+          "value": 255
         },
         "units": "pixels"
       }
@@ -13873,7 +14229,7 @@
         },
         "y": {
           "type": "number",
-          "value": 232
+          "value": 238
         },
         "units": "pixels"
       }
@@ -13896,7 +14252,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 91
+          "value": 92
         }
       }
     },
@@ -13917,7 +14273,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 21
+                "value": 20
               }
             }
           }
@@ -13936,7 +14292,7 @@
         },
         "y": {
           "type": "number",
-          "value": 251
+          "value": 257
         },
         "units": "pixels"
       }
@@ -13962,7 +14318,7 @@
         },
         "y": {
           "type": "number",
-          "value": 234
+          "value": 240
         },
         "units": "pixels"
       }
@@ -14025,7 +14381,7 @@
         },
         "y": {
           "type": "number",
-          "value": 252
+          "value": 256
         },
         "units": "pixels"
       }
@@ -14051,7 +14407,7 @@
         },
         "y": {
           "type": "number",
-          "value": 235
+          "value": 240
         },
         "units": "pixels"
       }
@@ -14114,7 +14470,7 @@
         },
         "y": {
           "type": "number",
-          "value": 254
+          "value": 257
         },
         "units": "pixels"
       }
@@ -14140,7 +14496,7 @@
         },
         "y": {
           "type": "number",
-          "value": 237
+          "value": 241
         },
         "units": "pixels"
       }
@@ -14203,7 +14559,7 @@
         },
         "y": {
           "type": "number",
-          "value": 255
+          "value": 258
         },
         "units": "pixels"
       }
@@ -14229,7 +14585,7 @@
         },
         "y": {
           "type": "number",
-          "value": 238
+          "value": 242
         },
         "units": "pixels"
       }
@@ -14292,7 +14648,7 @@
         },
         "y": {
           "type": "number",
-          "value": 257
+          "value": 258
         },
         "units": "pixels"
       }
@@ -14318,7 +14674,7 @@
         },
         "y": {
           "type": "number",
-          "value": 240
+          "value": 242
         },
         "units": "pixels"
       }
@@ -14341,7 +14697,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 92
+          "value": 93
         }
       }
     },
@@ -14362,7 +14718,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 20
+                "value": 19
               }
             }
           }
@@ -14381,7 +14737,7 @@
         },
         "y": {
           "type": "number",
-          "value": 256
+          "value": 258
         },
         "units": "pixels"
       }
@@ -14407,7 +14763,7 @@
         },
         "y": {
           "type": "number",
-          "value": 240
+          "value": 242
         },
         "units": "pixels"
       }
@@ -14430,7 +14786,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 92
+          "value": 93
         }
       }
     },
@@ -14451,7 +14807,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 20
+                "value": 19
               }
             }
           }
@@ -14470,7 +14826,7 @@
         },
         "y": {
           "type": "number",
-          "value": 257
+          "value": 259
         },
         "units": "pixels"
       }
@@ -14496,7 +14852,7 @@
         },
         "y": {
           "type": "number",
-          "value": 241
+          "value": 243
         },
         "units": "pixels"
       }
@@ -14519,7 +14875,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 92
+          "value": 93
         }
       }
     },
@@ -14540,7 +14896,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 20
+                "value": 19
               }
             }
           }
@@ -14559,7 +14915,7 @@
         },
         "y": {
           "type": "number",
-          "value": 258
+          "value": 260
         },
         "units": "pixels"
       }
@@ -14585,7 +14941,7 @@
         },
         "y": {
           "type": "number",
-          "value": 242
+          "value": 244
         },
         "units": "pixels"
       }
@@ -14608,7 +14964,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 92
+          "value": 93
         }
       }
     },
@@ -14629,7 +14985,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 20
+                "value": 19
               }
             }
           }
@@ -14648,7 +15004,7 @@
         },
         "y": {
           "type": "number",
-          "value": 258
+          "value": 260
         },
         "units": "pixels"
       }
@@ -14674,7 +15030,7 @@
         },
         "y": {
           "type": "number",
-          "value": 242
+          "value": 244
         },
         "units": "pixels"
       }
@@ -14737,7 +15093,7 @@
         },
         "y": {
           "type": "number",
-          "value": 258
+          "value": 260
         },
         "units": "pixels"
       }
@@ -14763,7 +15119,7 @@
         },
         "y": {
           "type": "number",
-          "value": 242
+          "value": 244
         },
         "units": "pixels"
       }
@@ -14826,7 +15182,7 @@
         },
         "y": {
           "type": "number",
-          "value": 259
+          "value": 261
         },
         "units": "pixels"
       }
@@ -14852,7 +15208,7 @@
         },
         "y": {
           "type": "number",
-          "value": 243
+          "value": 245
         },
         "units": "pixels"
       }
@@ -14915,7 +15271,7 @@
         },
         "y": {
           "type": "number",
-          "value": 260
+          "value": 262
         },
         "units": "pixels"
       }
@@ -14941,7 +15297,7 @@
         },
         "y": {
           "type": "number",
-          "value": 244
+          "value": 246
         },
         "units": "pixels"
       }
@@ -15004,7 +15360,7 @@
         },
         "y": {
           "type": "number",
-          "value": 260
+          "value": 262
         },
         "units": "pixels"
       }
@@ -15030,7 +15386,7 @@
         },
         "y": {
           "type": "number",
-          "value": 244
+          "value": 246
         },
         "units": "pixels"
       }
@@ -15053,7 +15409,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 93
+          "value": 94
         }
       }
     },
@@ -15074,7 +15430,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 19
+                "value": 18
               }
             }
           }
@@ -15093,7 +15449,7 @@
         },
         "y": {
           "type": "number",
-          "value": 260
+          "value": 262
         },
         "units": "pixels"
       }
@@ -15119,7 +15475,7 @@
         },
         "y": {
           "type": "number",
-          "value": 244
+          "value": 246
         },
         "units": "pixels"
       }
@@ -15142,7 +15498,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 93
+          "value": 94
         }
       }
     },
@@ -15163,7 +15519,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 19
+                "value": 18
               }
             }
           }
@@ -15182,7 +15538,7 @@
         },
         "y": {
           "type": "number",
-          "value": 261
+          "value": 263
         },
         "units": "pixels"
       }
@@ -15208,7 +15564,7 @@
         },
         "y": {
           "type": "number",
-          "value": 245
+          "value": 247
         },
         "units": "pixels"
       }
@@ -15231,7 +15587,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 93
+          "value": 94
         }
       }
     },
@@ -15252,7 +15608,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 19
+                "value": 18
               }
             }
           }
@@ -15271,7 +15627,7 @@
         },
         "y": {
           "type": "number",
-          "value": 262
+          "value": 264
         },
         "units": "pixels"
       }
@@ -15297,7 +15653,7 @@
         },
         "y": {
           "type": "number",
-          "value": 246
+          "value": 248
         },
         "units": "pixels"
       }
@@ -15320,7 +15676,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 93
+          "value": 94
         }
       }
     },
@@ -15341,7 +15697,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 19
+                "value": 18
               }
             }
           }
@@ -15360,7 +15716,7 @@
         },
         "y": {
           "type": "number",
-          "value": 262
+          "value": 264
         },
         "units": "pixels"
       }
@@ -15386,7 +15742,7 @@
         },
         "y": {
           "type": "number",
-          "value": 246
+          "value": 248
         },
         "units": "pixels"
       }
@@ -15449,7 +15805,7 @@
         },
         "y": {
           "type": "number",
-          "value": 262
+          "value": 264
         },
         "units": "pixels"
       }
@@ -15475,7 +15831,7 @@
         },
         "y": {
           "type": "number",
-          "value": 246
+          "value": 248
         },
         "units": "pixels"
       }
@@ -15538,7 +15894,7 @@
         },
         "y": {
           "type": "number",
-          "value": 263
+          "value": 265
         },
         "units": "pixels"
       }
@@ -15564,7 +15920,7 @@
         },
         "y": {
           "type": "number",
-          "value": 247
+          "value": 249
         },
         "units": "pixels"
       }
@@ -15627,7 +15983,7 @@
         },
         "y": {
           "type": "number",
-          "value": 264
+          "value": 266
         },
         "units": "pixels"
       }
@@ -15653,7 +16009,7 @@
         },
         "y": {
           "type": "number",
-          "value": 248
+          "value": 250
         },
         "units": "pixels"
       }
@@ -15716,7 +16072,7 @@
         },
         "y": {
           "type": "number",
-          "value": 264
+          "value": 266
         },
         "units": "pixels"
       }
@@ -15742,7 +16098,7 @@
         },
         "y": {
           "type": "number",
-          "value": 248
+          "value": 250
         },
         "units": "pixels"
       }
@@ -15765,7 +16121,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 94
+          "value": 95
         }
       }
     },
@@ -15786,7 +16142,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 18
+                "value": 17
               }
             }
           }
@@ -15805,7 +16161,7 @@
         },
         "y": {
           "type": "number",
-          "value": 264
+          "value": 266
         },
         "units": "pixels"
       }
@@ -15831,7 +16187,7 @@
         },
         "y": {
           "type": "number",
-          "value": 248
+          "value": 250
         },
         "units": "pixels"
       }
@@ -15854,7 +16210,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 94
+          "value": 95
         }
       }
     },
@@ -15875,7 +16231,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 18
+                "value": 17
               }
             }
           }
@@ -15894,7 +16250,7 @@
         },
         "y": {
           "type": "number",
-          "value": 265
+          "value": 267
         },
         "units": "pixels"
       }
@@ -15920,7 +16276,7 @@
         },
         "y": {
           "type": "number",
-          "value": 249
+          "value": 251
         },
         "units": "pixels"
       }
@@ -15943,7 +16299,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 94
+          "value": 95
         }
       }
     },
@@ -15964,7 +16320,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 18
+                "value": 17
               }
             }
           }
@@ -15983,7 +16339,7 @@
         },
         "y": {
           "type": "number",
-          "value": 266
+          "value": 268
         },
         "units": "pixels"
       }
@@ -16009,7 +16365,7 @@
         },
         "y": {
           "type": "number",
-          "value": 250
+          "value": 252
         },
         "units": "pixels"
       }
@@ -16032,7 +16388,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 94
+          "value": 95
         }
       }
     },
@@ -16053,7 +16409,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 18
+                "value": 17
               }
             }
           }
@@ -16072,7 +16428,7 @@
         },
         "y": {
           "type": "number",
-          "value": 266
+          "value": 268
         },
         "units": "pixels"
       }
@@ -16098,7 +16454,7 @@
         },
         "y": {
           "type": "number",
-          "value": 250
+          "value": 252
         },
         "units": "pixels"
       }
@@ -16161,7 +16517,7 @@
         },
         "y": {
           "type": "number",
-          "value": 266
+          "value": 268
         },
         "units": "pixels"
       }
@@ -16187,7 +16543,7 @@
         },
         "y": {
           "type": "number",
-          "value": 250
+          "value": 252
         },
         "units": "pixels"
       }
@@ -16250,7 +16606,7 @@
         },
         "y": {
           "type": "number",
-          "value": 267
+          "value": 269
         },
         "units": "pixels"
       }
@@ -16276,7 +16632,7 @@
         },
         "y": {
           "type": "number",
-          "value": 251
+          "value": 253
         },
         "units": "pixels"
       }
@@ -16339,7 +16695,7 @@
         },
         "y": {
           "type": "number",
-          "value": 268
+          "value": 270
         },
         "units": "pixels"
       }
@@ -16365,7 +16721,7 @@
         },
         "y": {
           "type": "number",
-          "value": 252
+          "value": 254
         },
         "units": "pixels"
       }
@@ -16428,7 +16784,7 @@
         },
         "y": {
           "type": "number",
-          "value": 268
+          "value": 270
         },
         "units": "pixels"
       }
@@ -16454,7 +16810,7 @@
         },
         "y": {
           "type": "number",
-          "value": 252
+          "value": 254
         },
         "units": "pixels"
       }
@@ -16477,7 +16833,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 95
+          "value": 96
         }
       }
     },
@@ -16498,7 +16854,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 17
+                "value": 16
               }
             }
           }
@@ -16517,7 +16873,7 @@
         },
         "y": {
           "type": "number",
-          "value": 268
+          "value": 270
         },
         "units": "pixels"
       }
@@ -16543,7 +16899,7 @@
         },
         "y": {
           "type": "number",
-          "value": 252
+          "value": 254
         },
         "units": "pixels"
       }
@@ -16566,7 +16922,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 95
+          "value": 96
         }
       }
     },
@@ -16587,7 +16943,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 17
+                "value": 16
               }
             }
           }
@@ -16606,7 +16962,7 @@
         },
         "y": {
           "type": "number",
-          "value": 269
+          "value": 271
         },
         "units": "pixels"
       }
@@ -16632,7 +16988,7 @@
         },
         "y": {
           "type": "number",
-          "value": 253
+          "value": 255
         },
         "units": "pixels"
       }
@@ -16655,7 +17011,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 95
+          "value": 96
         }
       }
     },
@@ -16676,7 +17032,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 17
+                "value": 16
               }
             }
           }
@@ -16695,7 +17051,7 @@
         },
         "y": {
           "type": "number",
-          "value": 270
+          "value": 272
         },
         "units": "pixels"
       }
@@ -16721,7 +17077,7 @@
         },
         "y": {
           "type": "number",
-          "value": 254
+          "value": 256
         },
         "units": "pixels"
       }
@@ -16744,7 +17100,7 @@
         "variable": "13",
         "value": {
           "type": "number",
-          "value": 95
+          "value": 96
         }
       }
     },
@@ -16765,7 +17121,7 @@
               "variable": "13",
               "value": {
                 "type": "number",
-                "value": 17
+                "value": 16
               }
             }
           }
@@ -16784,7 +17140,7 @@
         },
         "y": {
           "type": "number",
-          "value": 270
+          "value": 272
         },
         "units": "pixels"
       }
@@ -16810,7 +17166,7 @@
         },
         "y": {
           "type": "number",
-          "value": 254
+          "value": 256
         },
         "units": "pixels"
       }
@@ -16827,17 +17183,6 @@
       }
     },
     {
-      "id": "bb30bbfe-8b21-50d4-becc-9ee8a2204037",
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "13",
-        "value": {
-          "type": "number",
-          "value": 96
-        }
-      }
-    },
-    {
       "id": "db9b909c-bd20-57da-935c-894cbbc475e0",
       "command": "EVENT_IF_VALUE",
       "args": {
@@ -16848,352 +17193,7 @@
       "children": {
         "true": [
           {
-            "id": "782bed51-4a5a-5860-8d4c-d212eac44704",
-            "command": "EVENT_SET_VALUE",
-            "args": {
-              "variable": "13",
-              "value": {
-                "type": "number",
-                "value": 16
-              }
-            }
-          }
-        ],
-        "false": []
-      }
-    },
-    {
-      "id": "1c6a1b9a-7eec-5380-a260-8ebb0d7796d7",
-      "command": "EVENT_ACTOR_SET_POSITION",
-      "args": {
-        "actorId": "player",
-        "x": {
-          "type": "variable",
-          "value": "13"
-        },
-        "y": {
-          "type": "number",
-          "value": 270
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "63eec2af-c76a-5ab8-ba9e-11b92ccfd446",
-      "command": "EVENT_ACTOR_SET_FRAME",
-      "args": {
-        "actorId": "player",
-        "frame": {
-          "type": "number",
-          "value": 0
-        }
-      }
-    },
-    {
-      "id": "1226ff9f-9c5d-5002-9b9b-0f99c20c1dad",
-      "command": "EVENT_CAMERA_SET_POSITION",
-      "args": {
-        "x": {
-          "type": "number",
-          "value": 0
-        },
-        "y": {
-          "type": "number",
-          "value": 254
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "a9a0205c-55b8-52b0-8e82-2722929758c9",
-      "command": "EVENT_WAIT",
-      "args": {
-        "units": "frames",
-        "frames": {
-          "type": "number",
-          "value": 1
-        }
-      }
-    },
-    {
-      "id": "9120a4f3-699d-5f2a-9338-50147ec9f531",
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "13",
-        "value": {
-          "type": "number",
-          "value": 96
-        }
-      }
-    },
-    {
-      "id": "abcd3e03-b68e-5077-a185-8f58ab8a1998",
-      "command": "EVENT_IF_VALUE",
-      "args": {
-        "variable": "57",
-        "operator": "==",
-        "comparator": 1
-      },
-      "children": {
-        "true": [
-          {
-            "id": "9f73b050-63bb-5e88-9bdf-62aa7149e482",
-            "command": "EVENT_SET_VALUE",
-            "args": {
-              "variable": "13",
-              "value": {
-                "type": "number",
-                "value": 16
-              }
-            }
-          }
-        ],
-        "false": []
-      }
-    },
-    {
-      "id": "65b2f9c8-aa57-5e09-847e-c69e00da1cee",
-      "command": "EVENT_ACTOR_SET_POSITION",
-      "args": {
-        "actorId": "player",
-        "x": {
-          "type": "variable",
-          "value": "13"
-        },
-        "y": {
-          "type": "number",
-          "value": 271
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "110ee45b-241f-5ff0-b2cb-1076fa1ccaec",
-      "command": "EVENT_ACTOR_SET_FRAME",
-      "args": {
-        "actorId": "player",
-        "frame": {
-          "type": "number",
-          "value": 0
-        }
-      }
-    },
-    {
-      "id": "e08498c6-811d-5fd7-be78-cf70c8bfc3d0",
-      "command": "EVENT_CAMERA_SET_POSITION",
-      "args": {
-        "x": {
-          "type": "number",
-          "value": 0
-        },
-        "y": {
-          "type": "number",
-          "value": 255
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "cf968647-3f0f-595b-8af7-27a3bb2df197",
-      "command": "EVENT_WAIT",
-      "args": {
-        "units": "frames",
-        "frames": {
-          "type": "number",
-          "value": 1
-        }
-      }
-    },
-    {
-      "id": "ab623fba-78ad-5419-918d-0eeaa2402258",
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "13",
-        "value": {
-          "type": "number",
-          "value": 96
-        }
-      }
-    },
-    {
-      "id": "e2857c69-e33a-5c28-a1f4-5ad61e8461c1",
-      "command": "EVENT_IF_VALUE",
-      "args": {
-        "variable": "57",
-        "operator": "==",
-        "comparator": 1
-      },
-      "children": {
-        "true": [
-          {
-            "id": "01a71af4-4ba8-5a98-b761-95d043f6e52f",
-            "command": "EVENT_SET_VALUE",
-            "args": {
-              "variable": "13",
-              "value": {
-                "type": "number",
-                "value": 16
-              }
-            }
-          }
-        ],
-        "false": []
-      }
-    },
-    {
-      "id": "bb1ac853-609a-53f5-9c90-2f9e529b7263",
-      "command": "EVENT_ACTOR_SET_POSITION",
-      "args": {
-        "actorId": "player",
-        "x": {
-          "type": "variable",
-          "value": "13"
-        },
-        "y": {
-          "type": "number",
-          "value": 272
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "81a19702-35fc-565a-baf0-5eb57591075f",
-      "command": "EVENT_ACTOR_SET_FRAME",
-      "args": {
-        "actorId": "player",
-        "frame": {
-          "type": "number",
-          "value": 0
-        }
-      }
-    },
-    {
-      "id": "f2516773-a576-5970-b998-adeb523c22af",
-      "command": "EVENT_CAMERA_SET_POSITION",
-      "args": {
-        "x": {
-          "type": "number",
-          "value": 0
-        },
-        "y": {
-          "type": "number",
-          "value": 256
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "1eababbf-7b6f-570c-bacf-1a39767efb1e",
-      "command": "EVENT_WAIT",
-      "args": {
-        "units": "frames",
-        "frames": {
-          "type": "number",
-          "value": 1
-        }
-      }
-    },
-    {
-      "id": "55ff9ffc-3cd4-5995-b5e3-9f417dfbc33d",
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "13",
-        "value": {
-          "type": "number",
-          "value": 96
-        }
-      }
-    },
-    {
-      "id": "549fdeb1-d8fd-5d00-a900-65ac8a844651",
-      "command": "EVENT_IF_VALUE",
-      "args": {
-        "variable": "57",
-        "operator": "==",
-        "comparator": 1
-      },
-      "children": {
-        "true": [
-          {
-            "id": "f737a3e4-20bf-544b-b5b9-47abb9a2d2c5",
-            "command": "EVENT_SET_VALUE",
-            "args": {
-              "variable": "13",
-              "value": {
-                "type": "number",
-                "value": 16
-              }
-            }
-          }
-        ],
-        "false": []
-      }
-    },
-    {
-      "id": "988a11e5-52d1-598d-b3dc-3864bc071bb4",
-      "command": "EVENT_ACTOR_SET_POSITION",
-      "args": {
-        "actorId": "player",
-        "x": {
-          "type": "variable",
-          "value": "13"
-        },
-        "y": {
-          "type": "number",
-          "value": 272
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "0ff75e8c-3c81-5b33-a50b-591733c6e6e4",
-      "command": "EVENT_ACTOR_SET_FRAME",
-      "args": {
-        "actorId": "player",
-        "frame": {
-          "type": "number",
-          "value": 0
-        }
-      }
-    },
-    {
-      "id": "3501f0c9-5aa1-5428-a2d5-92c0f430edff",
-      "command": "EVENT_CAMERA_SET_POSITION",
-      "args": {
-        "x": {
-          "type": "number",
-          "value": 0
-        },
-        "y": {
-          "type": "number",
-          "value": 256
-        },
-        "units": "pixels"
-      }
-    },
-    {
-      "id": "64eb7820-5b2f-5cce-8704-72c515ccd30f",
-      "command": "EVENT_WAIT",
-      "args": {
-        "units": "frames",
-        "frames": {
-          "type": "number",
-          "value": 1
-        }
-      }
-    },
-    {
-      "id": "1cf09be8-2501-56ca-9677-ee397b97fde5",
-      "command": "EVENT_IF_VALUE",
-      "args": {
-        "variable": "57",
-        "operator": "==",
-        "comparator": 1
-      },
-      "children": {
-        "true": [
-          {
-            "id": "7a6ca648-edcd-5ce2-95a5-bdd13d764c8f",
+            "id": "bb30bbfe-8b21-50d4-becc-9ee8a2204037",
             "command": "EVENT_GBVM_SCRIPT",
             "args": {
               "script": ".globl ___bank_scene_flight_right, _scene_flight_right\nVM_RAISE EXCEPTION_CHANGE_SCENE, 3\n.db ___bank_scene_flight_right\n.dw _scene_flight_right",
@@ -17208,7 +17208,7 @@
         ],
         "false": [
           {
-            "id": "07d6af47-4152-5eb6-bd93-1c264a0dc404",
+            "id": "782bed51-4a5a-5860-8d4c-d212eac44704",
             "command": "EVENT_GBVM_SCRIPT",
             "args": {
               "script": ".globl ___bank_scene_flight, _scene_flight\nVM_RAISE EXCEPTION_CHANGE_SCENE, 3\n.db ___bank_scene_flight\n.dw _scene_flight",
