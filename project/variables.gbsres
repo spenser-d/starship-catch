@@ -1,0 +1,291 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "1",
+      "name": "mode",
+      "symbol": "var_mode"
+    },
+    {
+      "id": "2",
+      "name": "phase",
+      "symbol": "var_phase"
+    },
+    {
+      "id": "3",
+      "name": "x",
+      "symbol": "var_x"
+    },
+    {
+      "id": "4",
+      "name": "y",
+      "symbol": "var_y"
+    },
+    {
+      "id": "5",
+      "name": "vx",
+      "symbol": "var_vx"
+    },
+    {
+      "id": "6",
+      "name": "vy",
+      "symbol": "var_vy"
+    },
+    {
+      "id": "7",
+      "name": "prev_y",
+      "symbol": "var_prev_y"
+    },
+    {
+      "id": "8",
+      "name": "tilt",
+      "symbol": "var_tilt"
+    },
+    {
+      "id": "9",
+      "name": "fuel",
+      "symbol": "var_fuel"
+    },
+    {
+      "id": "10",
+      "name": "thrust",
+      "symbol": "var_thrust"
+    },
+    {
+      "id": "11",
+      "name": "arms",
+      "symbol": "var_arms"
+    },
+    {
+      "id": "12",
+      "name": "tick",
+      "symbol": "var_tick"
+    },
+    {
+      "id": "13",
+      "name": "px",
+      "symbol": "var_px"
+    },
+    {
+      "id": "14",
+      "name": "py",
+      "symbol": "var_py"
+    },
+    {
+      "id": "15",
+      "name": "cam_y",
+      "symbol": "var_cam_y"
+    },
+    {
+      "id": "16",
+      "name": "outcome",
+      "symbol": "var_outcome"
+    },
+    {
+      "id": "17",
+      "name": "reason",
+      "symbol": "var_reason"
+    },
+    {
+      "id": "18",
+      "name": "score",
+      "symbol": "var_score"
+    },
+    {
+      "id": "19",
+      "name": "perfect",
+      "symbol": "var_perfect"
+    },
+    {
+      "id": "20",
+      "name": "best_normal",
+      "symbol": "var_best_normal"
+    },
+    {
+      "id": "21",
+      "name": "best_hard",
+      "symbol": "var_best_hard"
+    },
+    {
+      "id": "22",
+      "name": "align_score",
+      "symbol": "var_align_score"
+    },
+    {
+      "id": "23",
+      "name": "soft_score",
+      "symbol": "var_soft_score"
+    },
+    {
+      "id": "24",
+      "name": "fuel_score",
+      "symbol": "var_fuel_score"
+    },
+    {
+      "id": "25",
+      "name": "abs_vx",
+      "symbol": "var_abs_vx"
+    },
+    {
+      "id": "26",
+      "name": "abs_vy",
+      "symbol": "var_abs_vy"
+    },
+    {
+      "id": "27",
+      "name": "dx",
+      "symbol": "var_dx"
+    },
+    {
+      "id": "28",
+      "name": "temp",
+      "symbol": "var_temp"
+    },
+    {
+      "id": "29",
+      "name": "temp2",
+      "symbol": "var_temp2"
+    },
+    {
+      "id": "30",
+      "name": "timer",
+      "symbol": "var_timer"
+    },
+    {
+      "id": "31",
+      "name": "choice",
+      "symbol": "var_choice"
+    },
+    {
+      "id": "32",
+      "name": "intro_skip",
+      "symbol": "var_intro_skip"
+    },
+    {
+      "id": "33",
+      "name": "input_latch",
+      "symbol": "var_input_latch"
+    },
+    {
+      "id": "34",
+      "name": "fuel_percent",
+      "symbol": "var_fuel_percent"
+    },
+    {
+      "id": "35",
+      "name": "speed",
+      "symbol": "var_speed"
+    },
+    {
+      "id": "36",
+      "name": "drift",
+      "symbol": "var_drift"
+    },
+    {
+      "id": "37",
+      "name": "altitude",
+      "symbol": "var_altitude"
+    },
+    {
+      "id": "38",
+      "name": "arm_percent",
+      "symbol": "var_arm_percent"
+    },
+    {
+      "id": "39",
+      "name": "score_percent",
+      "symbol": "var_score_percent"
+    },
+    {
+      "id": "40",
+      "name": "hud_tick",
+      "symbol": "var_hud_tick"
+    },
+    {
+      "id": "41",
+      "name": "best_percent",
+      "symbol": "var_best_percent"
+    },
+    {
+      "id": "42",
+      "name": "pause_choice",
+      "symbol": "var_pause_choice"
+    },
+    {
+      "id": "43",
+      "name": "hud_thread",
+      "symbol": "var_hud_thread"
+    },
+    {
+      "id": "44",
+      "name": "layer_set",
+      "symbol": "var_layer_set"
+    },
+    {
+      "id": "45",
+      "name": "side_thrust",
+      "symbol": "var_side_thrust"
+    },
+    {
+      "id": "46",
+      "name": "catch_lock",
+      "symbol": "var_catch_lock"
+    },
+    {
+      "id": "47",
+      "name": "side_clock",
+      "symbol": "var_side_clock"
+    },
+    {
+      "id": "48",
+      "name": "side_command",
+      "symbol": "var_side_command"
+    },
+    {
+      "id": "49",
+      "name": "entry_pending",
+      "symbol": "var_entry_pending"
+    },
+    {
+      "id": "50",
+      "name": "engine_stage",
+      "symbol": "var_engine_stage"
+    },
+    {
+      "id": "51",
+      "name": "engine_count",
+      "symbol": "var_engine_count"
+    },
+    {
+      "id": "52",
+      "name": "vertical_fraction",
+      "symbol": "var_vertical_fraction"
+    },
+    {
+      "id": "53",
+      "name": "fuel_fraction",
+      "symbol": "var_fuel_fraction"
+    },
+    {
+      "id": "54",
+      "name": "side_fraction",
+      "symbol": "var_side_fraction"
+    },
+    {
+      "id": "55",
+      "name": "main_impulse",
+      "symbol": "var_main_impulse"
+    },
+    {
+      "id": "56",
+      "name": "main_paid",
+      "symbol": "var_main_paid"
+    },
+    {
+      "id": "57",
+      "name": "tower_side",
+      "symbol": "var_tower_side"
+    }
+  ],
+  "constants": []
+}

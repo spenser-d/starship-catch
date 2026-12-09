@@ -1,0 +1,133 @@
+{
+  "_resourceType": "sprite",
+  "id": "11491d06-9d60-589f-b46d-15f0b63ab776",
+  "name": "Tower_Arrow",
+  "symbol": "sprite_tower_arrow",
+  "states": [
+    {
+      "id": "6be06bae-19bd-585a-aa48-4fe7bdfbe203",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "fb0ddc43-78db-521a-9b3b-d8cb3e4f9f81",
+          "frames": [
+            {
+              "id": "ebc3fcb2-fae5-5d1e-bf18-40cf8525f894",
+              "tiles": [
+                {
+                  "id": "877168b2-b55b-5cc2-a2c5-c87dca918182",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "2c845abe-6485-5a28-9813-22cc226fab95",
+              "tiles": [
+                {
+                  "id": "bb2acb18-bd01-5e25-8c4c-b71470cc67f0",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edd826c6-c446-54d1-82be-90ac43d96bdf",
+          "frames": [
+            {
+              "id": "862dd59c-0616-5472-a8af-c41deef2715e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a6440c0f-5200-50db-a255-3b839a3c0c9f",
+          "frames": [
+            {
+              "id": "ed9882ad-8bd4-5f7e-a7d6-0cc107e4c32c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ace8f826-9584-5543-b6d9-759d39da8bd7",
+          "frames": [
+            {
+              "id": "28eaad02-5e66-5a4c-9105-18f08107b712",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3bc9e5bb-85d3-503c-8203-ad5561469f19",
+          "frames": [
+            {
+              "id": "6d616446-a353-5dac-bd0a-ffb20f4c41d3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "115b7c17-48ee-5881-80ae-d8add66504ce",
+          "frames": [
+            {
+              "id": "0e427873-927e-5f80-aa79-b4accde5c005",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3230ed61-b7d3-5d3b-b108-fee025aa7ec7",
+          "frames": [
+            {
+              "id": "2b158ae5-f523-5bae-88d4-d826a1124734",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "017d21e5-2b29-50fb-b240-9bb761791c13",
+          "frames": [
+            {
+              "id": "087569ad-6fdf-5d4e-8570-08c795a9c930",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": -8,
+  "canvasWidth": 8,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 8,
+  "boundsHeight": 16,
+  "animSpeed": 255,
+  "filename": "tower_arrow.png",
+  "width": 8,
+  "height": 16
+}

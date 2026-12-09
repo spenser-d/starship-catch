@@ -1,0 +1,181 @@
+{
+  "change": "Offscreen tower arrow, Normal left tower, random mirrored Hard layouts",
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 262144,
+    "sha256": "0dddf6c6d66689fccd9561b6d16a3e5c0dd204a5b086ef2034fbc54f75869c66",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 3,
+    "declaredRomSizeBytes": 262144,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 158,
+    "computedHeaderChecksum": 158,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "webSourceRevision": "b8f59689c7ca99d0412607cdc395bc2b0a4051a1cc297c6aab72349931c336e9",
+  "selection": {
+    "normal": {
+      "frame": 436,
+      "scene": "Flight",
+      "phase": 2,
+      "tick": 0,
+      "mode": 0,
+      "tower_side": 0,
+      "fuel": 180
+    },
+    "hardRight": {
+      "frame": 443,
+      "scene": "Flight Right",
+      "phase": 2,
+      "tick": 0,
+      "mode": 1,
+      "tower_side": 1,
+      "fuel": 180
+    },
+    "hardLeft": {
+      "frame": 449,
+      "scene": "Flight",
+      "phase": 2,
+      "tick": 0,
+      "mode": 1,
+      "tower_side": 0,
+      "fuel": 180
+    }
+  },
+  "nativeChecks": {
+    "normal": {
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 1054,
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 0,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "score": 1000,
+        "fuel": 78,
+        "arms": 24,
+        "perfect": 1
+      },
+      "hudOffscreen": "e6ded9e1cfdcc0c0cbdcd7ddc0d9dacfd8c0c0c0",
+      "hudAfterTowerVisible": "cbdcd7ddc0cdd6d9ddd3d8d1c0c0e9e8e8e8e8c0",
+      "peakSampledObjectsPerScanline": 10,
+      "overLimitScanlines": 0
+    },
+    "hardLeft": {
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 1067,
+        "scene": "Flight",
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 0,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "score": 1000,
+        "fuel": 78,
+        "arms": 24,
+        "perfect": 1
+      },
+      "hudOffscreen": "e6ded9e1cfdcc0c0cbdcd7ddc0d9dacfd8c0c0c0",
+      "hudAfterTowerVisible": "cbdcd7ddc0cdd6d9ddd3d8d1c0c0e9e8e8e8e8c0",
+      "peakSampledObjectsPerScanline": 10,
+      "overLimitScanlines": 0
+    },
+    "hardRight": {
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 1061,
+        "scene": "Flight Right",
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 1,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "score": 1000,
+        "fuel": 78,
+        "arms": 24,
+        "perfect": 1
+      },
+      "hudOffscreen": "ded9e1cfdce7c0c0cbdcd7ddc0d9dacfd8c0c0c0",
+      "hudAfterTowerVisible": "cbdcd7ddc0cdd6d9ddd3d8d1c0c0e9e8e8e8e8c0",
+      "peakSampledObjectsPerScanline": 10,
+      "overLimitScanlines": 0
+    }
+  },
+  "rightRetry": {
+    "frame": 1482,
+    "scene": "Flight Right",
+    "phase": 2,
+    "tick": 0,
+    "fuel": 180,
+    "fuel_fraction": 0,
+    "tower_side": 1,
+    "engine_stage": 0
+  },
+  "gates": {
+    "normal": {
+      "frame": 1394,
+      "scene": "Secured",
+      "phase": 3,
+      "score": 1000,
+      "tower_side": 0,
+      "mode": 0
+    },
+    "hardLeft": {
+      "frame": 1407,
+      "scene": "Secured",
+      "phase": 3,
+      "score": 1000,
+      "tower_side": 0,
+      "mode": 1
+    },
+    "hardRight": {
+      "frame": 1401,
+      "scene": "Secured Right",
+      "phase": 3,
+      "score": 1000,
+      "tower_side": 1,
+      "mode": 1
+    }
+  },
+  "hud": {
+    "towerVisibleAtShipPixelY": 368,
+    "fullArmTilesVisibleAtShipPixelY": 392,
+    "glyphTiles": 63,
+    "windowAttributes": "0x8F"
+  },
+  "hostChecks": {
+    "variedStates": 2000,
+    "mirroredCatches": 5,
+    "gasDirectionAndControls": true,
+    "normalAndHardAndHardRightEventParity": true
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/random-right-tower-catch.gif",
+    "sha256": "c83fb8dd773746dfc2f6ed9ff373621eac790708babc8a48555bca37779628c7",
+    "frameCount": 257,
+    "sourceFrameCount": 300,
+    "startFrame": 121,
+    "endFrame": 1401,
+    "durationMs": 21450,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-0dee949d-0faf-465f-bb97-8191a7aaf805",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 1866,
+    "lastEvidenceFrame": 1866,
+    "partialRecording": false
+  }
+}

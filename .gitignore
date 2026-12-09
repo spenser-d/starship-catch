@@ -1,0 +1,21 @@
+# Generated builds, except the current playable ROM and browser export.
+/build/*
+!/build/rom/
+/build/rom/*
+!/build/rom/starship-catch.gb
+!/build/web/
+/build/web/.codex-web-build.json
+
+# Local play, recording caches, and backups.
+/save-states/
+/artifacts/playtests/
+/artifacts/recording-archives/
+/artifacts/.recording-access/
+/artifacts/backups/
+
+# Machine-local files.
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*

@@ -1,0 +1,213 @@
+{
+  "game": "Starship Catch",
+  "deliveryRom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sha256": "c14a96f04d4a5326bbab5bbc9a29efdb40e108badb005bdbe2d9467c37f9e809",
+    "gbcOnly": true,
+    "validHeader": true,
+    "sizeBytes": 131072
+  },
+  "tools": "ModRetro Chromatic project creation/inspection/refresh, official ROM and web builds, source-aware PyBoy run/step/debug/inspect/review/clip, built-in browser preview",
+  "nativeBehaviorVerification": {
+    "romSha256": "a4765f180819ba4fe825d50af64a78771b78ff8a7421bfa1136df915c348b227",
+    "normal": {
+      "frame": 4579,
+      "scene": "Flight",
+      "v": {
+        "phase": 3,
+        "tick": 5,
+        "y": 4352,
+        "x": 1180,
+        "vx": 0,
+        "vy": 1,
+        "fuel": 1156,
+        "outcome": 1,
+        "score": 1000,
+        "perfect": 1,
+        "mode": 0,
+        "arms": 24,
+        "best_hard": 1000,
+        "best_normal": 1000
+      },
+      "simulationTicks": 1925,
+      "hardwareFlightFrames": 2053
+    },
+    "hard": {
+      "frame": 2225,
+      "scene": "Flight",
+      "v": {
+        "phase": 3,
+        "tick": 5,
+        "y": 4352,
+        "x": 1180,
+        "vx": 0,
+        "vy": 1,
+        "fuel": 1156,
+        "outcome": 1,
+        "score": 1000,
+        "perfect": 1,
+        "mode": 1,
+        "arms": 24,
+        "best_hard": 1000,
+        "best_normal": 0
+      },
+      "simulationTicks": 1925,
+      "hardwareFlightFrames": 2049
+    },
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-fc3b8668-9613-49c6-b014-ec434d1fdf89",
+    "sessionId": "293be49170d8486aa6287b07f5e1b48c",
+    "finalCueOnlyChange": "Delivery adds a three-character read-only steering cue to the native HUD; gameplay, capture, scoring and particles unchanged."
+  },
+  "regression": {
+    "nativeCParity": "Two 1925-update perfect runs, 2000 varied state/input cases, pause freezing, logical 120-frame banana lifecycle.",
+    "retry": [
+      {
+        "name": "phase",
+        "value": 2
+      },
+      {
+        "name": "mode",
+        "value": 1
+      },
+      {
+        "name": "tick",
+        "value": 0
+      },
+      {
+        "name": "fuel",
+        "value": 1800
+      },
+      {
+        "name": "x",
+        "value": 1792
+      },
+      {
+        "name": "y",
+        "value": 640
+      },
+      {
+        "name": "arms",
+        "value": 0
+      },
+      {
+        "name": "score",
+        "value": 0
+      },
+      {
+        "name": "best_hard",
+        "value": 1000
+      }
+    ],
+    "pause": {
+      "unchangedForHardwareFrames": 120,
+      "values": [
+        {
+          "name": "phase",
+          "value": 6
+        },
+        {
+          "name": "x",
+          "value": 1792
+        },
+        {
+          "name": "y",
+          "value": 654
+        },
+        {
+          "name": "fuel",
+          "value": 1800
+        },
+        {
+          "name": "tick",
+          "value": 7
+        }
+      ]
+    },
+    "failure": [
+      {
+        "name": "phase",
+        "value": 5
+      },
+      {
+        "name": "outcome",
+        "value": 2
+      },
+      {
+        "name": "score",
+        "value": 0
+      },
+      {
+        "name": "perfect",
+        "value": 0
+      },
+      {
+        "name": "reason",
+        "value": 3
+      },
+      {
+        "name": "best_hard",
+        "value": 1000
+      }
+    ]
+  },
+  "rendering": {
+    "catchPeakObjectsPerScanline": 10,
+    "catchOverLimitScanlines": 0,
+    "celebrationSampledPeakObjectsPerScanline": 9,
+    "celebrationOverLimitScanlines": 0,
+    "celebrationHardwareDurationFrames": 121,
+    "celebrationSamplingEveryHardwareFrames": 2,
+    "finalHudSmoke": [
+      {
+        "name": "phase",
+        "value": 2
+      },
+      {
+        "name": "tick",
+        "value": 7
+      },
+      {
+        "name": "fuel",
+        "value": 1800
+      },
+      {
+        "name": "x",
+        "value": 1792
+      },
+      {
+        "name": "y",
+        "value": 730
+      }
+    ]
+  },
+  "preview": {
+    "url": "http://127.0.0.1:53603/e2cece1c8ff3d60b9bc6b5a504b7c74e6c06f9109f538c2013fcdcdc6f066cba/",
+    "romSha256": "1f893a1f9f67579bcae0da4d4f8575a14fed7d7166a6e98d9bd63dc0efb4b1f5",
+    "sourceRevision": "a4f149328984c71111f92293700e2c4404a1361ba61205e2d9291ffcb9024fc1"
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/perfect-catch-final.gif",
+    "sha256": "a3b0c3aabb138ac6939ef092a66986682dbd19af88554d30fa45f14f446e9dc1",
+    "frameCount": 21,
+    "sourceFrameCount": 28,
+    "startFrame": 4579,
+    "endFrame": 4764,
+    "durationMs": 3110,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-fc3b8668-9613-49c6-b014-ec434d1fdf89",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 4764,
+    "lastEvidenceFrame": 4764,
+    "partialRecording": false
+  },
+  "projectHealth": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "limitations": [
+    "Physical Chromatic appearance/performance and cartridge flashing were not tested.",
+    "Sound cues compile; audio was not assessed by the headless tests.",
+    "GIF holds real retained samples; it does not synthesize intervening emulator frames."
+  ]
+}

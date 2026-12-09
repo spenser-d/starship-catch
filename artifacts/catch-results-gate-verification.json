@@ -1,0 +1,76 @@
+{
+  "change": "FreshA advances successful catch confirmation toCAUGHT/BEST",
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 131072,
+    "sha256": "25e4bf5bbbe8ed8ed0684096ba812c3fbcf0c7d062d03c088f217a7455c6b2c9",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 2,
+    "declaredRomSizeBytes": 131072,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 159,
+    "computedHeaderChecksum": 159,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "sourceRevision": "8a1382d67cb20455d0e2bfeed288475d4f4a6f23a4b62db6e71b9b71a714c1dd",
+  "perfectCatch": {
+    "segment": 5,
+    "offset": 0,
+    "prevTick": 20,
+    "executed": 548,
+    "last": {
+      "frame": 1052,
+      "phase": 3,
+      "tick": 20,
+      "score": 1000,
+      "outcome": 1
+    }
+  },
+  "ordinaryCatch": {
+    "segment": 2,
+    "offset": 0,
+    "prevTick": 20,
+    "executed": 452,
+    "last": {
+      "frame": 944,
+      "phase": 3,
+      "tick": 20,
+      "score": 600,
+      "outcome": 1
+    }
+  },
+  "heldLandingA": {
+    "frame": 1412,
+    "phase": 3,
+    "score": 1000,
+    "input_latch": 1
+  },
+  "neutralAndBStartWait": {
+    "frame": 1652,
+    "phase": 3,
+    "score": 1000,
+    "input_latch": 0
+  },
+  "perfectSummary": {
+    "frame": 1707,
+    "phase": 5,
+    "score": 1000,
+    "score_percent": 100,
+    "best_percent": 100
+  },
+  "ordinaryWait": {
+    "frame": 1304,
+    "phase": 3,
+    "score": 600,
+    "input_latch": 0
+  },
+  "notes": "Banana burst finishes before perfect confirmation gate. Prompt readsA:RESULTS. Release/press/release A consumed before score dialogue, preventing one hold from dismissing both screens."
+}

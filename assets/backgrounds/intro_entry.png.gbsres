@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "1ddfed3e-cdb5-59bb-b204-0f6c35e3bb02",
+  "name": "Intro Entry",
+  "symbol": "bg_intro_entry",
+  "tileColors": "0057+014+043+02!042+012+04!00!046+014+043+01!054+06!044+01b+04!053+06!02!048+014+046+06!047+019+044+013+044+01d+04a+018+044+02!03!045+03!04!012+03!012+043+032+02!033+043+033+01!033+043+038+01!039+04!032d3+",
+  "filename": "intro_entry.png",
+  "width": 20,
+  "height": 50,
+  "imageWidth": 160,
+  "imageHeight": 400,
+  "autoColor": false
+}

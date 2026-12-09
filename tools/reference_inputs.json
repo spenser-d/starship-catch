@@ -1,0 +1,182 @@
+{
+  "normal": {
+    "frames": 548,
+    "seconds": 9.13,
+    "final": {
+      "mode": 0,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "tilt": 0,
+      "fuel": 78,
+      "arms": 24,
+      "tick": 20,
+      "outcome": 1,
+      "reason": 0,
+      "score": 1000,
+      "perfect": 1,
+      "phase": 3,
+      "side_thrust": 0,
+      "catch_lock": 0,
+      "side_clock": 0,
+      "side_command": 0,
+      "engine_stage": 2,
+      "engine_count": 1,
+      "vertical_fraction": -90,
+      "fuel_fraction": 32,
+      "side_fraction": 0,
+      "main_impulse": 30,
+      "main_paid": 96,
+      "tower_side": 0
+    },
+    "inputs": [
+      {
+        "buttons": [
+          "left"
+        ],
+        "frames": 107
+      },
+      {
+        "buttons": [],
+        "frames": 294
+      },
+      {
+        "buttons": [
+          "a"
+        ],
+        "frames": 123
+      },
+      {
+        "buttons": [],
+        "frames": 13
+      },
+      {
+        "buttons": [
+          "a"
+        ],
+        "frames": 11
+      }
+    ]
+  },
+  "hard": {
+    "frames": 548,
+    "seconds": 9.13,
+    "final": {
+      "mode": 1,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "tilt": 0,
+      "fuel": 78,
+      "arms": 24,
+      "tick": 20,
+      "outcome": 1,
+      "reason": 0,
+      "score": 1000,
+      "perfect": 1,
+      "phase": 3,
+      "side_thrust": 0,
+      "catch_lock": 0,
+      "side_clock": 0,
+      "side_command": 0,
+      "engine_stage": 2,
+      "engine_count": 1,
+      "vertical_fraction": -90,
+      "fuel_fraction": 32,
+      "side_fraction": 0,
+      "main_impulse": 30,
+      "main_paid": 96,
+      "tower_side": 0
+    },
+    "inputs": [
+      {
+        "buttons": [
+          "left"
+        ],
+        "frames": 107
+      },
+      {
+        "buttons": [],
+        "frames": 294
+      },
+      {
+        "buttons": [
+          "a"
+        ],
+        "frames": 123
+      },
+      {
+        "buttons": [],
+        "frames": 13
+      },
+      {
+        "buttons": [
+          "a"
+        ],
+        "frames": 11
+      }
+    ]
+  },
+  "hard_right": {
+    "frames": 548,
+    "seconds": 9.13,
+    "final": {
+      "mode": 1,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "tilt": 0,
+      "fuel": 78,
+      "arms": 24,
+      "tick": 20,
+      "outcome": 1,
+      "reason": 0,
+      "score": 1000,
+      "perfect": 1,
+      "phase": 3,
+      "side_thrust": 0,
+      "catch_lock": 0,
+      "side_clock": 0,
+      "side_command": 0,
+      "engine_stage": 2,
+      "engine_count": 1,
+      "vertical_fraction": -90,
+      "fuel_fraction": 32,
+      "side_fraction": 0,
+      "main_impulse": 30,
+      "main_paid": 96,
+      "tower_side": 1
+    },
+    "inputs": [
+      {
+        "buttons": [
+          "right"
+        ],
+        "frames": 107
+      },
+      {
+        "buttons": [],
+        "frames": 294
+      },
+      {
+        "buttons": [
+          "a"
+        ],
+        "frames": 123
+      },
+      {
+        "buttons": [],
+        "frames": 13
+      },
+      {
+        "buttons": [
+          "a"
+        ],
+        "frames": 11
+      }
+    ]
+  }
+}

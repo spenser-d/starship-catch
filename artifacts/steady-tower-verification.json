@@ -1,0 +1,128 @@
+{
+  "change": "Pinned TOWER card and directional arrow; independent of world camera and tile alignment.",
+  "nativeRom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sha256": "b1878a7174e8908e79b8f977307bf9e2fa9ff4c53d956bc5e43b8e5fd17c6a31",
+    "sizeBytes": 262144
+  },
+  "screenCoordinates": {
+    "y": 8,
+    "leftObjectXs": [
+      8,
+      16,
+      24,
+      32,
+      40
+    ],
+    "rightObjectXs": [
+      112,
+      120,
+      128,
+      136,
+      144
+    ]
+  },
+  "nativePlaytest": {
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-634e0988-04c4-4bd0-a4bf-126e164754e6",
+    "sessionId": "7d8df37ff2874f94b4a48c6f739d04a6",
+    "outcome": "passed",
+    "assessment": "Pinned tower marker OAM coordinates remain at y8 across all8 camera pixel remainders on both Normal layouts. Both references score1000/fuel78. Peak scanline objects10, zero overflows. Marker hides on pause and resumes at the same position, including ascent. Compiled graphics allocation162/164 per bank.",
+    "eventCount": 4287,
+    "eventDigest": "9211029291238775d59c13ccdfa0b4479b319012bba01831af9d71e18d5b46a0",
+    "leftNormal": {
+      "branchId": "branch-0002",
+      "score": 1000,
+      "fuelRemaining": 78,
+      "cameraPixelRemaindersChecked": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "rightNormal": {
+      "branchId": "branch-0001",
+      "score": 1000,
+      "fuelRemaining": 78,
+      "markerSamples": 81,
+      "cameraPixelRemaindersChecked": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "peakObjectsPerScanline": 10,
+    "overLimitScanlines": 0,
+    "pauseMarkerObjects": 0,
+    "resumedAscentMarkerY": 8
+  },
+  "graphicsBudget": {
+    "romSha256": "b1878a7174e8908e79b8f977307bf9e2fa9ff4c53d956bc5e43b8e5fd17c6a31",
+    "layouts": {
+      "left": {
+        "allocated": 162,
+        "available": 164,
+        "spare": 2,
+        "sprites": {
+          "entry_ship": 40,
+          "ship": 38,
+          "exhaust": 24,
+          "arms": 34,
+          "rear_tip": 16,
+          "banana": 4,
+          "tower_tag": 4,
+          "tower_arrow": 2
+        }
+      },
+      "_right": {
+        "allocated": 162,
+        "available": 164,
+        "spare": 2,
+        "sprites": {
+          "entry_ship": 40,
+          "ship": 38,
+          "exhaust": 24,
+          "arms_right": 34,
+          "rear_tip_right": 16,
+          "banana": 4,
+          "tower_tag": 4,
+          "tower_arrow": 2
+        }
+      }
+    }
+  },
+  "clip": {
+    "branchId": "branch-0001",
+    "bytes": 847634,
+    "endFrame": 1539,
+    "lastEvidenceFrame": 1539,
+    "partialRecording": false,
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/steady-tower-right.gif",
+    "recordingFinalFrame": 1539,
+    "sha256": "45d5974093de8bcfed543e313952b22c9b0ef008d4c43f1f8e36ba49d2820ce0",
+    "startFrame": 581
+  },
+  "leftClip": {
+    "created": false,
+    "reason": "Clip export exceeded recording byte limit; original native frames remain retained."
+  },
+  "web": {
+    "sourceRevision": "c7428fb39da12188dc9930b86b14b7b3df09dda4703b64f59e90895b1ac4616d",
+    "romSha256": "1d1fdef0849ac5c52b08b61583522ddeb886369a5f99444649dd86d7825c5b1a",
+    "runtimeSha256": "69aa17be45fec5fde585af4f39ed850b5d64107ec094a6482f316fef2fe7c945",
+    "url": "http://127.0.0.1:60838/9520ba001dc564d05a14cc08964b4d33aab530a0b00b8ab054c26dd5b72e28e4/",
+    "playerId": "b52fd9e4-795c-4113-9839-ae7b9532efcd",
+    "visibleTitleScreenVerified": true,
+    "previousPlayPausedAndSaved": "bd6a84eafa7a52072dda06b86b26a3821dd6d5ef747987c006dae0f828543fc5"
+  },
+  "physicalHardwareTested": false
+}

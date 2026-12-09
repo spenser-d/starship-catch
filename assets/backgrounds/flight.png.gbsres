@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "743b58d9-1005-5c6c-a334-b22fb9194d72",
+  "name": "Flight",
+  "symbol": "bg_flight",
+  "tileColors": "03438+00104+0128+0614+0228+",
+  "filename": "flight.png",
+  "width": 20,
+  "height": 72,
+  "imageWidth": 160,
+  "imageHeight": 576,
+  "autoColor": false
+}

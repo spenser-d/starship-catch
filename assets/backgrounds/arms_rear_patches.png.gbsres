@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "650c6988-1abc-54ca-9a27-9c98db407aac",
+  "name": "Arms Rear Patches",
+  "symbol": "bg_arms_rear_patches",
+  "tileColors": "0054+",
+  "filename": "arms_rear_patches.png",
+  "width": 28,
+  "height": 3,
+  "imageWidth": 224,
+  "imageHeight": 24,
+  "autoColor": false
+}

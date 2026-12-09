@@ -1,0 +1,517 @@
+{
+  "provenance": "Native authored source art; not a gameplay capture.",
+  "palette_resource_colors": {
+    "sky_and_tower": [
+      "F7F7FF",
+      "7BBDEF",
+      "5A738C",
+      "102139"
+    ],
+    "ocean": [
+      "D6F7FF",
+      "7BBDEF",
+      "397BA5",
+      "183952"
+    ],
+    "marsh": [
+      "FFF7DE",
+      "94BD7B",
+      "63844A",
+      "294A39"
+    ],
+    "baked_steel_on_sky": [
+      "FFFFEF",
+      "B5C6DE",
+      "7BBDEF",
+      "182139"
+    ],
+    "baked_plume_on_sky": [
+      "FFFFF7",
+      "D69CFF",
+      "7BBDEF",
+      "FF9C52"
+    ],
+    "baked_plume_on_ocean": [
+      "FFFFF7",
+      "D69CFF",
+      "397BA5",
+      "FF9C52"
+    ],
+    "coastal_transition": [
+      "D6F7FF",
+      "7BBDEF",
+      "397BA5",
+      "294A39"
+    ],
+    "ui": [
+      "F7F7FF",
+      "FFD629",
+      "7BDEFF",
+      "081018"
+    ],
+    "sprite_steel": [
+      "FFF7D6",
+      "8CB5D6",
+      "8CB5D6",
+      "10294A"
+    ],
+    "sprite_exhaust": [
+      "FFF7EF",
+      "D6B5FF",
+      "D6B5FF",
+      "FFAD63"
+    ],
+    "sprite_banana": [
+      "FFFF9C",
+      "FFD629",
+      "FFD629",
+      "8C4A18"
+    ],
+    "upper_atmosphere": [
+      "7BDEFF",
+      "294A63",
+      "5A738C",
+      "102139"
+    ],
+    "middle_atmosphere": [
+      "D6F7FF",
+      "397BA5",
+      "5A738C",
+      "102139"
+    ],
+    "opening_flight": [
+      "FFF7D6",
+      "ADCEE7",
+      "5A9CCE",
+      "086BA5"
+    ]
+  },
+  "background_slots": [
+    "sky_and_tower",
+    "ocean",
+    "marsh",
+    "baked_steel_on_sky",
+    "baked_plume_on_sky",
+    "baked_plume_on_ocean",
+    "coastal_transition",
+    "ui"
+  ],
+  "sprite_slots": [
+    "sprite_steel",
+    "sprite_exhaust",
+    "sprite_banana",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel"
+  ],
+  "masked_source_reindex_counts": {
+    "title": 610,
+    "intro_ship": 1628
+  },
+  "backgrounds": {
+    "flight": {
+      "size": [
+        160,
+        576
+      ],
+      "unique_tiles": 320,
+      "palette_tile_counts": {
+        "0": 260,
+        "1": 40,
+        "2": 40,
+        "3": 1080,
+        "6": 20
+      }
+    },
+    "title": {
+      "size": [
+        160,
+        144
+      ],
+      "unique_tiles": 180,
+      "palette_tile_counts": {
+        "0": 164,
+        "1": 36,
+        "3": 14,
+        "4": 2,
+        "5": 4,
+        "6": 20,
+        "7": 120
+      }
+    },
+    "intro_ship": {
+      "size": [
+        160,
+        144
+      ],
+      "unique_tiles": 86,
+      "palette_tile_counts": {
+        "0": 212,
+        "1": 20,
+        "3": 48,
+        "6": 20,
+        "7": 60
+      }
+    },
+    "intro_tower": {
+      "size": [
+        160,
+        144
+      ],
+      "unique_tiles": 142,
+      "palette_tile_counts": {
+        "0": 220,
+        "1": 40,
+        "2": 20,
+        "6": 20,
+        "7": 60
+      }
+    },
+    "secured": {
+      "size": [
+        160,
+        384
+      ],
+      "unique_tiles": 321,
+      "palette_tile_counts": {
+        "0": 860,
+        "1": 40,
+        "2": 40,
+        "6": 20
+      },
+      "palette_layout": "secured",
+      "layers": [
+        "coast and tower",
+        "closed rear arm"
+      ],
+      "runtime_layers_required": [
+        "ship actor at actual catch x",
+        "foreground closed arm actor"
+      ],
+      "note": "No baked ship or foreground arm; legacy world_ship_target is an art reference, not a required landing point."
+    }
+  },
+  "sprites": {
+    "ship": {
+      "size": [
+        400,
+        48
+      ],
+      "frame": [
+        16,
+        48
+      ],
+      "unique_tiles": 76,
+      "sparse_8x16_objects": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "object_source_y": 0,
+      "frame_count": 25,
+      "frame_names": [
+        "base/lean-left-2",
+        "base/lean-left-1",
+        "base/upright",
+        "base/lean-right-1",
+        "base/lean-right-2",
+        "emit-left-long/lean-left-2",
+        "emit-left-long/lean-left-1",
+        "emit-left-long/upright",
+        "emit-left-long/lean-right-1",
+        "emit-left-long/lean-right-2",
+        "emit-right-long/lean-left-2",
+        "emit-right-long/lean-left-1",
+        "emit-right-long/upright",
+        "emit-right-long/lean-right-1",
+        "emit-right-long/lean-right-2",
+        "emit-left-short/lean-left-2",
+        "emit-left-short/lean-left-1",
+        "emit-left-short/upright",
+        "emit-left-short/lean-right-1",
+        "emit-left-short/lean-right-2",
+        "emit-right-short/lean-left-2",
+        "emit-right-short/lean-left-1",
+        "emit-right-short/upright",
+        "emit-right-short/lean-right-1",
+        "emit-right-short/lean-right-2"
+      ],
+      "frame_groups": {
+        "base": [
+          0,
+          4
+        ],
+        "emit_left_long_push_right": [
+          5,
+          9
+        ],
+        "emit_right_long_push_left": [
+          10,
+          14
+        ],
+        "emit_left_short_push_right": [
+          15,
+          19
+        ],
+        "emit_right_short_push_left": [
+          20,
+          24
+        ]
+      },
+      "rcs_note": "Flush dark ports visible while coasting; diffuse white/pale-blue puffs at fore/aft source rows20/30. Six objects per frame; no protruding engine bells; original silhouette and anchors unchanged.",
+      "rcs_port_rows": [
+        20,
+        30
+      ],
+      "rcs_design_basis": {
+        "vehicle": "Existing Starship upper-stage silhouette; not Super Heavy.",
+        "interpretation": "Game-scale fore/aft RCS regions inspired by published secondary descriptions. The16x48 pixel coordinates, bilateral ports and same-side paired firing are simplified readability/control art, not verified nozzle locations or flight-control operation for a specific Starship block.",
+        "distinction": "Super Heavy interstage/common-dome vents belong to the booster and were deliberately not copied onto this pointed-nose/flapped upper stage.",
+        "sources": [
+          {
+            "title": "Starship/SpaceX spacecraft stage identity",
+            "url": "https://en.wikipedia.org/wiki/SpaceX_Starship_(spacecraft)"
+          },
+          {
+            "title": "Starship dimensions compilation, Vents/RCS section; secondary and explicitly uncertain for V3",
+            "url": "https://github.com/spacecraft-models/starship/blob/main/dimensions.md#vents-rcs-thrusters-cameras-and-antennas"
+          },
+          {
+            "title": "Super Heavy propulsion; interstage/common-dome vent distinction",
+            "url": "https://en.wikipedia.org/wiki/SpaceX_Super_Heavy#Propulsion"
+          }
+        ]
+      }
+    },
+    "exhaust": {
+      "size": [
+        192,
+        32
+      ],
+      "frame": [
+        16,
+        32
+      ],
+      "unique_tiles": 54,
+      "sparse_8x16_objects": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "object_source_y": 0
+    },
+    "arms": {
+      "size": [
+        192,
+        24
+      ],
+      "frame": [
+        48,
+        24
+      ],
+      "unique_tiles": 14,
+      "sparse_8x16_objects": [
+        4,
+        4,
+        5,
+        6
+      ],
+      "object_source_y": 8,
+      "frame_names": [
+        "open",
+        "closing-1",
+        "closing-2",
+        "closed"
+      ],
+      "reach_end_pixels": [
+        26,
+        30,
+        35,
+        39
+      ],
+      "source_origin": [
+        43,
+        272
+      ],
+      "animation_note": "Front tip sweeps13pixels; bright end pads show intermediate stages. Final closed pose unchanged."
+    },
+    "rear_tip": {
+      "size": [
+        64,
+        16
+      ],
+      "frame": [
+        16,
+        16
+      ],
+      "unique_tiles": 12,
+      "sparse_8x16_objects": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "object_source_y": 0,
+      "frame_names": [
+        "open",
+        "closing-1",
+        "closing-2",
+        "closed"
+      ],
+      "full_arm_reach_end_pixels": [
+        44,
+        42,
+        40,
+        39
+      ],
+      "source_crop": [
+        32,
+        0,
+        16,
+        16
+      ],
+      "world_origin": [
+        75,
+        272
+      ],
+      "animation_note": "Rear tip sweeps inward5pixels; all fourframes now use two objects."
+    },
+    "bananas": {
+      "size": [
+        32,
+        8
+      ],
+      "frame": [
+        8,
+        8
+      ],
+      "unique_tiles": 4,
+      "sparse_8x16_objects": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "object_source_y": 0
+    }
+  },
+  "anchors": {
+    "ship_pivot": [
+      8,
+      24
+    ],
+    "ship_catch_lugs": [
+      [
+        3,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "exhaust_origin": [
+      0,
+      46
+    ],
+    "world_ship_target": [
+      72,
+      272
+    ],
+    "world_arms_origin": [
+      43,
+      272
+    ],
+    "world_rear_tip_origin": [
+      75,
+      272
+    ],
+    "rear_patch_origin": [
+      40,
+      272
+    ],
+    "intro_ship_origin": [
+      64,
+      16
+    ],
+    "intro_ship_scale": 2,
+    "intro_exhaust_actor_origin": [
+      72,
+      108
+    ]
+  },
+  "rear_patches": {
+    "file": "assets/backgrounds/arms_rear_patches.png",
+    "sheet": [
+      224,
+      24
+    ],
+    "stage": [
+      56,
+      24
+    ],
+    "world_origin": [
+      40,
+      272
+    ],
+    "tile_origin": [
+      5,
+      34
+    ],
+    "unique_tiles": 21
+  },
+  "secured_patch": {
+    "file": "assets/tilesets/secured_patch.png",
+    "size": [
+      56,
+      64
+    ],
+    "world_origin": [
+      40,
+      272
+    ],
+    "tile_origin": [
+      5,
+      34
+    ],
+    "tile_region": [
+      7,
+      8
+    ],
+    "unique_tiles": 20,
+    "note": "Background-only: closed rear arm and underlying coast; no ship or foreground arm."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "change": "Assumed Ship propulsion with10%HUD and extended upper-atmosphere coast",
+  "assumptions": {
+    "dryMassTonnes": 150,
+    "initialPropellantTonnes": 45,
+    "gameUnitsPerTonne": 4,
+    "engineThrustTonnesForce": 250,
+    "engineFlowQ256": 96,
+    "physicalSecondsPerGameplaySecondForFlow": 7.5,
+    "gravityImpulseQ256": 21,
+    "initialDisplayedFuelPercent": 10,
+    "towerOffsetPixels": 192,
+    "worldHeightPixels": 576
+  },
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 131072,
+    "sha256": "4ce52aac08711fdaf0242d179f0f110f68da8ca46b545656b50c26a7d2408e38",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 2,
+    "declaredRomSizeBytes": 131072,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 159,
+    "computedHeaderChecksum": 159,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "webSourceRevision": "ff6c7bd8591e8499b44c2d8c7b0d1f1669e88c43e4959dac7e50adb1208d5612",
+  "genuineRomChecks": {
+    "normal": {
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 1052,
+        "phase": 3,
+        "tick": 20,
+        "fuel": 78,
+        "fuel_fraction": 32,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "vertical_fraction": -90,
+        "engine_count": 1,
+        "engine_stage": 2,
+        "main_impulse": 30,
+        "main_paid": 96,
+        "arms": 24,
+        "score": 1000,
+        "outcome": 1,
+        "perfect": 1
+      }
+    },
+    "hard": {
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 2388,
+        "phase": 3,
+        "tick": 20,
+        "fuel": 78,
+        "fuel_fraction": 32,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "engine_count": 1,
+        "arms": 24,
+        "score": 1000,
+        "outcome": 1,
+        "perfect": 1,
+        "best_normal": 1000,
+        "best_hard": 1000
+      }
+    },
+    "handoff": {
+      "frame": 434,
+      "phase": 2,
+      "timer": 48,
+      "fuel": 180,
+      "y": 640,
+      "tick": 0,
+      "altitude": 424
+    },
+    "hover": {
+      "logicalUpdates": 120,
+      "worldY": 7008,
+      "initial": {
+        "frame": 1024,
+        "phase": 2,
+        "tick": 20,
+        "fuel": 73,
+        "fuel_fraction": 96,
+        "x": 964,
+        "y": 7008,
+        "vy": 0,
+        "vertical_fraction": -1,
+        "engine_count": 1,
+        "arms": 18,
+        "executed": 524
+      },
+      "final": {
+        "frame": 1159,
+        "phase": 2,
+        "tick": 20,
+        "fuel": 43,
+        "fuel_fraction": 96,
+        "x": 964,
+        "y": 7008,
+        "vy": 0,
+        "vertical_fraction": 4,
+        "engine_count": 1,
+        "arms": 18
+      },
+      "sampledHeights": [
+        7008
+      ]
+    },
+    "pause": {
+      "before": {
+        "frame": 1164,
+        "phase": 6,
+        "fuel": 43,
+        "fuel_fraction": 96,
+        "x": 964,
+        "y": 7008,
+        "vy": 0,
+        "vertical_fraction": 25,
+        "tick": 21
+      },
+      "after": {
+        "frame": 1224,
+        "phase": 6,
+        "fuel": 43,
+        "fuel_fraction": 96,
+        "x": 964,
+        "y": 7008,
+        "vy": 0,
+        "vertical_fraction": 25,
+        "tick": 21
+      }
+    },
+    "retry": {
+      "scenes": [
+        "Flight"
+      ],
+      "frame": 1252,
+      "phase": 2,
+      "fuel": 180,
+      "fuel_fraction": 0,
+      "y": 640,
+      "tick": 0,
+      "engine_stage": 0,
+      "vertical_fraction": 0,
+      "side_fraction": 0
+    },
+    "oam": {
+      "sampleCount": 168,
+      "peakObjectsPerScanline": 10,
+      "overLimitScanlines": 0,
+      "firstWorldY": 6605,
+      "lastWorldY": 7424
+    }
+  },
+  "hostChecks": {
+    "variedStates": 2000,
+    "inputClockPhases": 24,
+    "hoverFromAssumed20Tonnes": 330,
+    "engineReductionAndRecovery": true,
+    "partialFinalBurn": true,
+    "massDependentThrust": true,
+    "generatedNativeEventParity": true
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/higher-atmosphere-physics.gif",
+    "sha256": "3412fb2c4e62b9814d5fd9eff3ab93e920106a1893744c7f51852a98a0459467",
+    "frameCount": 268,
+    "sourceFrameCount": 300,
+    "startFrame": 120,
+    "endFrame": 1402,
+    "durationMs": 21480,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-704248ef-570a-4ec5-acbb-52b48230ed51",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 2389,
+    "lastEvidenceFrame": 2389,
+    "partialRecording": false
+  }
+}

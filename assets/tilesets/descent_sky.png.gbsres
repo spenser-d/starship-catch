@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "846b309f-68ec-544a-9274-451c9c9e95fe",
+  "name": "Descent Sky",
+  "symbol": "tileset_descent_sky",
+  "filename": "descent_sky.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

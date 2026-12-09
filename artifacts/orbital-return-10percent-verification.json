@@ -1,0 +1,757 @@
+{
+  "feature": "10% landing reserve, economical side jets and orbital-return opening",
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 131072,
+    "sha256": "09d5c93cc08689734825b7be387e56adb594fb71604e59d661eff63bedf89e82",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 2,
+    "declaredRomSizeBytes": 131072,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 159,
+    "computedHeaderChecksum": 159,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "web": {
+    "sourceRevision": "0b7cbe18d4cacb28ea954eb8f938e6c3e1250ac4d5ee6624f2de666f9e64a7b0",
+    "exportIdentity": {
+      "rom": {
+        "path": "rom/starship-catch.gbc",
+        "sha256": "4a1dd447f257a3229bd35d138828978b30588f4906cd0305ecb6eac1d3a66de6",
+        "sizeBytes": 131072
+      },
+      "index": {
+        "path": "index.html",
+        "sha256": "eabda2e5d8b89ab5ab38391a632c677d23c9d4e9da2b1307cdf1a591f59cf935",
+        "sizeBytes": 1169
+      },
+      "inventorySha256": "c41b237cf8c752bb67a2d41d7111f67fcb1526de3dfd798a6eb59b5c42fa43f4",
+      "files": 9,
+      "logicalBytes": 311255
+    }
+  },
+  "fuel": {
+    "tankCapacity": 1800,
+    "entryReserve": 180,
+    "startingPercent": 10,
+    "sideCost": "1 unit per4firingupdates, including powered braking",
+    "previousSideCost": "1 unit per2firingupdates",
+    "mainCost": "1 unit perupdate",
+    "motionUnchanged": {
+      "fullSideSpeedUpdates": 22,
+      "poweredStopUpdates": 15
+    },
+    "perfectFuelBand": 36
+  },
+  "opening": {
+    "module": "tools/orbital_intro.py",
+    "agent": "orbital_intro",
+    "sceneId": "3cfe383e-59d3-5f52-aa0e-6d55e9a70dbb",
+    "description": "Curved Earth and atmosphere, dotted incoming arc,5ship orientations and burn pulses; then ship and tower cameras",
+    "nominalOrbitalFrames": 192,
+    "backgroundUniqueTiles": 166,
+    "maxAuthoredObjectsPerScanline": 6,
+    "actualSceneSamples": [
+      {
+        "frame": 211,
+        "scene": "Intro Orbit",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 1,
+            "unsignedValue": 1,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 5,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ]
+        }
+      },
+      {
+        "frame": 271,
+        "scene": "Intro Orbit",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 1,
+            "unsignedValue": 1,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 4,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        }
+      },
+      {
+        "frame": 331,
+        "scene": "Intro Ship",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 1,
+            "unsignedValue": 1,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 2,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139
+          ]
+        }
+      },
+      {
+        "frame": 376,
+        "scene": "Intro Ship",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 1,
+            "unsignedValue": 1,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 2,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139
+          ]
+        }
+      },
+      {
+        "frame": 466,
+        "scene": "Intro Tower",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 1,
+            "unsignedValue": 1,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 0,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": []
+        }
+      },
+      {
+        "frame": 586,
+        "scene": "Intro Tower",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 1,
+            "unsignedValue": 1,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 0,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": []
+        }
+      },
+      {
+        "frame": 706,
+        "scene": "Flight",
+        "variables": [
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 2,
+            "unsignedValue": 2,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "32",
+            "variableId": "32",
+            "name": "intro_skip",
+            "symbol": "var_intro_skip",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "9",
+            "variableId": "9",
+            "name": "fuel",
+            "symbol": "var_fuel",
+            "value": 180,
+            "unsignedValue": 180,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "34",
+            "variableId": "34",
+            "name": "fuel_percent",
+            "symbol": "var_fuel_percent",
+            "value": 10,
+            "unsignedValue": 10,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 2,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ]
+        }
+      }
+    ]
+  },
+  "checks": {
+    "cModelParityStates": 2000,
+    "generatedReferenceEventParity": true,
+    "health": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "normalRecordedCatch": {
+      "frame": 1269,
+      "tick": 1,
+      "phase": 3,
+      "fuel": 54,
+      "fuel_percent": 3,
+      "arms": 24,
+      "x": 964,
+      "y": 4352,
+      "score": 1000,
+      "outcome": 1,
+      "perfect": 1,
+      "catch_lock": 0
+    },
+    "hardUnrecordedCatch": {
+      "frame": 626,
+      "tick": 1,
+      "phase": 3,
+      "mode": 1,
+      "fuel": 54,
+      "arms": 24,
+      "x": 964,
+      "y": 4352,
+      "score": 1000,
+      "outcome": 1,
+      "perfect": 1,
+      "best_normal": 0,
+      "best_hard": 1000
+    },
+    "heldStartSkip": {
+      "scene": "Intro Orbit",
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ]
+    },
+    "startReleaseEntry": {
+      "scene": "Flight",
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 2,
+          "unsignedValue": 2,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 180,
+          "unsignedValue": 180,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "12",
+          "variableId": "12",
+          "name": "tick",
+          "symbol": "var_tick",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ]
+    },
+    "heldASkip": {
+      "scene": "Intro Orbit",
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "1",
+          "variableId": "1",
+          "name": "mode",
+          "symbol": "var_mode",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ]
+    },
+    "aReleaseEntry": {
+      "scene": "Flight",
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 2,
+          "unsignedValue": 2,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 180,
+          "unsignedValue": 180,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "1",
+          "variableId": "1",
+          "name": "mode",
+          "symbol": "var_mode",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ]
+    },
+    "directRetry": {
+      "scene": "Flight",
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 2,
+          "unsignedValue": 2,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 180,
+          "unsignedValue": 180,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "recording": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-67daa894-84e0-492a-8cc4-f8ffb5f1ca81",
+    "genuineOpeningClip": {
+      "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/orbital-return-opening.gif",
+      "sha256": "d745ef5922ff0b3a186a597473f241bd376971437bc8d8ed515ad97f6b375ad9",
+      "frameCount": 122,
+      "sourceFrameCount": 204,
+      "startFrame": 121,
+      "endFrame": 706,
+      "durationMs": 9810,
+      "branchId": "branch-0001",
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-67daa894-84e0-492a-8cc4-f8ffb5f1ca81",
+      "width": 160,
+      "height": 144,
+      "recordingFinalFrame": 706,
+      "lastEvidenceFrame": 706,
+      "partialRecording": false
+    }
+  },
+  "userProgress": {
+    "oldGamePausedAndRetained": true,
+    "savedState": {
+      "id": "4fbcffa430f90ce1770ee2076679e9a044cdd7b37af9eb5911602d5ec9aa5e6f",
+      "title": "Starship Catch",
+      "frame": 62209,
+      "createdAt": "2026-12-08T19:16:11.452Z"
+    }
+  }
+}

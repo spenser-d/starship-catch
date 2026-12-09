@@ -1,0 +1,345 @@
+{
+  "fixes": [
+    "Directional steering independently of main thrust; response on the first update.",
+    "Release braking removes full-speed drift within8updates/1.75pixels.",
+    "Full16x48hull clamped to x0..144,y0..312 without margin failure; outward velocity cleared and steering back allowed.",
+    "Exhaust hidden before crossing HUD.",
+    "Distinct brighter sky/ocean/marsh, silversteel, lavenderorangeexhaust and yellowbananas."
+  ],
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 131072,
+    "sha256": "3ca5cf1d83f371c643171d99dab0795365503214719566fe5b051a01e3fe1997",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 2,
+    "declaredRomSizeBytes": 131072,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 159,
+    "computedHeaderChecksum": 159,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "baseline": {
+    "left40HardwareFramesWithoutThrust": "x1792,vx0 unchanged,tilt-2",
+    "rightMargin": "x2184,reason7,outcome2"
+  },
+  "revisedSteering": [
+    {
+      "id": "2",
+      "variableId": "2",
+      "name": "phase",
+      "symbol": "var_phase",
+      "value": 2,
+      "unsignedValue": 2,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "3",
+      "variableId": "3",
+      "name": "x",
+      "symbol": "var_x",
+      "value": 1688,
+      "unsignedValue": 1688,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "5",
+      "variableId": "5",
+      "name": "vx",
+      "symbol": "var_vx",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "9",
+      "variableId": "9",
+      "name": "fuel",
+      "symbol": "var_fuel",
+      "value": 1800,
+      "unsignedValue": 1800,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "8",
+      "variableId": "8",
+      "name": "tilt",
+      "symbol": "var_tilt",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "12",
+      "variableId": "12",
+      "name": "tick",
+      "symbol": "var_tick",
+      "value": 7,
+      "unsignedValue": 7,
+      "resourcePath": "project/variables.gbsres"
+    }
+  ],
+  "revisedRightEdge": [
+    {
+      "id": "2",
+      "variableId": "2",
+      "name": "phase",
+      "symbol": "var_phase",
+      "value": 2,
+      "unsignedValue": 2,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "3",
+      "variableId": "3",
+      "name": "x",
+      "symbol": "var_x",
+      "value": 2304,
+      "unsignedValue": 2304,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "4",
+      "variableId": "4",
+      "name": "y",
+      "symbol": "var_y",
+      "value": 1844,
+      "unsignedValue": 1844,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "5",
+      "variableId": "5",
+      "name": "vx",
+      "symbol": "var_vx",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "16",
+      "variableId": "16",
+      "name": "outcome",
+      "symbol": "var_outcome",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "17",
+      "variableId": "17",
+      "name": "reason",
+      "symbol": "var_reason",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    }
+  ],
+  "revisedEdgeEscape": [
+    {
+      "id": "2",
+      "variableId": "2",
+      "name": "phase",
+      "symbol": "var_phase",
+      "value": 2,
+      "unsignedValue": 2,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "3",
+      "variableId": "3",
+      "name": "x",
+      "symbol": "var_x",
+      "value": 2244,
+      "unsignedValue": 2244,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "5",
+      "variableId": "5",
+      "name": "vx",
+      "symbol": "var_vx",
+      "value": -8,
+      "unsignedValue": 65528,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "16",
+      "variableId": "16",
+      "name": "outcome",
+      "symbol": "var_outcome",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    }
+  ],
+  "revisedLeftTop": [
+    {
+      "id": "2",
+      "variableId": "2",
+      "name": "phase",
+      "symbol": "var_phase",
+      "value": 2,
+      "unsignedValue": 2,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "3",
+      "variableId": "3",
+      "name": "x",
+      "symbol": "var_x",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "4",
+      "variableId": "4",
+      "name": "y",
+      "symbol": "var_y",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "5",
+      "variableId": "5",
+      "name": "vx",
+      "symbol": "var_vx",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "6",
+      "variableId": "6",
+      "name": "vy",
+      "symbol": "var_vy",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "16",
+      "variableId": "16",
+      "name": "outcome",
+      "symbol": "var_outcome",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    },
+    {
+      "id": "17",
+      "variableId": "17",
+      "name": "reason",
+      "symbol": "var_reason",
+      "value": 0,
+      "unsignedValue": 0,
+      "resourcePath": "project/variables.gbsres"
+    }
+  ],
+  "tests": {
+    "nativeProductionC": "instant steering, braking, reversal, opposed inputs, four full-hull limits, edge escape and HUD exhaust safety",
+    "variedStates": 2000,
+    "modelPerfectCatches": {
+      "normal": 1000,
+      "hard": 1000
+    },
+    "actualRomPerfectCatch": {
+      "executed": 1925,
+      "realFrames": 2162,
+      "last": {
+        "frame": 2334,
+        "scene": "Flight",
+        "v": {
+          "phase": 3,
+          "tick": 5,
+          "x": 1152,
+          "y": 4352,
+          "vx": 0,
+          "vy": 1,
+          "fuel": 1156,
+          "outcome": 1,
+          "score": 1000,
+          "perfect": 1,
+          "arms": 24
+        }
+      },
+      "span": {
+        "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-c2fa7fe0-8cbc-41b9-a530-9b32a424fe92",
+        "sessionId": "f642673e3e8e4646a779e683cc3c1d9d",
+        "branchId": "branch-0001",
+        "fromActionIndex": 1940,
+        "toActionIndex": 1942,
+        "fromFrame": 2333,
+        "toFrame": 2334,
+        "fromPrefixPin": {
+          "eventCount": 3895,
+          "eventDigest": "051153ec99e029bd1b580f4910d24bd34261cd10096bb66fba7486e0c83d9ce4",
+          "byteLength": 1594508,
+          "sha256": "23e54af4665fd7f0631a3cfe14a1f31ff6d41303fac2afa456de61ee534965a4"
+        },
+        "prefixPin": {
+          "eventCount": 3899,
+          "eventDigest": "c176aec4c86308e5b2102e5db72653855e0229d1f4897c88e21661935d386f3e",
+          "byteLength": 1595992,
+          "sha256": "fb207a3794156d87736552e50c34502d10a34ab59132573fae4aeca616b87344"
+        },
+        "emptyInterval": false
+      }
+    }
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/controls-color-catch.gif",
+    "sha256": "642f0bd38a4833544e59096851c658ad6d21b702355b0f4d1f01bec1dd791f8d",
+    "frameCount": 20,
+    "sourceFrameCount": 26,
+    "startFrame": 2334,
+    "endFrame": 2519,
+    "durationMs": 3110,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-c2fa7fe0-8cbc-41b9-a530-9b32a424fe92",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 2519,
+    "lastEvidenceFrame": 2519,
+    "partialRecording": false
+  },
+  "preview": {
+    "url": "http://127.0.0.1:58338/8a519aa456db58b2768e71c382f81cf81cf9083997484389e594e18e02c7a803/",
+    "sourceRevision": "d2ca22429c59b49e7009cf44f7b2db4de5055b1075085a006af8446c250db1cc"
+  },
+  "limits": [
+    "Bottom-bound behavior tested in nativeC host regression; actual-ROM edge checks cover left/right/top.",
+    "Audio and physical cartridge were not assessed."
+  ],
+  "behaviorVerifiedRom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 131072,
+    "sha256": "b7b249d53a5136433991a3dc242c8fac374795b516fb0b1a99300f9789365b6d",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 2,
+    "declaredRomSizeBytes": 131072,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 159,
+    "computedHeaderChecksum": 159,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "colorCorrection": "none",
+  "finalDisplayChange": "Only project colorCorrection changed after behavior verification: browser's legacy LCD filter disabled."
+}

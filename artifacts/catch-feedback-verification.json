@@ -1,0 +1,237 @@
+{
+  "feature": "Starship flush RCS ports, visible arm sweep/state, reliable Normal catch scoring",
+  "romSha256": "91f0db233c6709b078e29b6b97fde92fd74de7f921f1edd98703fa5c4ee30e85",
+  "sourceRevision": "f0e7f9c18a4f3de80869ce6c336ace267d1de01154aed9a59fc676ddd48e6fb0",
+  "regression": {
+    "before": {
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-cccd5339-fb09-42e9-a3e0-6f25a07e3a79",
+      "romSha256": "9cf9ccf3402880bb2a7b380d32edf4d7e642a137c2ef21343760c878e33e2c19",
+      "result": "0% with aligned ship; auto early closure"
+    },
+    "after": {
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-8165a9a8-4ffe-4ee4-adc5-ab036ecc7b8b",
+      "variables": [
+        {
+          "id": "4",
+          "variableId": "4",
+          "name": "y",
+          "symbol": "var_y",
+          "value": 4352,
+          "unsignedValue": 4352,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "11",
+          "variableId": "11",
+          "name": "arms",
+          "symbol": "var_arms",
+          "value": 24,
+          "unsignedValue": 24,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "18",
+          "variableId": "18",
+          "name": "score",
+          "symbol": "var_score",
+          "value": 600,
+          "unsignedValue": 600,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "16",
+          "variableId": "16",
+          "name": "outcome",
+          "symbol": "var_outcome",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "17",
+          "variableId": "17",
+          "name": "reason",
+          "symbol": "var_reason",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "19",
+          "variableId": "19",
+          "name": "perfect",
+          "symbol": "var_perfect",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 1714,
+          "unsignedValue": 1714,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ],
+      "result": "CAUGHT60% using identical initial ordinary inputs"
+    }
+  },
+  "fixes": [
+    "Normal automatic arms never trigger Hard manual early-closure failure",
+    "Normal closure stays latched during aligned hover/braking in final25px",
+    "Normal aligned rough catches lose softness points; Hard retains impact and tilt limits",
+    "Failure reason persists on final score screen",
+    "Foreground arm tip sweeps13px; rear tips converge",
+    "HUD explicitly displays ARMS OPEN/CLOSING/CLOSED/OPENING"
+  ],
+  "checks": {
+    "nativeParityStates": 2000,
+    "normalHardReferenceScores": 1000,
+    "realNormalPerfect": {
+      "frame": 2339,
+      "tick": 5,
+      "phase": 3,
+      "fuel": 1070,
+      "arms": 24,
+      "x": 1152,
+      "y": 4352,
+      "score": 1000,
+      "outcome": 1,
+      "perfect": 1,
+      "reason": 0
+    },
+    "catchOam": {
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    "realHardOpening": [
+      {
+        "id": "11",
+        "variableId": "11",
+        "name": "arms",
+        "symbol": "var_arms",
+        "value": 3,
+        "unsignedValue": 3,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "1",
+        "variableId": "1",
+        "name": "mode",
+        "symbol": "var_mode",
+        "value": 1,
+        "unsignedValue": 1,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "2",
+        "variableId": "2",
+        "name": "phase",
+        "symbol": "var_phase",
+        "value": 2,
+        "unsignedValue": 2,
+        "resourcePath": "project/variables.gbsres"
+      }
+    ],
+    "realHardFailure": [
+      {
+        "id": "18",
+        "variableId": "18",
+        "name": "score",
+        "symbol": "var_score",
+        "value": 0,
+        "unsignedValue": 0,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "16",
+        "variableId": "16",
+        "name": "outcome",
+        "symbol": "var_outcome",
+        "value": 2,
+        "unsignedValue": 2,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "17",
+        "variableId": "17",
+        "name": "reason",
+        "symbol": "var_reason",
+        "value": 2,
+        "unsignedValue": 2,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "2",
+        "variableId": "2",
+        "name": "phase",
+        "symbol": "var_phase",
+        "value": 5,
+        "unsignedValue": 5,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "1",
+        "variableId": "1",
+        "name": "mode",
+        "symbol": "var_mode",
+        "value": 1,
+        "unsignedValue": 1,
+        "resourcePath": "project/variables.gbsres"
+      }
+    ],
+    "hardEvidenceArchive": {
+      "schemaVersion": 1,
+      "originalPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-61717a83-ca50-47e6-96e5-762923715566",
+      "archivePath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/recording-archives/52940408-d57b-4751-a7cf-641d1c49bbc8/recording",
+      "sessionId": "975d2b858b6443bc84b3bdafa509829e",
+      "manifestSha256": "dad2527b583fbef5a7237a5c8936b2cf1e8a9c1173af9be255a77c0148a95340",
+      "inventory": {
+        "digest": "b61b3233f8c7b6a5a86bfd5bf17aa85bf492dfa589c948646401ff9bff51cc62",
+        "bytes": 268079,
+        "entries": 111
+      },
+      "status": "archived",
+      "reservationReleasedFrom": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests",
+      "bytesReclaimed": 0
+    },
+    "projectHealth": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "art": {
+    "note": "Coarse Starship fore/aft flush vent-port interpretation;16x48 pixels do not reproduce verified vehicle-specific engineering coordinates",
+    "reference": "https://en.wikipedia.org/wiki/SpaceX_Starship_(spacecraft)",
+    "designCompilation": "https://github.com/spacecraft-models/starship/blob/main/dimensions.md#vents-rcs-thrusters-cameras-and-antennas"
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/catch-feedback.gif",
+    "sha256": "f78457fd00451bd31ec38e912f5a4eefd769daa7289da6a5649ed26c5b4508d1",
+    "frameCount": 22,
+    "sourceFrameCount": 40,
+    "startFrame": 477,
+    "endFrame": 635,
+    "durationMs": 2660,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-8165a9a8-4ffe-4ee4-adc5-ab036ecc7b8b",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 635,
+    "lastEvidenceFrame": 635,
+    "partialRecording": false
+  }
+}

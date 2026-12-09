@@ -1,0 +1,57 @@
+{
+  "change": "Unskippable orbital and ship-camera opening, no tower-camera shot",
+  "nativeRomSha256": "548fe47260ccbbb6c01b1c7b88f49511a2f3539e62ae79ab836aa56df1880053",
+  "sourceRevision": "fdbe273ee9233d558c2081300bf459f65940bc5ad4deff8a5dc01442d0d77c9b",
+  "checks": {
+    "projectHealth": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "heldButtons": [
+      "A",
+      "Start"
+    ],
+    "observedIntroScenes": [
+      "Intro Orbit",
+      "Intro Ship"
+    ],
+    "releaseGateFrame": 445,
+    "flightEntryFuel": 180,
+    "flightEntryTick": 0,
+    "ordinaryInputPerfectCatch": {
+      "segment": 43,
+      "offset": 0,
+      "prevTick": 1,
+      "executed": 385,
+      "last": {
+        "frame": 897,
+        "tick": 1,
+        "phase": 3,
+        "fuel": 54,
+        "arms": 24,
+        "x": 964,
+        "y": 4352,
+        "score": 1000,
+        "outcome": 1,
+        "perfect": 1
+      }
+    },
+    "notes": "A and Start held throughout opening. All shots played; no tower-camera transition. Buttons released before flight. New-mission opening only; retries retain direct-flight behavior."
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/unskippable-orbital-opening.gif",
+    "sha256": "c50e41a3d9e6833faca20d87cf01080f3ab10efc5eeefd2dacc5823a79c9862e",
+    "frameCount": 72,
+    "sourceFrameCount": 148,
+    "startFrame": 151,
+    "endFrame": 445,
+    "durationMs": 4940,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-a9e92a06-e0ad-42d0-bbd5-55d457e5b617",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 897,
+    "lastEvidenceFrame": 897,
+    "partialRecording": false
+  }
+}

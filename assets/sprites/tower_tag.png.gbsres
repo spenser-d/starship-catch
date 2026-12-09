@@ -1,0 +1,154 @@
+{
+  "_resourceType": "sprite",
+  "id": "b4c3885b-0953-5d46-94d1-720ae1294a29",
+  "name": "Tower_Tag",
+  "symbol": "sprite_tower_tag",
+  "states": [
+    {
+      "id": "9ebc3620-c0f8-56b0-9e25-e97caf9536a3",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "7b0dac62-0418-5441-9fe2-37e163f0665d",
+          "frames": [
+            {
+              "id": "42a2aad7-0d98-555d-b8d1-7bc462045726",
+              "tiles": [
+                {
+                  "id": "4ba033c5-3337-573c-914e-9a904cf52635",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "9d66814b-fc86-5eb5-8f0a-06b50c3d4558",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "1155098e-22e1-5139-a8a2-3a77623e27c2",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "8682051b-cc39-5db8-8be1-0d37969ce5a2",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4d90b67e-402b-5d3e-810c-64f9eb758a8b",
+          "frames": [
+            {
+              "id": "a02232bc-fe70-5559-ae65-690fbe88c047",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eac28d10-39aa-5d54-977c-a8841fe465a4",
+          "frames": [
+            {
+              "id": "ed36568b-4dc2-5cf6-b4aa-ac4520d3d6c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "31cf290e-bea1-5855-bc1e-2494e3736ed0",
+          "frames": [
+            {
+              "id": "e4d40185-d2dc-5529-895d-db3f4fd147d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "604696fc-d3a6-5a34-96fc-e1611c0c2932",
+          "frames": [
+            {
+              "id": "95bffe8e-a2f1-5604-a119-2dcc1d49e25d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a6a709e5-88f2-52c6-9164-ee32f697ca91",
+          "frames": [
+            {
+              "id": "ddad8e2f-eac6-5f59-a299-b24834f37e66",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "effd7485-3aa9-5360-8855-f5d85a0df01a",
+          "frames": [
+            {
+              "id": "fd63dafa-f344-520e-95b7-e1946ced9289",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c08f3457-3b77-5b95-bbfd-1f64ae3a4474",
+          "frames": [
+            {
+              "id": "565e9860-a803-5263-bd1b-1bcd89e53653",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": -8,
+  "canvasOriginY": -8,
+  "canvasWidth": 32,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 32,
+  "boundsHeight": 16,
+  "animSpeed": 255,
+  "filename": "tower_tag.png",
+  "width": 32,
+  "height": 16
+}

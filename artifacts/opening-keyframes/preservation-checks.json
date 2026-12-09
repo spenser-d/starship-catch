@@ -1,0 +1,14 @@
+{
+  "ship_sprite_object_layout_unchanged": true,
+  "arms_sprite_object_layout_unchanged": true,
+  "exhaust_sprite_object_layout_unchanged": true,
+  "rear_tip_sprite_object_layout_unchanged": true,
+  "flight_catch_background_unchanged": true,
+  "flight_right_catch_background_unchanged": true,
+  "plugins/starship-flight/engine/src/states/starship.c_unchanged": true,
+  "tools/gameplay.py_unchanged": true,
+  "tools/presentation.py_unchanged": true,
+  "tools/world.py_unchanged": true,
+  "tools/reference_inputs.json_unchanged": true,
+  "source_simulation": "Passed existing Normal, Hard-left, Hard-right reference approaches and reset assertions; not native gameplay evidence."
+}

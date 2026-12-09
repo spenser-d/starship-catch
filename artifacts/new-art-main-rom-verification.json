@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-09",
+  "status": "Native ROM integration verified; browser preview recovered and opened after plugin restart",
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 262144,
+    "sha256": "523a65ef97dec6f574d49556356680d8c741a28c0440e3e14dc554599189f976",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 3,
+    "declaredRomSizeBytes": 262144,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 158,
+    "computedHeaderChecksum": 158,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "sourceIdentity": {
+    "romSha256": "523a65ef97dec6f574d49556356680d8c741a28c0440e3e14dc554599189f976",
+    "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+    "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+    "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+    "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+  },
+  "art": {
+    "references": "art-source/opening-keyframes/references/",
+    "manifest": "art-source/opening-keyframes/manifest.json",
+    "sequence": [
+      "Intro Orbit",
+      "Intro Entry",
+      "Flight / Flight Right"
+    ],
+    "features": [
+      "Native Earth/cloud plates and brighter RGB555 palettes",
+      "Nine ship rotation poses and separate exhaust animation",
+      "Refreshed high-altitude flight art and shared hull"
+    ],
+    "preserved": [
+      "10% starting fuel",
+      "Heavy-flight tuning and cheaper lateral jets",
+      "Automatic arm closure and catch span",
+      "Left Normal tower and randomized Hard tower",
+      "A-gated catch confirmation and banana celebration"
+    ]
+  },
+  "intro": {
+    "sampledOam": {
+      "peak": 10,
+      "over": 0,
+      "samples": 102
+    },
+    "heldLaunchButtons": [
+      "a",
+      "start"
+    ],
+    "normalHandoff": {
+      "mode": "source",
+      "identity": {
+        "romSha256": "523a65ef97dec6f574d49556356680d8c741a28c0440e3e14dc554599189f976",
+        "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+        "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+        "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      },
+      "frame": 479,
+      "scene": {
+        "id": "4791050e-80e5-5631-8548-f2bfb5038c13",
+        "sceneId": "4791050e-80e5-5631-8548-f2bfb5038c13",
+        "name": "Flight",
+        "symbol": "scene_flight",
+        "resourcePath": "project/scenes/flight/scene.gbsres",
+        "type": "STARSHIP",
+        "width": 20,
+        "height": 72
+      },
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 2,
+          "unsignedValue": 2,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "12",
+          "variableId": "12",
+          "name": "tick",
+          "symbol": "var_tick",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "30",
+          "variableId": "30",
+          "name": "timer",
+          "symbol": "var_timer",
+          "value": 48,
+          "unsignedValue": 48,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "49",
+          "variableId": "49",
+          "name": "entry_pending",
+          "symbol": "var_entry_pending",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "33",
+          "variableId": "33",
+          "name": "input_latch",
+          "symbol": "var_input_latch",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 180,
+          "unsignedValue": 180,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "4",
+          "variableId": "4",
+          "name": "y",
+          "symbol": "var_y",
+          "value": 640,
+          "unsignedValue": 640,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "57",
+          "variableId": "57",
+          "name": "tower_side",
+          "symbol": "var_tower_side",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ],
+      "variablesTruncated": false,
+      "unavailableVariables": [
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        },
+        {
+          "id": "43",
+          "variableId": "43",
+          "name": "hud_thread",
+          "symbol": "var_hud_thread",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        }
+      ],
+      "unavailableVariableCount": 2,
+      "references": [],
+      "referencesTruncated": false,
+      "limitations": [
+        "Authored collision grids and event references describe source, not the currently executing VM instruction or dynamically modified collision state."
+      ]
+    },
+    "hardHandoff": {
+      "mode": "source",
+      "identity": {
+        "romSha256": "523a65ef97dec6f574d49556356680d8c741a28c0440e3e14dc554599189f976",
+        "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+        "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+        "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      },
+      "frame": 486,
+      "scene": {
+        "id": "de9bd1a2-93fc-5369-8b2f-f531a6a9bc7d",
+        "sceneId": "de9bd1a2-93fc-5369-8b2f-f531a6a9bc7d",
+        "name": "Flight Right",
+        "symbol": "scene_flight_right",
+        "resourcePath": "project/scenes/flight_right/scene.gbsres",
+        "type": "STARSHIP",
+        "width": 20,
+        "height": 72
+      },
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 2,
+          "unsignedValue": 2,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "12",
+          "variableId": "12",
+          "name": "tick",
+          "symbol": "var_tick",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "30",
+          "variableId": "30",
+          "name": "timer",
+          "symbol": "var_timer",
+          "value": 48,
+          "unsignedValue": 48,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "49",
+          "variableId": "49",
+          "name": "entry_pending",
+          "symbol": "var_entry_pending",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "1",
+          "variableId": "1",
+          "name": "mode",
+          "symbol": "var_mode",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "57",
+          "variableId": "57",
+          "name": "tower_side",
+          "symbol": "var_tower_side",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 180,
+          "unsignedValue": 180,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ],
+      "variablesTruncated": false,
+      "unavailableVariables": [
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        },
+        {
+          "id": "43",
+          "variableId": "43",
+          "name": "hud_thread",
+          "symbol": "var_hud_thread",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        }
+      ],
+      "unavailableVariableCount": 2,
+      "references": [],
+      "referencesTruncated": false,
+      "limitations": [
+        "Authored collision grids and event references describe source, not the currently executing VM instruction or dynamically modified collision state."
+      ]
+    }
+  },
+  "playtests": {
+    "normal": {
+      "reference": "normal",
+      "logicalUpdates": 548,
+      "peakSampledObjects": 10,
+      "overLimitScanlines": 0,
+      "final": {
+        "frame": 1097,
+        "scene": "Flight",
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 0,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "fuel": 78,
+        "score": 1000,
+        "arms": 24,
+        "perfect": 1
+      }
+    },
+    "hardRight": {
+      "reference": "hard_right",
+      "logicalUpdates": 548,
+      "peakSampledObjects": 10,
+      "overLimitScanlines": 0,
+      "final": {
+        "frame": 1104,
+        "scene": "Flight Right",
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 1,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "fuel": 78,
+        "score": 1000,
+        "arms": 24,
+        "perfect": 1
+      }
+    },
+    "normalConfirmation": {
+      "mode": "source",
+      "identity": {
+        "romSha256": "523a65ef97dec6f574d49556356680d8c741a28c0440e3e14dc554599189f976",
+        "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+        "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+        "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      },
+      "frame": 1437,
+      "scene": {
+        "id": "2e1b3550-c59b-59ca-9bed-584270b3fd4c",
+        "sceneId": "2e1b3550-c59b-59ca-9bed-584270b3fd4c",
+        "name": "Secured",
+        "symbol": "scene_secured",
+        "resourcePath": "project/scenes/secured/scene.gbsres",
+        "type": "STARSHIP",
+        "width": 20,
+        "height": 48
+      },
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 3,
+          "unsignedValue": 3,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "18",
+          "variableId": "18",
+          "name": "score",
+          "symbol": "var_score",
+          "value": 1000,
+          "unsignedValue": 1000,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "57",
+          "variableId": "57",
+          "name": "tower_side",
+          "symbol": "var_tower_side",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ],
+      "variablesTruncated": false,
+      "unavailableVariables": [
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        },
+        {
+          "id": "43",
+          "variableId": "43",
+          "name": "hud_thread",
+          "symbol": "var_hud_thread",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        }
+      ],
+      "unavailableVariableCount": 2,
+      "references": [],
+      "referencesTruncated": false,
+      "limitations": [
+        "Authored collision grids and event references describe source, not the currently executing VM instruction or dynamically modified collision state."
+      ]
+    },
+    "hardConfirmation": {
+      "mode": "source",
+      "identity": {
+        "romSha256": "523a65ef97dec6f574d49556356680d8c741a28c0440e3e14dc554599189f976",
+        "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+        "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+        "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      },
+      "frame": 1444,
+      "scene": {
+        "id": "d7fbaeb0-4b42-5038-992b-5317116731af",
+        "sceneId": "d7fbaeb0-4b42-5038-992b-5317116731af",
+        "name": "Secured Right",
+        "symbol": "scene_secured_right",
+        "resourcePath": "project/scenes/secured_right/scene.gbsres",
+        "type": "STARSHIP",
+        "width": 20,
+        "height": 48
+      },
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 3,
+          "unsignedValue": 3,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "18",
+          "variableId": "18",
+          "name": "score",
+          "symbol": "var_score",
+          "value": 1000,
+          "unsignedValue": 1000,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "19",
+          "variableId": "19",
+          "name": "perfect",
+          "symbol": "var_perfect",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 78,
+          "unsignedValue": 78,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "57",
+          "variableId": "57",
+          "name": "tower_side",
+          "symbol": "var_tower_side",
+          "value": 1,
+          "unsignedValue": 1,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ],
+      "variablesTruncated": false,
+      "unavailableVariables": [
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        },
+        {
+          "id": "43",
+          "variableId": "43",
+          "name": "hud_thread",
+          "symbol": "var_hud_thread",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        }
+      ],
+      "unavailableVariableCount": 2,
+      "references": [],
+      "referencesTruncated": false,
+      "limitations": [
+        "Authored collision grids and event references describe source, not the currently executing VM instruction or dynamically modified collision state."
+      ]
+    }
+  },
+  "recording": {
+    "path": "artifacts/playtests/session-c5387ca5-79f6-4157-888c-f3419e3850bb",
+    "sessionId": "be9b24cb0280449d89b5e899dbb153e3",
+    "outcome": "passed"
+  },
+  "clip": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/new-art-main-rom.gif",
+    "sha256": "672649e3df7dfa885cf84bffff868137f376b98249fbc93e1f00a0a7026a3c36",
+    "frameCount": 364,
+    "sourceFrameCount": 600,
+    "startFrame": 121,
+    "endFrame": 1437,
+    "durationMs": 22050,
+    "branchId": "branch-0001",
+    "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-c5387ca5-79f6-4157-888c-f3419e3850bb",
+    "width": 160,
+    "height": 144,
+    "recordingFinalFrame": 1438,
+    "lastEvidenceFrame": 1438,
+    "partialRecording": false
+  },
+  "webExport": {
+    "success": true,
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/web",
+    "sourceRevision": "30657df04c8a56cc3f75ebb3abbe20d06e60cf2f92c2270e572d05791d68389c",
+    "exportIdentity": {
+      "rom": {
+        "path": "rom/starship-catch.gbc",
+        "sha256": "00558ba0e93717b1c033c0ae95126f115d694cf1e31e008f8ed5653453dc3d66",
+        "sizeBytes": 262144
+      },
+      "index": {
+        "path": "index.html",
+        "sha256": "eabda2e5d8b89ab5ab38391a632c677d23c9d4e9da2b1307cdf1a591f59cf935",
+        "sizeBytes": 1169
+      },
+      "inventorySha256": "97b3222387fc81e81a41fc5e8e1958d6ad544178c530ae9f97273e61e5ea30ec",
+      "files": 9,
+      "logicalBytes": 442327
+    },
+    "publishedPreview": true,
+    "previewUrlRetained": "http://127.0.0.1:58338/8a519aa456db58b2768e71c382f81cf81cf9083997484389e594e18e02c7a803/",
+    "state": "Recovered unchanged verified export after user restart; observed title screen, active player, idle recorder, matching build identity",
+    "previousError": "Browser recording close acknowledgement is UNKNOWN.",
+    "previewUrl": "http://127.0.0.1:60838/9520ba001dc564d05a14cc08964b4d33aab530a0b00b8ab054c26dd5b72e28e4/"
+  }
+}

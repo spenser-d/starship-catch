@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "471433bc-74da-5893-ad00-f9ed39ed4497",
+  "name": "Flight Right",
+  "symbol": "bg_flight_right",
+  "tileColors": "03438+00104+0128+0614+0228+",
+  "filename": "flight_right.png",
+  "width": 20,
+  "height": 72,
+  "imageWidth": 160,
+  "imageHeight": 576,
+  "autoColor": false
+}

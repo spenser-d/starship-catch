@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "990646c1-a666-5520-b343-4b5da63fce1b",
+  "name": "Secured Right",
+  "symbol": "bg_secured_right",
+  "tileColors": "0035c+0128+0614+0228+",
+  "filename": "secured_right.png",
+  "width": 20,
+  "height": 48,
+  "imageWidth": 160,
+  "imageHeight": 384,
+  "autoColor": false
+}

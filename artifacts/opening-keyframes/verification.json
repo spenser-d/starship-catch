@@ -1,0 +1,835 @@
+{
+  "description": "Approved keyframes converted and integrated as native Game Boy Color opening assets",
+  "build": {
+    "success": true,
+    "builder": "gb-studio-cli",
+    "command": "/Users/sd/.local/share/fnm/node-versions/v24.19.0/installation/bin/node",
+    "args": [
+      "/Users/sd/Library/Application Support/modretro-chromatic/toolchain/.local/vendor/gb-studio/out/cli/gb-studio-cli.js",
+      "make:rom",
+      "/Users/sd/Developer/modretro_games/starship-catch/project.gbsproj",
+      "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb",
+      "--verbose"
+    ],
+    "exitCode": 0,
+    "stdout": "Preparing variables...\nPreparing images...\nPreparing tilesets...\nPreparing ui...\nPreparing sprites...\nPreparing avatars...\nPreparing emotes...\nPreparing music...\nPreparing fonts...\nPreparing scenes...\nPreparation complete\nCompiling Events...\nRemoving folder _gbsbuild\nCopy default engine\nLooking for local engine in assets/engine\nLocal engine not found, using default engine\nLooking for engine plugins in plugins/*/engine\nUsing engine plugin: starship-flight\nValidating Build Files...\nCompiling: src/core/absolute.c\nCompiling: src/core/actor.c\nCompiling: src/core/bankdata.c\nCompiling: src/core/camera.c\nCompiling: src/core/collision.c\nCompiling: src/core/core.c\nCompiling: src/core/data_manager.c\nCompiling: src/core/events.c\nCompiling: src/core/fade_manager.c\nCompiling: src/core/flasher.c\nCompiling: src/core/game_time.c\nCompiling: src/core/gb/bootstrap.s\nCompiling: src/core/gb/crash_handler.s\nCompiling: src/core/gb/flasher_s.s\nCompiling: src/core/gb/interrupt_sio.s\nCompiling: src/core/gb/interrupt_timer.s\nCompiling: src/core/gb/scroll_a.s\nCompiling: src/core/gb/set_tile_submap.s\nCompiling: src/core/gb/states_caller.s\nCompiling: src/core/gb/ui_a.s\nCompiling: src/core/gb/vm_ui_a.s\nCompiling: src/core/gbprinter.c\nCompiling: src/core/input.c\nCompiling: src/core/interrupts.c\nCompiling: src/core/load_save.c\nCompiling: src/core/math_atan2.c\nCompiling: src/core/math.c\nCompiling: src/core/music_manager.c\nCompiling: src/core/palette.c\nCompiling: src/core/parallax.c\nCompiling: src/core/projectiles.c\nCompiling: src/core/scroll.c\nCompiling: src/core/sfx_player.c\nCompiling: src/core/sgb_border.c\nCompiling: src/core/sio.c\nCompiling: src/core/system.c\nCompiling: src/core/trigger.c\nCompiling: src/core/ui.c\nCompiling: src/core/vm_actor.c\nCompiling: src/core/vm_camera.c\nCompiling: src/core/vm_gameboy.c\nCompiling: src/core/vm_gbprinter.c\nCompiling: src/core/vm_instructions.c\nCompiling: src/core/vm_load_save.c\nCompiling: src/core/vm_math.c\nCompiling: src/core/vm_music.c\nCompiling: src/core/vm_palette.c\nCompiling: src/core/vm_projectiles.c\nCompiling: src/core/vm_rtc.c\nCompiling: src/core/vm_scene.c\nCompiling: src/core/vm_sgb.c\nCompiling: src/core/vm_sio.c\nCompiling: src/core/vm_ui.c\nCompiling: src/core/vm.c\nCompiling: src/data/bg_flight_cgb_tileset.c\nCompiling: src/data/bg_flight_right_cgb_tileset.c\nCompiling: src/data/bg_flight_right_tilemap_attr.c\nCompiling: src/data/bg_flight_right_tilemap.c\nCompiling: src/data/bg_flight_right_tileset.c\nCompiling: src/data/bg_flight_right.c\nCompiling: src/data/bg_flight_tilemap_attr.c\nCompiling: src/data/bg_flight_tilemap.c\nCompiling: src/data/bg_flight_tileset.c\nCompiling: src/data/bg_flight.c\nCompiling: src/data/bg_intro_entry_cgb_tileset.c\nCompiling: src/data/bg_intro_entry_tilemap_attr.c\nCompiling: src/data/bg_intro_entry_tilemap.c\nCompiling: src/data/bg_intro_entry_tileset.c\nCompiling: src/data/bg_intro_entry.c\nCompiling: src/data/bg_intro_orbit_cgb_tileset.c\nCompiling: src/data/bg_intro_orbit_tilemap_attr.c\nCompiling: src/data/bg_intro_orbit_tilemap.c\nCompiling: src/data/bg_intro_orbit_tileset.c\nCompiling: src/data/bg_intro_orbit.c\nCompiling: src/data/bg_intro_ship_tilemap_attr.c\nCompiling: src/data/bg_intro_ship_tilemap.c\nCompiling: src/data/bg_intro_ship_tileset.c\nCompiling: src/data/bg_intro_ship.c\nCompiling: src/data/bg_intro_tower_cgb_tileset.c\nCompiling: src/data/bg_intro_tower_tilemap_attr.c\nCompiling: src/data/bg_intro_tower_tilemap.c\nCompiling: src/data/bg_intro_tower_tileset.c\nCompiling: src/data/bg_intro_tower.c\nCompiling: src/data/bg_quiet_workshop_tilemap_attr.c\nCompiling: src/data/bg_quiet_workshop_tilemap.c\nCompiling: src/data/bg_quiet_workshop_tileset.c\nCompiling: src/data/bg_quiet_workshop.c\nCompiling: src/data/bg_secured_cgb_tileset.c\nCompiling: src/data/bg_secured_right_cgb_tileset.c\nCompiling: src/data/bg_secured_right_tilemap_attr.c\nCompiling: src/data/bg_secured_right_tilemap.c\nCompiling: src/data/bg_secured_right_tileset.c\nCompiling: src/data/bg_secured_right.c\nCompiling: src/data/bg_secured_tilemap_attr.c\nCompiling: src/data/bg_secured_tilemap.c\nCompiling: src/data/bg_secured_tileset.c\nCompiling: src/data/bg_secured.c\nCompiling: src/data/bg_title_cgb_tileset.c\nCompiling: src/data/bg_title_tilemap_attr.c\nCompiling: src/data/bg_title_tilemap.c\nCompiling: src/data/bg_title_tileset.c\nCompiling: src/data/bg_title.c\nCompiling: src/data/cursor_image.c\nCompiling: src/data/font_bench_mono_caps.c\nCompiling: src/data/frame_image.c\nCompiling: src/data/game_signature.c\nCompiling: src/data/palette_0.c\nCompiling: src/data/palette_1.c\nCompiling: src/data/palette_2.c\nCompiling: src/data/palette_3.c\nCompiling: src/data/scene_flight_actors.c\nCompiling: src/data/scene_flight_collisions.c\nCompiling: src/data/scene_flight_init.s\nCompiling: src/data/scene_flight_right_actors.c\nCompiling: src/data/scene_flight_right_collisions.c\nCompiling: src/data/scene_flight_right_init.s\nCompiling: src/data/scene_flight_right_sprites.c\nCompiling: src/data/scene_flight_right.c\nCompiling: src/data/scene_flight_sprites.c\nCompiling: src/data/scene_flight.c\nCompiling: src/data/scene_intro_entry_actors.c\nCompiling: src/data/scene_intro_entry_collisions.c\nCompiling: src/data/scene_intro_entry_init.s\nCompiling: src/data/scene_intro_entry_sprites.c\nCompiling: src/data/scene_intro_entry.c\nCompiling: src/data/scene_intro_orbit_actors.c\nCompiling: src/data/scene_intro_orbit_collisions.c\nCompiling: src/data/scene_intro_orbit_init.s\nCompiling: src/data/scene_intro_orbit_sprites.c\nCompiling: src/data/scene_intro_orbit.c\nCompiling: src/data/scene_intro_ship_actors.c\nCompiling: src/data/scene_intro_ship_collisions.c\nCompiling: src/data/scene_intro_ship_init.s\nCompiling: src/data/scene_intro_ship_sprites.c\nCompiling: src/data/scene_intro_ship.c\nCompiling: src/data/scene_intro_tower_collisions.c\nCompiling: src/data/scene_intro_tower_init.s\nCompiling: src/data/scene_intro_tower.c\nCompiling: src/data/scene_secured_actors.c\nCompiling: src/data/scene_secured_collisions.c\nCompiling: src/data/scene_secured_init.s\nCompiling: src/data/scene_secured_right_actors.c\nCompiling: src/data/scene_secured_right_collisions.c\nCompiling: src/data/scene_secured_right_init.s\nCompiling: src/data/scene_secured_right_sprites.c\nCompiling: src/data/scene_secured_right.c\nCompiling: src/data/scene_secured_sprites.c\nCompiling: src/data/scene_secured.c\nCompiling: src/data/scene_start_collisions.c\nCompiling: src/data/scene_start_init.s\nCompiling: src/data/scene_start.c\nCompiling: src/data/scene_title_collisions.c\nCompiling: src/data/scene_title_init.s\nCompiling: src/data/scene_title.c\nCompiling: src/data/script_engine_init.s\nCompiling: src/data/sounds/sound_legacy_0_0.c\nCompiling: src/data/sounds/sound_legacy_0_1.c\nCompiling: src/data/sounds/sound_legacy_0.c\nCompiling: src/data/sprite_arms_bank2_tileset.c\nCompiling: src/data/sprite_arms_right_bank2_tileset.c\nCompiling: src/data/sprite_arms_right_tileset.c\nCompiling: src/data/sprite_arms_right.c\nCompiling: src/data/sprite_arms_tileset.c\nCompiling: src/data/sprite_arms.c\nCompiling: src/data/sprite_banana_bank2_tileset.c\nCompiling: src/data/sprite_banana_tileset.c\nCompiling: src/data/sprite_banana.c\nCompiling: src/data/sprite_exhaust_bank2_tileset.c\nCompiling: src/data/sprite_exhaust_tileset.c\nCompiling: src/data/sprite_exhaust.c\nCompiling: src/data/sprite_orbit_plume_bank2_tileset.c\nCompiling: src/data/sprite_orbit_plume_tileset.c\nCompiling: src/data/sprite_orbit_plume.c\nCompiling: src/data/sprite_orbit_ship_bank2_tileset.c\nCompiling: src/data/sprite_orbit_ship_tileset.c\nCompiling: src/data/sprite_orbit_ship.c\nCompiling: src/data/sprite_rear_tip_bank2_tileset.c\nCompiling: src/data/sprite_rear_tip_right_bank2_tileset.c\nCompiling: src/data/sprite_rear_tip_right_tileset.c\nCompiling: src/data/sprite_rear_tip_right.c\nCompiling: src/data/sprite_rear_tip_tileset.c\nCompiling: src/data/sprite_rear_tip.c\nCompiling: src/data/sprite_ship_bank2_tileset.c\nCompiling: src/data/sprite_ship_tileset.c\nCompiling: src/data/sprite_ship.c\nCompiling: src/data/sprite_workshop_courier_bank2_tileset.c\nCompiling: src/data/sprite_workshop_courier_tileset.c\nCompiling: src/data/sprite_workshop_courier.c\nCompiling: src/data/spritesheet_none.c\nCompiling: src/data/states_ptrs.s\nCompiling: src/data/tileset_default_frame.c\nCompiling: src/main.c\nCompiling: src/states/logo.c\nCompiling: src/states/starship_hud.c\nCompiling: src/states/starship.c\nCompiling: src/states/topdown.c\nLinking...\n",
+    "stderr": "\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n\"ifVariableValue\" is deprecated and will be removed in a future release. Use \"ifScriptValue\" instead. (EVENT_IF_VALUE)\n(node:55959) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n",
+    "warnings": [
+      {
+        "code": "DEP0190",
+        "category": "node-deprecation",
+        "source": "gb-studio-cli-process",
+        "message": "Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated."
+      }
+    ],
+    "diagnostics": [],
+    "diagnosticsTruncated": false,
+    "durationMs": 12339,
+    "outputPath": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb",
+    "rom": {
+      "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb",
+      "sizeBytes": 262144,
+      "sha256": "54e255e9b043c843c1b2da2c333b4c7afe9277951247818e91f5770ebf9ea871",
+      "title": "STARSHIPCATCH",
+      "colorMode": "gbc-only",
+      "colorFlag": 192,
+      "cartridgeType": 30,
+      "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+      "mapper": "MBC5",
+      "romSizeCode": 3,
+      "declaredRomSizeBytes": 262144,
+      "ramSizeCode": 3,
+      "declaredRamSizeBytes": 32768,
+      "nintendoLogoValid": true,
+      "headerChecksum": 158,
+      "computedHeaderChecksum": 158,
+      "headerChecksumValid": true,
+      "valid": true
+    },
+    "debugArtifacts": {
+      "directory": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb.debug",
+      "noiPath": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb.debug/symbols.noi",
+      "globalsPath": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb.debug/globals.i",
+      "romSha256": "54e255e9b043c843c1b2da2c333b4c7afe9277951247818e91f5770ebf9ea871",
+      "noiSha256": "4fb7375c4bad94a71f7e6d870342d156cb9b6d8f68f1a69813b018dd139b8c29",
+      "globalsSha256": "1dcc1864b638272bdaed7c10ace71b5dcd1f848ae8f3b6b57f307a93e90b9d0e",
+      "internalRomFilename": "starship-catch.gbc",
+      "sourceDebugAbi": {
+        "layout": "gbvm-farptr3-uword16-v1",
+        "sha256": "85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      },
+      "sourceProvenance": {
+        "formatVersion": 1,
+        "projectPath": "/Users/sd/Developer/modretro_games/starship-catch/project.gbsproj",
+        "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+        "revisionAlgorithm": "sha256-merkle-v2",
+        "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627"
+      }
+    },
+    "sourceDebug": {
+      "available": true,
+      "identity": {
+        "romSha256": "54e255e9b043c843c1b2da2c333b4c7afe9277951247818e91f5770ebf9ea871",
+        "projectRevision": "d59d20c3851aa9bc56eae24d68e6e9904292c1286a97ca000dd5937dfa8aabce",
+        "sourceFingerprint": "a371c162e1290a65079c7681cb13a84c1a09df3801f669af4f4112e2ae969b90",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+        "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      }
+    }
+  },
+  "graphics": [
+    {
+      "projectPath": "/Users/sd/Developer/modretro_games/starship-catch/project.gbsproj",
+      "projectRoot": "/Users/sd/Developer/modretro_games/starship-catch",
+      "sceneId": "3cfe383e-59d3-5f52-aa0e-6d55e9a70dbb",
+      "sceneName": "Intro Orbit",
+      "background": {
+        "id": "98923c05-745b-56f5-b0d7-c9b3e2625572",
+        "resourcePath": "assets/backgrounds/intro_orbit.png",
+        "totalTiles": 360,
+        "width": 20,
+        "height": 18,
+        "uniqueTiles": 207,
+        "uniqueTilesWithFlips": 207,
+        "effectiveUniqueTiles": 207,
+        "metricStatus": "exact",
+        "flipDeduplicationApplied": true
+      },
+      "palettes": {
+        "background": {
+          "configuredOverrideCount": 8,
+          "resolvedSlotCount": 8,
+          "usedTileSlotCount": 7,
+          "tileSlotHistogram": {
+            "0": 155,
+            "1": 24,
+            "2": 32,
+            "3": 19,
+            "4": 93,
+            "5": 20,
+            "6": 17
+          },
+          "reservedUiSlot": 7,
+          "usedSlots": [
+            {
+              "slot": 0,
+              "paletteId": "6fbaaf9c-1522-56d3-b3e9-b4865c4abc35",
+              "tileCount": 155,
+              "colors": [
+                "FFF7D6",
+                "29D6EF",
+                "104A6B",
+                "081831"
+              ]
+            },
+            {
+              "slot": 1,
+              "paletteId": "42d00db3-e036-575e-92b5-7e012227ab7c",
+              "tileCount": 24,
+              "colors": [
+                "E7FFFF",
+                "08E7EF",
+                "189CBD",
+                "081831"
+              ]
+            },
+            {
+              "slot": 2,
+              "paletteId": "553a54b5-f886-5e73-92d6-e725fbc69dd4",
+              "tileCount": 32,
+              "colors": [
+                "42A5C6",
+                "187BA5",
+                "085A84",
+                "083952"
+              ]
+            },
+            {
+              "slot": 3,
+              "paletteId": "53845b9f-6830-59fa-8d78-90943d899459",
+              "tileCount": 19,
+              "colors": [
+                "FFF7D6",
+                "BDD6E7",
+                "739CC6",
+                "295A8C"
+              ]
+            },
+            {
+              "slot": 4,
+              "paletteId": "a642569a-5288-57db-9ed9-b2ff8ed2844a",
+              "tileCount": 93,
+              "colors": [
+                "FFF7D6",
+                "A5CEE7",
+                "217BA5",
+                "085A84"
+              ]
+            },
+            {
+              "slot": 5,
+              "paletteId": "07c08856-2937-5bd0-8395-7f4369c7022b",
+              "tileCount": 20,
+              "colors": [
+                "F7E7BD",
+                "8CB563",
+                "4A8C4A",
+                "216339"
+              ]
+            },
+            {
+              "slot": 6,
+              "paletteId": "f411ab6e-c0e3-5fa8-932e-0a4e2a9f1cd3",
+              "tileCount": 17,
+              "colors": [
+                "FFF7D6",
+                "BDD6E7",
+                "7BAD5A",
+                "317B42"
+              ]
+            }
+          ]
+        },
+        "objects": {
+          "configuredOverrideCount": 8,
+          "resolvedSlotCount": 8,
+          "referencedSlotCount": 2,
+          "referencedSlots": [
+            0,
+            1
+          ]
+        }
+      },
+      "sprites": {
+        "playerSpriteId": "46d2c84e-58db-5024-a4b5-75e135774720",
+        "uniqueAssetCount": 2,
+        "actorInstanceCount": 2,
+        "assets": [
+          {
+            "id": "3e727f48-8ce5-5a9a-a40b-837a2e2a9c33",
+            "name": "Orbit_Plume",
+            "tileCount": 0,
+            "maximumFrameObjects": 5,
+            "referencedPaletteSlots": [
+              1
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "46d2c84e-58db-5024-a4b5-75e135774720",
+            "name": "Orbit_Ship",
+            "tileCount": 0,
+            "maximumFrameObjects": 11,
+            "referencedPaletteSlots": [
+              0
+            ],
+            "scriptReferenced": false
+          }
+        ]
+      },
+      "budgets": {
+        "engine": {
+          "background": {
+            "status": "exact",
+            "mode": "color",
+            "limit": 384,
+            "used": 207,
+            "remaining": 177,
+            "exceeded": false,
+            "flipDeduplicationApplied": true
+          },
+          "sprites": {
+            "status": "metadata-estimate",
+            "provenance": "stored-sprite-numTiles",
+            "units": "stored-numTiles",
+            "used": 0,
+            "available": {
+              "minimum": 128,
+              "maximum": 192
+            },
+            "availableUnits": "8x16-tile-pairs",
+            "comparison": "unnormalized-metadata",
+            "remaining": {
+              "minimum": 128,
+              "maximum": 192
+            },
+            "estimateExceedsMaximum": false,
+            "exceeded": null,
+            "allocation": "remaining and estimateExceedsMaximum compare raw metadata with the nominal 8x16-pair range. Sprite-mode normalization, compiled payloads, dynamic reservations and compiler banking are not established."
+          },
+          "actors": {
+            "used": 2,
+            "limit": null,
+            "status": "unknown"
+          }
+        },
+        "hardware": {
+          "backgroundPaletteSlots": {
+            "limit": 8,
+            "used": 7
+          },
+          "objectPaletteSlots": {
+            "limit": 8,
+            "used": 2
+          },
+          "oamObjects": {
+            "limit": 40,
+            "estimate": 27,
+            "exceeded": false,
+            "playerGeometry": "authored-frame-count",
+            "scope": "Maximum compiler-selected authored frame objects for each placed actor and any resolved player sprite; compiler removal, simultaneous visibility, runtime sprite changes or culling are unverified.",
+            "provenance": "authored-static-estimate",
+            "runtimeMeasured": false
+          },
+          "scanlines": {
+            "objectsPerScanlineLimit": 10,
+            "maximumStaticEstimate": 10,
+            "maximumWorldActorEstimate": 10,
+            "maximumScreenPinnedActorEstimate": 0,
+            "screenPinnedActorInstances": 0,
+            "spriteMode": "8x16",
+            "estimateKind": "maximum-over-independently-possible-authored-animation-frames",
+            "animationSelection": "native-compiler-mapped-state-slots",
+            "geometryStatus": "complete",
+            "actorInstancesWithIncompleteGeometry": 0,
+            "actorInstancesWithMismatchedSpriteMode": 0,
+            "scope": "Placed actors in compiler-selected frames. Screen-pinned objects are clipped to the 144 hardware display rows; their maximum is added conservatively to the world maximum. The compiler may omit transparent or obscured objects; camera alignment, horizontal visibility, player, movement, animation synchronization, and runtime sprite changes or culling are unverified.",
+            "provenance": "authored-static-estimate",
+            "runtimeMeasured": false
+          }
+        }
+      },
+      "diagnostics": [],
+      "diagnosticCounts": {},
+      "truncation": {
+        "tiles": false,
+        "diagnostics": false
+      }
+    },
+    {
+      "projectPath": "/Users/sd/Developer/modretro_games/starship-catch/project.gbsproj",
+      "projectRoot": "/Users/sd/Developer/modretro_games/starship-catch",
+      "sceneId": "aab0a5bc-97f8-5b07-99bb-85ac03fd882c",
+      "sceneName": "Intro Entry",
+      "background": {
+        "id": "1ddfed3e-cdb5-59bb-b204-0f6c35e3bb02",
+        "resourcePath": "assets/backgrounds/intro_entry.png",
+        "totalTiles": 360,
+        "width": 20,
+        "height": 18,
+        "uniqueTiles": 270,
+        "uniqueTilesWithFlips": 268,
+        "effectiveUniqueTiles": 268,
+        "metricStatus": "exact",
+        "flipDeduplicationApplied": true
+      },
+      "palettes": {
+        "background": {
+          "configuredOverrideCount": 8,
+          "resolvedSlotCount": 8,
+          "usedTileSlotCount": 7,
+          "tileSlotHistogram": {
+            "0": 59,
+            "1": 29,
+            "2": 82,
+            "3": 25,
+            "4": 155,
+            "5": 7,
+            "6": 3
+          },
+          "reservedUiSlot": 7,
+          "usedSlots": [
+            {
+              "slot": 0,
+              "paletteId": "6fbaaf9c-1522-56d3-b3e9-b4865c4abc35",
+              "tileCount": 59,
+              "colors": [
+                "FFF7D6",
+                "29D6EF",
+                "104A6B",
+                "081831"
+              ]
+            },
+            {
+              "slot": 1,
+              "paletteId": "42d00db3-e036-575e-92b5-7e012227ab7c",
+              "tileCount": 29,
+              "colors": [
+                "E7FFFF",
+                "08E7EF",
+                "189CBD",
+                "081831"
+              ]
+            },
+            {
+              "slot": 2,
+              "paletteId": "553a54b5-f886-5e73-92d6-e725fbc69dd4",
+              "tileCount": 82,
+              "colors": [
+                "42A5C6",
+                "187BA5",
+                "085A84",
+                "083952"
+              ]
+            },
+            {
+              "slot": 3,
+              "paletteId": "53845b9f-6830-59fa-8d78-90943d899459",
+              "tileCount": 25,
+              "colors": [
+                "FFF7D6",
+                "BDD6E7",
+                "739CC6",
+                "295A8C"
+              ]
+            },
+            {
+              "slot": 4,
+              "paletteId": "a642569a-5288-57db-9ed9-b2ff8ed2844a",
+              "tileCount": 155,
+              "colors": [
+                "FFF7D6",
+                "A5CEE7",
+                "217BA5",
+                "085A84"
+              ]
+            },
+            {
+              "slot": 5,
+              "paletteId": "07c08856-2937-5bd0-8395-7f4369c7022b",
+              "tileCount": 7,
+              "colors": [
+                "F7E7BD",
+                "8CB563",
+                "4A8C4A",
+                "216339"
+              ]
+            },
+            {
+              "slot": 6,
+              "paletteId": "f411ab6e-c0e3-5fa8-932e-0a4e2a9f1cd3",
+              "tileCount": 3,
+              "colors": [
+                "FFF7D6",
+                "BDD6E7",
+                "7BAD5A",
+                "317B42"
+              ]
+            }
+          ]
+        },
+        "objects": {
+          "configuredOverrideCount": 8,
+          "resolvedSlotCount": 8,
+          "referencedSlotCount": 2,
+          "referencedSlots": [
+            0,
+            1
+          ]
+        }
+      },
+      "sprites": {
+        "playerSpriteId": "46d2c84e-58db-5024-a4b5-75e135774720",
+        "uniqueAssetCount": 2,
+        "actorInstanceCount": 2,
+        "assets": [
+          {
+            "id": "3e727f48-8ce5-5a9a-a40b-837a2e2a9c33",
+            "name": "Orbit_Plume",
+            "tileCount": 0,
+            "maximumFrameObjects": 5,
+            "referencedPaletteSlots": [
+              1
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "46d2c84e-58db-5024-a4b5-75e135774720",
+            "name": "Orbit_Ship",
+            "tileCount": 0,
+            "maximumFrameObjects": 11,
+            "referencedPaletteSlots": [
+              0
+            ],
+            "scriptReferenced": false
+          }
+        ]
+      },
+      "budgets": {
+        "engine": {
+          "background": {
+            "status": "exact",
+            "mode": "color",
+            "limit": 384,
+            "used": 268,
+            "remaining": 116,
+            "exceeded": false,
+            "flipDeduplicationApplied": true
+          },
+          "sprites": {
+            "status": "metadata-estimate",
+            "provenance": "stored-sprite-numTiles",
+            "units": "stored-numTiles",
+            "used": 0,
+            "available": {
+              "minimum": 128,
+              "maximum": 192
+            },
+            "availableUnits": "8x16-tile-pairs",
+            "comparison": "unnormalized-metadata",
+            "remaining": {
+              "minimum": 128,
+              "maximum": 192
+            },
+            "estimateExceedsMaximum": false,
+            "exceeded": null,
+            "allocation": "remaining and estimateExceedsMaximum compare raw metadata with the nominal 8x16-pair range. Sprite-mode normalization, compiled payloads, dynamic reservations and compiler banking are not established."
+          },
+          "actors": {
+            "used": 2,
+            "limit": null,
+            "status": "unknown"
+          }
+        },
+        "hardware": {
+          "backgroundPaletteSlots": {
+            "limit": 8,
+            "used": 7
+          },
+          "objectPaletteSlots": {
+            "limit": 8,
+            "used": 2
+          },
+          "oamObjects": {
+            "limit": 40,
+            "estimate": 27,
+            "exceeded": false,
+            "playerGeometry": "authored-frame-count",
+            "scope": "Maximum compiler-selected authored frame objects for each placed actor and any resolved player sprite; compiler removal, simultaneous visibility, runtime sprite changes or culling are unverified.",
+            "provenance": "authored-static-estimate",
+            "runtimeMeasured": false
+          },
+          "scanlines": {
+            "objectsPerScanlineLimit": 10,
+            "maximumStaticEstimate": 10,
+            "maximumWorldActorEstimate": 10,
+            "maximumScreenPinnedActorEstimate": 0,
+            "screenPinnedActorInstances": 0,
+            "spriteMode": "8x16",
+            "estimateKind": "maximum-over-independently-possible-authored-animation-frames",
+            "animationSelection": "native-compiler-mapped-state-slots",
+            "geometryStatus": "complete",
+            "actorInstancesWithIncompleteGeometry": 0,
+            "actorInstancesWithMismatchedSpriteMode": 0,
+            "scope": "Placed actors in compiler-selected frames. Screen-pinned objects are clipped to the 144 hardware display rows; their maximum is added conservatively to the world maximum. The compiler may omit transparent or obscured objects; camera alignment, horizontal visibility, player, movement, animation synchronization, and runtime sprite changes or culling are unverified.",
+            "provenance": "authored-static-estimate",
+            "runtimeMeasured": false
+          }
+        }
+      },
+      "diagnostics": [],
+      "diagnosticCounts": {},
+      "truncation": {
+        "tiles": false,
+        "diagnostics": false
+      }
+    },
+    {
+      "projectPath": "/Users/sd/Developer/modretro_games/starship-catch/project.gbsproj",
+      "projectRoot": "/Users/sd/Developer/modretro_games/starship-catch",
+      "sceneId": "4791050e-80e5-5631-8548-f2bfb5038c13",
+      "sceneName": "Flight",
+      "background": {
+        "id": "743b58d9-1005-5c6c-a334-b22fb9194d72",
+        "resourcePath": "assets/backgrounds/flight.png",
+        "totalTiles": 1440,
+        "width": 20,
+        "height": 72,
+        "uniqueTiles": 320,
+        "uniqueTilesWithFlips": 311,
+        "effectiveUniqueTiles": 311,
+        "metricStatus": "exact",
+        "flipDeduplicationApplied": true
+      },
+      "palettes": {
+        "background": {
+          "configuredOverrideCount": 8,
+          "resolvedSlotCount": 8,
+          "usedTileSlotCount": 5,
+          "tileSlotHistogram": {
+            "0": 260,
+            "1": 40,
+            "2": 40,
+            "3": 1080,
+            "6": 20
+          },
+          "reservedUiSlot": 7,
+          "usedSlots": [
+            {
+              "slot": 0,
+              "paletteId": "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+              "tileCount": 260,
+              "colors": [
+                "F7F7FF",
+                "7BBDEF",
+                "5A738C",
+                "102139"
+              ]
+            },
+            {
+              "slot": 1,
+              "paletteId": "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
+              "tileCount": 40,
+              "colors": [
+                "D6F7FF",
+                "7BBDEF",
+                "397BA5",
+                "183952"
+              ]
+            },
+            {
+              "slot": 2,
+              "paletteId": "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
+              "tileCount": 40,
+              "colors": [
+                "FFF7DE",
+                "94BD7B",
+                "63844A",
+                "294A39"
+              ]
+            },
+            {
+              "slot": 3,
+              "paletteId": "413dcc36-f84e-51f1-87f4-4b9f5b99a31b",
+              "tileCount": 1080,
+              "colors": [
+                "FFF7D6",
+                "ADCEE7",
+                "5A9CCE",
+                "086BA5"
+              ]
+            },
+            {
+              "slot": 6,
+              "paletteId": "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+              "tileCount": 20,
+              "colors": [
+                "D6F7FF",
+                "7BBDEF",
+                "397BA5",
+                "294A39"
+              ]
+            }
+          ]
+        },
+        "objects": {
+          "configuredOverrideCount": 8,
+          "resolvedSlotCount": 8,
+          "referencedSlotCount": 3,
+          "referencedSlots": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "sprites": {
+        "playerSpriteId": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+        "uniqueAssetCount": 6,
+        "actorInstanceCount": 16,
+        "assets": [
+          {
+            "id": "41333de7-998f-54b1-b54f-8d2e616d7635",
+            "name": "Arms",
+            "tileCount": 0,
+            "maximumFrameObjects": 6,
+            "referencedPaletteSlots": [
+              0
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "376a3025-d273-5a13-89ff-085d87e54765",
+            "name": "Banana",
+            "tileCount": 0,
+            "maximumFrameObjects": 1,
+            "referencedPaletteSlots": [
+              2
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "dede73d9-c82b-5ad5-97ec-885cc9ac3934",
+            "name": "Exhaust",
+            "tileCount": 0,
+            "maximumFrameObjects": 4,
+            "referencedPaletteSlots": [
+              1
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "44cb6e27-479f-5dcd-84e2-327b19795d41",
+            "name": "Rear_Tip",
+            "tileCount": 0,
+            "maximumFrameObjects": 2,
+            "referencedPaletteSlots": [
+              0
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "5c3b4dd5-def6-5a42-95ac-e23d83bf6ed3",
+            "name": "Ship",
+            "tileCount": 0,
+            "maximumFrameObjects": 6,
+            "referencedPaletteSlots": [
+              0
+            ],
+            "scriptReferenced": false
+          },
+          {
+            "id": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+            "name": "Workshop Courier",
+            "tileCount": 5,
+            "maximumFrameObjects": 2,
+            "referencedPaletteSlots": [
+              0
+            ],
+            "scriptReferenced": false
+          }
+        ]
+      },
+      "budgets": {
+        "engine": {
+          "background": {
+            "status": "exact",
+            "mode": "color",
+            "limit": 384,
+            "used": 311,
+            "remaining": 73,
+            "exceeded": false,
+            "flipDeduplicationApplied": true
+          },
+          "sprites": {
+            "status": "metadata-estimate",
+            "provenance": "stored-sprite-numTiles",
+            "units": "stored-numTiles",
+            "used": 5,
+            "available": {
+              "minimum": 128,
+              "maximum": 192
+            },
+            "availableUnits": "8x16-tile-pairs",
+            "comparison": "unnormalized-metadata",
+            "remaining": {
+              "minimum": 123,
+              "maximum": 187
+            },
+            "estimateExceedsMaximum": false,
+            "exceeded": null,
+            "allocation": "remaining and estimateExceedsMaximum compare raw metadata with the nominal 8x16-pair range. Sprite-mode normalization, compiled payloads, dynamic reservations and compiler banking are not established."
+          },
+          "actors": {
+            "used": 16,
+            "limit": null,
+            "status": "unknown"
+          }
+        },
+        "hardware": {
+          "backgroundPaletteSlots": {
+            "limit": 8,
+            "used": 5
+          },
+          "objectPaletteSlots": {
+            "limit": 8,
+            "used": 3
+          },
+          "oamObjects": {
+            "limit": 40,
+            "estimate": 32,
+            "exceeded": false,
+            "playerGeometry": "authored-frame-count",
+            "scope": "Maximum compiler-selected authored frame objects for each placed actor and any resolved player sprite; compiler removal, simultaneous visibility, runtime sprite changes or culling are unverified.",
+            "provenance": "authored-static-estimate",
+            "runtimeMeasured": false
+          },
+          "scanlines": {
+            "objectsPerScanlineLimit": 10,
+            "maximumStaticEstimate": 12,
+            "maximumWorldActorEstimate": 12,
+            "maximumScreenPinnedActorEstimate": 0,
+            "screenPinnedActorInstances": 0,
+            "spriteMode": "8x16",
+            "estimateKind": "maximum-over-independently-possible-authored-animation-frames",
+            "animationSelection": "native-compiler-mapped-state-slots",
+            "geometryStatus": "complete",
+            "actorInstancesWithIncompleteGeometry": 0,
+            "actorInstancesWithMismatchedSpriteMode": 0,
+            "scope": "Placed actors in compiler-selected frames. Screen-pinned objects are clipped to the 144 hardware display rows; their maximum is added conservatively to the world maximum. The compiler may omit transparent or obscured objects; camera alignment, horizontal visibility, player, movement, animation synchronization, and runtime sprite changes or culling are unverified.",
+            "provenance": "authored-static-estimate",
+            "runtimeMeasured": false
+          }
+        }
+      },
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "code": "STATIC_OAM_SCANLINE_LIMIT_EXCEEDED",
+          "message": "The authored static estimate allows 12 placed-actor sprite objects on one scanline, above the 10-object hardware limit, if each actor independently displays a compiler-selected authored frame with that overlap. Stagger actor heights or simplify sprite frames, then check the affected rows in an emulator. Player overlap, runtime visibility, or flicker was not measured."
+        }
+      ],
+      "diagnosticCounts": {
+        "STATIC_OAM_SCANLINE_LIMIT_EXCEEDED": 1
+      },
+      "truncation": {
+        "tiles": false,
+        "diagnostics": false
+      }
+    }
+  ],
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch-opening-keyframes.gb",
+    "sizeBytes": 262144,
+    "sha256": "54e255e9b043c843c1b2da2c333b4c7afe9277951247818e91f5770ebf9ea871",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 3,
+    "declaredRomSizeBytes": 262144,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 158,
+    "computedHeaderChecksum": 158,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "runtime": {
+    "status": "blocked",
+    "reason": "Native emulator recording lease owned by another/unresolved client; no test session started. Browser preview update returned unknown recording close acknowledgement and no active player views. No unknown close or input was replayed.",
+    "requestedUserAction": "Close the other ModRetro emulator/recording client and report completion.",
+    "realRuntimeFrames": false
+  },
+  "sourcePreview": "art-source/opening-keyframes/native-three-keyframes-3x.png",
+  "backup": "artifacts/backups/opening-keyframes-before.zip",
+  "preservationChecks": {
+    "ship_sprite_object_layout_unchanged": true,
+    "arms_sprite_object_layout_unchanged": true,
+    "exhaust_sprite_object_layout_unchanged": true,
+    "rear_tip_sprite_object_layout_unchanged": true,
+    "flight_catch_background_unchanged": true,
+    "flight_right_catch_background_unchanged": true,
+    "plugins/starship-flight/engine/src/states/starship.c_unchanged": true,
+    "tools/gameplay.py_unchanged": true,
+    "tools/presentation.py_unchanged": true,
+    "tools/world.py_unchanged": true,
+    "tools/reference_inputs.json_unchanged": true,
+    "source_simulation": "Passed existing Normal, Hard-left, Hard-right reference approaches and reset assertions; not native gameplay evidence."
+  },
+  "staticFlightScanlineWarning": "The static estimate permits 12 independently selected actor objects on one row. Gameplay object layouts are identical to the backup; initialization hides the player and banana actors before flight. Runtime simultaneous visibility and flicker remain unverified for this ROM."
+}

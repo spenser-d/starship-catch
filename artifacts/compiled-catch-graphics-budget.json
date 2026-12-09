@@ -1,0 +1,31 @@
+{
+  "romSha256": "65e10a0a37cd74a94e6dbe223d145fb41d000c2156c7c4b90f4cc75a6d62c274",
+  "layouts": {
+    "left": {
+      "spriteTilesPerBank": {
+        "entry_ship": 40,
+        "ship": 38,
+        "exhaust": 24,
+        "arms": 34,
+        "rear_tip": 16,
+        "banana": 4
+      },
+      "allocated": 156,
+      "available": 159,
+      "spare": 3
+    },
+    "_right": {
+      "spriteTilesPerBank": {
+        "entry_ship": 40,
+        "ship": 38,
+        "exhaust": 24,
+        "arms_right": 34,
+        "rear_tip_right": 16,
+        "banana": 4
+      },
+      "allocated": 156,
+      "available": 159,
+      "spare": 3
+    }
+  }
+}

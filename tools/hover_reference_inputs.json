@@ -1,0 +1,450 @@
+{
+  "inputs": [
+    {
+      "buttons": [
+        "left"
+      ],
+      "frames": 107
+    },
+    {
+      "buttons": [],
+      "frames": 269
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 148
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 3
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 3
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 1
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 1
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    },
+    {
+      "buttons": [],
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frames": 2
+    }
+  ],
+  "updates": 644,
+  "hoverStart": 524,
+  "hoverY": 7008,
+  "final": {
+    "mode": 0,
+    "x": 964,
+    "y": 7008,
+    "vx": 0,
+    "vy": 0,
+    "tilt": 0,
+    "fuel": 43,
+    "arms": 18,
+    "tick": 20,
+    "outcome": 0,
+    "reason": 0,
+    "score": 0,
+    "perfect": 0,
+    "phase": 2,
+    "side_thrust": 0,
+    "catch_lock": 1,
+    "side_clock": 0,
+    "side_command": 0,
+    "engine_stage": 2,
+    "engine_count": 1,
+    "vertical_fraction": 4,
+    "fuel_fraction": 96,
+    "side_fraction": 0,
+    "main_impulse": 32,
+    "main_paid": 96
+  }
+}

@@ -1,0 +1,1389 @@
+{
+  "_resourceType": "scene",
+  "id": "d7fbaeb0-4b42-5038-992b-5317116731af",
+  "_index": 7,
+  "type": "STARSHIP",
+  "name": "Secured Right",
+  "symbol": "scene_secured_right",
+  "x": 1680,
+  "y": 0,
+  "width": 20,
+  "height": 48,
+  "backgroundId": "990646c1-a666-5520-b343-4b5da63fce1b",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
+    "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
+    "f677fc6a-69cc-5c99-a236-bdb5d6fc6680",
+    "bbe15cd5-c5fa-5535-b50c-c99b261de83b",
+    "9dac8d87-e2f3-5177-adfc-e66c1bf75f94",
+    "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+    "default-ui"
+  ],
+  "spritePaletteIds": [
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
+    "b278d1d0-74fa-5519-9663-02406f33221d",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"
+  ],
+  "autoFadeSpeed": 0,
+  "script": [
+    {
+      "id": "f3187837-a9f0-52b0-8edf-68d1f1ea74fb",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "player"
+      }
+    },
+    {
+      "id": "2bfca4eb-51eb-521a-8e47-f7ec94e679c3",
+      "command": "EVENT_CAMERA_SET_POSITION",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 240
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "7875ae2a-7b38-596c-9222-a1f2c24354bc",
+      "command": "EVENT_VARIABLE_MATH_EVALUATE",
+      "args": {
+        "variable": "13",
+        "expression": "$3$/16"
+      }
+    },
+    {
+      "id": "6a2f31c6-e89f-5be7-859e-1c8859e9b221",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "0b881958-aa41-57e1-981b-b5ccf32007c2",
+            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "args": {
+              "variable": "13",
+              "expression": "(2304-$3$)/16"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "08a5d2df-60da-5de6-bc46-0d6751f7ace8",
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "fffcd532-da80-545b-b1f3-ede27c9a4e3e",
+        "x": {
+          "type": "variable",
+          "value": "13"
+        },
+        "y": {
+          "type": "number",
+          "value": 272
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "0a4bb3a6-a2ed-5e55-975d-53c92df4558f",
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "fffcd532-da80-545b-b1f3-ede27c9a4e3e",
+        "frame": {
+          "type": "number",
+          "value": 2
+        }
+      }
+    },
+    {
+      "id": "96ee8d2f-09e0-577d-8769-1a51a04138e4",
+      "command": "EVENT_ACTOR_SHOW",
+      "args": {
+        "actorId": "fffcd532-da80-545b-b1f3-ede27c9a4e3e"
+      }
+    },
+    {
+      "id": "796603c6-e691-5cd4-805c-dfd946e99497",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "c7d2cc6c-d76c-5e3d-a2e2-4b3018293303",
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "e247ba7e-8e66-55af-a5ba-3acdc7521ada",
+              "x": {
+                "type": "number",
+                "value": 69
+              },
+              "y": {
+                "type": "number",
+                "value": 272
+              },
+              "units": "pixels"
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "b1861a02-2073-51fe-9692-7ff7a053843d",
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "e247ba7e-8e66-55af-a5ba-3acdc7521ada",
+              "x": {
+                "type": "number",
+                "value": 43
+              },
+              "y": {
+                "type": "number",
+                "value": 272
+              },
+              "units": "pixels"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a260e45a-2737-5c46-a361-9c331612b2c7",
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "e247ba7e-8e66-55af-a5ba-3acdc7521ada",
+        "frame": {
+          "type": "number",
+          "value": 8
+        }
+      }
+    },
+    {
+      "id": "14a8788f-3239-5c26-bf05-3212bdd4a907",
+      "command": "EVENT_ACTOR_SHOW",
+      "args": {
+        "actorId": "e247ba7e-8e66-55af-a5ba-3acdc7521ada"
+      }
+    },
+    {
+      "id": "62927a5f-5998-5b18-986c-d7bac1fd7543",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "a907f8fb-dada-5c19-addc-e9bb00d46452"
+      }
+    },
+    {
+      "id": "3ee8ef4e-7d64-5893-a519-2bf7a61351d5",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "f1e692a8-6094-5ef6-84bf-1e852a6b5dcb"
+      }
+    },
+    {
+      "id": "d9f03f71-6fe4-551b-8a4b-ddeef50c68b5",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "f7beef9c-ba21-502d-b3e5-8785d026d0ad"
+      }
+    },
+    {
+      "id": "135fca2d-d635-5982-b5a3-8e0e62087afa",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "479b07e4-d8d1-5651-ab36-a6ebfe29e00e"
+      }
+    },
+    {
+      "id": "644b3a8a-d8bd-5cda-aaae-da7a12e5583b",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "d0d924e7-3c47-5a71-b826-f5ce252a2e07"
+      }
+    },
+    {
+      "id": "b2c39847-52e2-59a1-85b9-874bed9454a3",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "d5324821-730c-53ab-93b0-3afbbfe27191"
+      }
+    },
+    {
+      "id": "14c851ce-8377-5a91-ba07-233429d4c4de",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "3b15d9fe-3c7c-5e2e-9444-c54bb2abdd6c"
+      }
+    },
+    {
+      "id": "27cef3ac-fb46-5af0-8852-99745a532ed3",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "13ca3800-2448-5cad-8016-d9118639ab0b"
+      }
+    },
+    {
+      "id": "14787401-5fb7-5d58-81b8-c70b9b1ab0ff",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "9b39eb5f-2bb5-512d-b4b1-cb95ea0bac59"
+      }
+    },
+    {
+      "id": "84256473-a206-5752-a5e3-553950f233e6",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "392cb6fa-f6e0-5c8e-9538-d22b51c37367"
+      }
+    },
+    {
+      "id": "44c1feb4-06aa-5cd9-a281-7bbe26468773",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "2c868d6e-0b6c-5fd9-bcbd-91ddc14f8947"
+      }
+    },
+    {
+      "id": "3782e4cf-ec8a-55ff-a130-4c1d8221b27b",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "7d55d437-2108-54a5-b57e-5536e058ce11"
+      }
+    },
+    {
+      "id": "bac93ae6-8dbc-53c3-aa87-d83d494d9532",
+      "command": "EVENT_SCRIPT_UNLOCK",
+      "args": {}
+    },
+    {
+      "id": "e0848f13-54a1-55f7-bc41-9e86e36f402a",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "27c9d860-cc04-59da-9d34-39bc6267c5c1"
+      }
+    },
+    {
+      "id": "192c3ee4-e18f-5f64-b0d4-a626f6dc6664",
+      "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
+      "args": {
+        "speedIn": -3,
+        "speedOut": -3,
+        "speed": 0,
+        "allowFastForward": true
+      }
+    },
+    {
+      "id": "4a48ca69-d6b2-53b9-8277-725b1cd6e3fc",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "16"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "58ba8bd7-9746-5894-9de7-673c9a98f3d0",
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "27c9d860-cc04-59da-9d34-39bc6267c5c1"
+            }
+          },
+          {
+            "id": "2d68fbef-1c47-5fda-82cf-8d65be92cef1",
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "beep",
+              "pitch": 4,
+              "duration": 0.08,
+              "wait": false,
+              "priority": "medium"
+            }
+          },
+          {
+            "id": "fdfe3b1c-913c-5edf-a203-7c28034676b7",
+            "command": "EVENT_OVERLAY_SHOW",
+            "args": {
+              "color": "black",
+              "x": 0,
+              "y": 15
+            }
+          },
+          {
+            "id": "e21ad3da-b5b7-5a58-8f53-592be539a749",
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "SHIP SECURED\nENGINES OFF\nCATCH CONFIRMED",
+              "x": 0,
+              "y": 0,
+              "location": "overlay"
+            }
+          },
+          {
+            "id": "2281b617-ea4a-5067-afa2-8e4a712a2d14",
+            "command": "EVENT_WAIT",
+            "args": {
+              "units": "frames",
+              "frames": {
+                "type": "number",
+                "value": 20
+              }
+            }
+          },
+          {
+            "id": "6a45d226-f98b-5cf0-8d50-8685219bcafc",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1000
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "0b2e8a8d-1eb9-5d50-a4f5-f57768582d17",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "PERFECT CATCH!\n100% / GO BANANAS!\nSHIP SECURED",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                },
+                {
+                  "id": "a8147e48-452c-52ec-9176-f6fe7a6b08d3",
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "beep",
+                    "pitch": 7,
+                    "duration": 0.15,
+                    "wait": false,
+                    "priority": "medium"
+                  }
+                },
+                {
+                  "id": "4a16a31c-3985-5866-922f-4fd0ce1d7c93",
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "30",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  }
+                },
+                {
+                  "id": "2a0ff968-0b34-5116-9779-2da4f0f26589",
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "2",
+                    "value": {
+                      "type": "number",
+                      "value": 7
+                    }
+                  }
+                },
+                {
+                  "id": "dff38215-4930-538b-9978-94b71dff573d",
+                  "command": "EVENT_LOOP_WHILE",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "2"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 7
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "13cce29a-b4c5-591c-91c6-fa3b2cf03848",
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "units": "frames",
+                          "frames": {
+                            "type": "number",
+                            "value": 1
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "df76fa8e-39a3-526d-9e6b-9333fc15ec37",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1000
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "ab05d465-6918-5079-9bf4-91736f9d5a47",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "PERFECT CATCH!    \nSHIP SECURED      \nA: RESULTS        ",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "3fdf8aa3-4fc8-5d06-b4d2-5895047f2da5",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "SHIP SECURED      \nCATCH CONFIRMED   \nA: RESULTS        ",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "08f77833-1a0d-5047-a16b-b86dbb9b3b64",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "33",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          },
+          {
+            "id": "a74dd822-296a-5dd7-81fa-2cc83dcb05b8",
+            "command": "EVENT_LOOP_WHILE",
+            "args": {
+              "condition": {
+                "type": "variable",
+                "value": "33"
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "f2ba73de-1469-51e2-ad02-3f14715a74af",
+                  "command": "EVENT_IF_INPUT",
+                  "args": {
+                    "input": [
+                      "a"
+                    ]
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "02e21d60-0c1c-5445-927d-6f155d042242",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "33",
+                          "value": {
+                            "type": "number",
+                            "value": 1
+                          }
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "6c1244df-773c-5dfb-bd8b-56c68013b1fa",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "33",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "92d85a31-b400-5a98-b2e8-a53ee03b4647",
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "units": "frames",
+                    "frames": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "5e8b72d9-ba87-5986-8856-05751dd95be4",
+            "command": "EVENT_LOOP_WHILE",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "33"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "07408381-0d0a-5e43-9491-0bacaa356246",
+                  "command": "EVENT_IF_INPUT",
+                  "args": {
+                    "input": [
+                      "a"
+                    ]
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "d0509217-af6a-5ff7-be12-6cd20eb13055",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "33",
+                          "value": {
+                            "type": "number",
+                            "value": 1
+                          }
+                        }
+                      }
+                    ],
+                    "false": []
+                  }
+                },
+                {
+                  "id": "34b31481-2929-5b85-9fee-f5a16d5cd5cc",
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "units": "frames",
+                    "frames": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "3e441ddc-ada5-5a8d-a13a-2f759d024a51",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "33",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          },
+          {
+            "id": "a1555a87-e2d4-5fa8-98fa-66bab7b02df6",
+            "command": "EVENT_LOOP_WHILE",
+            "args": {
+              "condition": {
+                "type": "variable",
+                "value": "33"
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "e73d4868-b553-5e29-a28d-d922f42c6fc3",
+                  "command": "EVENT_IF_INPUT",
+                  "args": {
+                    "input": [
+                      "a"
+                    ]
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "19ceceeb-e674-54eb-95ca-2f69ae83ac36",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "33",
+                          "value": {
+                            "type": "number",
+                            "value": 1
+                          }
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "e5f46b60-a2f0-56d0-93f6-3b47d22b63d5",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "33",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "2a529a02-a00c-535f-b3fd-c0ea643273be",
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "units": "frames",
+                    "frames": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "69bcc76f-2f82-5b8c-9f45-8c2d5a396673",
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "crash",
+              "duration": 0.15,
+              "priority": "medium",
+              "wait": false
+            }
+          },
+          {
+            "id": "ad437380-6153-5ad6-b73a-8f5f8f97048a",
+            "command": "EVENT_OVERLAY_SHOW",
+            "args": {
+              "color": "black",
+              "x": 0,
+              "y": 15
+            }
+          },
+          {
+            "id": "e7cebcb8-30b5-56b1-84f1-37e91824ee71",
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "CATCH FAILED\nCHECK YOUR APPROACH\nTRY AGAIN",
+              "x": 0,
+              "y": 0,
+              "location": "overlay"
+            }
+          },
+          {
+            "id": "32819ccc-1225-5496-814f-99c9ca74229e",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "b9568b81-66df-58c1-b074-6f9c8ecd2b14",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nTOWER STRIKE\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "12956c3b-cb85-5f78-8665-3c8beac10e74",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "a02f5d8a-511f-56bf-ab0d-b9cdd6ef2e24",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nTOO FAST\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "e012f1b4-591c-560a-b444-d56fd534118b",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "5f1187af-536e-5c6b-8e96-f11bc6272250",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nMISSED ALIGNMENT\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "b12321f0-e996-5797-a250-5ce596a537ba",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 4
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "9a46ce69-0056-5615-aaa7-85cead7563b6",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nEARLY CLOSURE\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "f495e501-ad6d-5177-848f-a00e7ddbc5d1",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 5
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "1cf232d5-0872-558a-9815-f91e0ffef6a8",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nLATE CLOSURE\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "5ffcdb9b-08db-55a7-835a-0c742030b10b",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 6
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "59a19d35-3484-5c18-853b-7f12fee93072",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nMISSED THE TOWER\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "9afb81af-c13d-5d52-a32a-1a9d5342bd06",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 7
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "8da5ef00-95bf-5ba2-95c8-571b95d1dbe0",
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "CATCH FAILED\nOUT OF BOUNDS\nTRY AGAIN",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  }
+                }
+              ],
+              "false": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a64c15b7-19a1-5e4c-86f7-c7a65dd80b49",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "2",
+        "value": {
+          "type": "number",
+          "value": 5
+        }
+      }
+    },
+    {
+      "id": "29a920b5-7ad7-5943-ae31-f48c20c43799",
+      "command": "EVENT_WAIT",
+      "args": {
+        "units": "frames",
+        "frames": {
+          "type": "number",
+          "value": 15
+        }
+      }
+    },
+    {
+      "id": "47e39f0b-94b8-5672-9068-0da4690c5c5d",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "4a3278bc-715e-5f8c-bb5b-5191027cf569",
+            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "args": {
+              "variable": "41",
+              "expression": "$21$/10"
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "2387e508-b158-5de4-852c-557adf233079",
+            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "args": {
+              "variable": "41",
+              "expression": "$20$/10"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6f8c8e29-2b63-58fa-a0f3-d3724ccb713a",
+      "command": "EVENT_VARIABLE_MATH_EVALUATE",
+      "args": {
+        "variable": "39",
+        "expression": "$18$/10"
+      }
+    },
+    {
+      "id": "eddfeddf-2c58-551e-9bb7-646350e348b1",
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {}
+    },
+    {
+      "id": "44c2be18-b829-5df5-bcf4-71ac1ec67227",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "16"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "7629eb14-0147-574f-bf7e-3f595b9443d2",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "CAUGHT $39$%\nBEST  $41$%\nA: CONTINUE"
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "50899b3b-9ae2-58c2-8c31-e5a13c7756b0",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "83fbe7e5-73ec-53ad-9226-2bdd5428bc29",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": "TOWER STRIKE\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "2542d3c4-1c7a-51e6-b84c-62caf695abc1",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "17"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "fa4619f9-1180-5952-9daf-a5deb7c50409",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "TOO FAST\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "4f842c01-ce7d-524c-9de1-f2fefedfed22",
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "17"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 3
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "a9cb4610-23d1-54ac-ba7a-79fb2f9f4b91",
+                              "command": "EVENT_TEXT",
+                              "args": {
+                                "text": "MISSED ALIGNMENT\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                              }
+                            }
+                          ],
+                          "false": [
+                            {
+                              "id": "b1b9276b-31d7-5b3f-b00a-682b7d8bbd28",
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "17"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 4
+                                  }
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "id": "ab1a3b77-acb6-533a-9a6f-3d1b129e98cf",
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": "EARLY CLOSURE\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                    }
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "id": "9fc45d4e-a5b9-54da-8bd5-7529a456f032",
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "17"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 5
+                                        }
+                                      }
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "id": "d891498d-7459-51cc-9054-f73ecd26c9f0",
+                                          "command": "EVENT_TEXT",
+                                          "args": {
+                                            "text": "LATE CLOSURE\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                          }
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "id": "01b9bccb-7da0-55f7-9eb4-4f3c9e7f0432",
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "17"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 6
+                                              }
+                                            }
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "id": "5b3d5018-1749-56ed-b9fc-a05f29ef74dd",
+                                                "command": "EVENT_TEXT",
+                                                "args": {
+                                                  "text": "MISSED THE TOWER\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                }
+                                              }
+                                            ],
+                                            "false": [
+                                              {
+                                                "id": "9be8dfc2-24b2-5915-a265-f448df7ae39c",
+                                                "command": "EVENT_IF",
+                                                "args": {
+                                                  "condition": {
+                                                    "type": "eq",
+                                                    "valueA": {
+                                                      "type": "variable",
+                                                      "value": "17"
+                                                    },
+                                                    "valueB": {
+                                                      "type": "number",
+                                                      "value": 7
+                                                    }
+                                                  }
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "id": "396aeae0-4aa5-5306-9751-d8c2b21d9486",
+                                                      "command": "EVENT_TEXT",
+                                                      "args": {
+                                                        "text": "OUT OF BOUNDS\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "false": [
+                                                    {
+                                                      "id": "79825fe1-9ced-58e6-8e34-d5d9341445cf",
+                                                      "command": "EVENT_TEXT",
+                                                      "args": {
+                                                        "text": "CATCH FAILED\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3c785b95-df7e-5bb7-a9ff-e216aab8135a",
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "31",
+        "items": 2,
+        "layout": "dialogue",
+        "cancelOnLastOption": false,
+        "cancelOnB": false,
+        "option1": "RETRY",
+        "option2": "MAIN MENU"
+      }
+    },
+    {
+      "id": "258e9995-2a27-514e-9339-7ad62d3339d5",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "31"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "e1eaf38c-d2a4-519f-a133-5ebb02fb3903",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "57",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "d53be360-4e44-57f0-afa3-78fce79925c9",
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "de9bd1a2-93fc-5369-8b2f-f531a6a9bc7d",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "direction": "down",
+                    "fadeSpeed": "0"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "a759aff6-9b24-56ee-bdc2-c1a708bb08d3",
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "4791050e-80e5-5631-8548-f2bfb5038c13",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "direction": "down",
+                    "fadeSpeed": "0"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "1db665b0-9ca4-50f8-a3a4-cc00af2d5fd6",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "ecb62216-8539-57ce-812d-3819b9662fe7",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "down",
+              "fadeSpeed": "0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

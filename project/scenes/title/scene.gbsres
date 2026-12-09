@@ -1,0 +1,826 @@
+{
+  "_resourceType": "scene",
+  "id": "ecb62216-8539-57ce-812d-3819b9662fe7",
+  "_index": 0,
+  "type": "TOPDOWN",
+  "name": "Title",
+  "symbol": "scene_title",
+  "x": 0,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "42926baa-d9a3-5d9b-a338-e9656839ad3a",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
+    "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
+    "f677fc6a-69cc-5c99-a236-bdb5d6fc6680",
+    "bbe15cd5-c5fa-5535-b50c-c99b261de83b",
+    "9dac8d87-e2f3-5177-adfc-e66c1bf75f94",
+    "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+    "default-ui"
+  ],
+  "spritePaletteIds": [
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
+    "b278d1d0-74fa-5519-9663-02406f33221d",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"
+  ],
+  "autoFadeSpeed": 0,
+  "script": [
+    {
+      "id": "58ebdb18-7021-5d48-956b-99c47a20d5e6",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "2",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      }
+    },
+    {
+      "id": "64244b64-41d0-5896-941d-b6a7ed8ab215",
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {}
+    },
+    {
+      "id": "f5663105-e2f5-5d86-b562-04c8b2f1e310",
+      "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
+      "args": {
+        "speedIn": -3,
+        "speedOut": -3,
+        "speed": 0,
+        "allowFastForward": true
+      }
+    },
+    {
+      "id": "86ecd54c-6bb1-5fd2-8785-040f64a14812",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "player"
+      }
+    },
+    {
+      "id": "4c95fe33-d037-564c-8b75-5d7f79fc01d8",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      }
+    },
+    {
+      "id": "883eb06d-e29d-5144-a238-7b4a2c19056d",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "31",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "216d6b34-7c3e-54d0-a2f3-2dbdc9f2268b",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "33",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      }
+    },
+    {
+      "id": "3af51bcf-baff-51e6-bfb2-15530b4aaedc",
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "black",
+        "x": 0,
+        "y": 11
+      }
+    },
+    {
+      "id": "e72f2a7f-f742-5ad2-82c3-4dd8133da131",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "31"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "19a625fe-baac-5133-9ddd-ce67657e0f8f",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "> NORMAL - AUTO\n  HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
+              "closeWhen": "notModal",
+              "minHeight": 7,
+              "maxHeight": 7,
+              "showFrame": true,
+              "clearPrevious": true
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "84065767-f5f1-5fbd-8461-af4060f1dea7",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "31"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "ba5b9cff-5d70-5836-8f2e-b8f78003aff8",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "  NORMAL - AUTO\n> HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
+              "closeWhen": "notModal",
+              "minHeight": 7,
+              "maxHeight": 7,
+              "showFrame": true,
+              "clearPrevious": true
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "26d374de-cd61-575e-8d6c-a94c4d997296",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "31"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "4cc1b5d0-046b-5546-9d4f-2552f2fbe116",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "  NORMAL - AUTO\n  HARD - PRECISE\n> HOW TO FLY\n\nSTART / A: LAUNCH",
+              "closeWhen": "notModal",
+              "minHeight": 7,
+              "maxHeight": 7,
+              "showFrame": true,
+              "clearPrevious": true
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "94db9e9e-5c9a-5b85-b410-27eb7d8c8c1e",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "33",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "88f60ca2-92e7-5522-8938-4514849e589e",
+      "command": "EVENT_LOOP_WHILE",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "33"
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "4c1bc0c2-30de-5f3d-9925-1d9d4e52a509",
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "a",
+                "b",
+                "start"
+              ]
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "c20b8fd1-89e7-5e58-8fd7-699b61441ff8",
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "3722e5a8-ef33-5122-8e87-1dfccc051f3b",
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "0ef97af5-93d8-51bb-85d5-8bbffeb22b74",
+            "command": "EVENT_WAIT",
+            "args": {
+              "units": "frames",
+              "frames": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "7887f9b0-4e87-5dd7-b9c4-b87110f23738",
+      "command": "EVENT_LOOP_WHILE",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "2"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "321838c5-b7d2-54b5-8425-52ce850fa66c",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "33"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "76e0840b-020b-517a-a8d9-0768964a64c5",
+                  "command": "EVENT_IF_INPUT",
+                  "args": {
+                    "input": [
+                      "up"
+                    ]
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "b312cc8e-098b-5654-87c9-36c236f60958",
+                        "command": "EVENT_VARIABLE_MATH_EVALUATE",
+                        "args": {
+                          "variable": "31",
+                          "expression": "($31$+1)%3+1"
+                        }
+                      },
+                      {
+                        "id": "9039fa4b-1ef6-5e8a-b515-a69e1539342a",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "33",
+                          "value": {
+                            "type": "number",
+                            "value": 1
+                          }
+                        }
+                      },
+                      {
+                        "id": "e72f2a7f-f742-5ad2-82c3-4dd8133da131",
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "31"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 1
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "19a625fe-baac-5133-9ddd-ce67657e0f8f",
+                              "command": "EVENT_TEXT",
+                              "args": {
+                                "text": "> NORMAL - AUTO\n  HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
+                                "closeWhen": "notModal",
+                                "minHeight": 7,
+                                "maxHeight": 7,
+                                "showFrame": true,
+                                "clearPrevious": true
+                              }
+                            }
+                          ],
+                          "false": []
+                        }
+                      },
+                      {
+                        "id": "84065767-f5f1-5fbd-8461-af4060f1dea7",
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "31"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 2
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "ba5b9cff-5d70-5836-8f2e-b8f78003aff8",
+                              "command": "EVENT_TEXT",
+                              "args": {
+                                "text": "  NORMAL - AUTO\n> HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
+                                "closeWhen": "notModal",
+                                "minHeight": 7,
+                                "maxHeight": 7,
+                                "showFrame": true,
+                                "clearPrevious": true
+                              }
+                            }
+                          ],
+                          "false": []
+                        }
+                      },
+                      {
+                        "id": "26d374de-cd61-575e-8d6c-a94c4d997296",
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "31"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 3
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "4cc1b5d0-046b-5546-9d4f-2552f2fbe116",
+                              "command": "EVENT_TEXT",
+                              "args": {
+                                "text": "  NORMAL - AUTO\n  HARD - PRECISE\n> HOW TO FLY\n\nSTART / A: LAUNCH",
+                                "closeWhen": "notModal",
+                                "minHeight": 7,
+                                "maxHeight": 7,
+                                "showFrame": true,
+                                "clearPrevious": true
+                              }
+                            }
+                          ],
+                          "false": []
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "f7f0db0c-325c-5d30-8f8a-424f762b614d",
+                        "command": "EVENT_IF_INPUT",
+                        "args": {
+                          "input": [
+                            "down"
+                          ]
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "360c667d-8aaf-52b9-8373-bcf7171d75fc",
+                              "command": "EVENT_VARIABLE_MATH_EVALUATE",
+                              "args": {
+                                "variable": "31",
+                                "expression": "$31$%3+1"
+                              }
+                            },
+                            {
+                              "id": "c8a8fb79-928b-5057-a76f-07de06aa34e9",
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "33",
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            },
+                            {
+                              "id": "e72f2a7f-f742-5ad2-82c3-4dd8133da131",
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "31"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 1
+                                  }
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "id": "19a625fe-baac-5133-9ddd-ce67657e0f8f",
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": "> NORMAL - AUTO\n  HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
+                                      "closeWhen": "notModal",
+                                      "minHeight": 7,
+                                      "maxHeight": 7,
+                                      "showFrame": true,
+                                      "clearPrevious": true
+                                    }
+                                  }
+                                ],
+                                "false": []
+                              }
+                            },
+                            {
+                              "id": "84065767-f5f1-5fbd-8461-af4060f1dea7",
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "31"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 2
+                                  }
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "id": "ba5b9cff-5d70-5836-8f2e-b8f78003aff8",
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": "  NORMAL - AUTO\n> HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
+                                      "closeWhen": "notModal",
+                                      "minHeight": 7,
+                                      "maxHeight": 7,
+                                      "showFrame": true,
+                                      "clearPrevious": true
+                                    }
+                                  }
+                                ],
+                                "false": []
+                              }
+                            },
+                            {
+                              "id": "26d374de-cd61-575e-8d6c-a94c4d997296",
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "31"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 3
+                                  }
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "id": "4cc1b5d0-046b-5546-9d4f-2552f2fbe116",
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": "  NORMAL - AUTO\n  HARD - PRECISE\n> HOW TO FLY\n\nSTART / A: LAUNCH",
+                                      "closeWhen": "notModal",
+                                      "minHeight": 7,
+                                      "maxHeight": 7,
+                                      "showFrame": true,
+                                      "clearPrevious": true
+                                    }
+                                  }
+                                ],
+                                "false": []
+                              }
+                            }
+                          ],
+                          "false": []
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "18739268-2c80-5758-a21d-1ae6f51438a2",
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "up",
+                "down"
+              ]
+            },
+            "children": {
+              "true": [],
+              "false": [
+                {
+                  "id": "b97edb76-584d-54dc-8556-0bee81d60050",
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "33",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "146ce776-3969-5992-aaa6-a96b736abad1",
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "a",
+                "start"
+              ]
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "7c59d61e-b574-558e-8057-2c5655b6543e",
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "2",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  }
+                }
+              ],
+              "false": []
+            }
+          },
+          {
+            "id": "eca52082-af83-5931-973e-a29d3660a345",
+            "command": "EVENT_WAIT",
+            "args": {
+              "units": "frames",
+              "frames": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8ac23d6c-6b8c-5cc1-8011-e98ff5dd8144",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "31"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "c0851138-33cf-57e8-9231-3c314afb09a3",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "L/R: MOVE SIDEWAYS\nRELEASE: STOP DRIFT\nHOLD A: SLOW DOWN",
+                "10% RETURN RESERVE\nFALL TOWARD TOWER\nA SLOWS DESCENT",
+                "NORMAL: AUTO ARMS\nFOLLOW CATCH PATH\nARMS TRACK DESCENT",
+                "HARD: AUTO + B\nB: FORCE ARMS SHUT\nRELEASE: AUTO ARMS",
+                "AIM ALONG THE ARMS\nBRAKE BEFORE CATCH\nPERFECT = BANANAS!"
+              ]
+            }
+          },
+          {
+            "id": "30a3c7c9-f0d2-57d1-b82b-3f5e966bee52",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "ecb62216-8539-57ce-812d-3819b9662fe7",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "down",
+              "fadeSpeed": "0"
+            }
+          }
+        ],
+        "false": []
+      }
+    },
+    {
+      "id": "677c279b-6b31-5674-a4a7-8ea60ca12fe6",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "31"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "98d727b8-b2da-51f9-8126-6e6318410a70",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "1",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "c6c9338e-4837-5a8f-9ce2-9d928ae1a192",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "1",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d3287046-807b-5279-8dcd-6c60a3236287",
+      "command": "EVENT_RNG_SEED",
+      "args": {}
+    },
+    {
+      "id": "706bfaf2-1774-5ee4-b8b6-530fc02f06e1",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "57",
+        "value": {
+          "type": "rnd",
+          "value": {
+            "type": "number",
+            "value": 2
+          }
+        }
+      }
+    },
+    {
+      "id": "972b5f64-76b0-522b-b651-d1b7fe44685f",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "3b20e4c7-c20e-515b-b18a-458c912292e9",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "2",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "31227a54-d437-55aa-9fe7-4e596f578094",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "3cfe383e-59d3-5f52-aa0e-6d55e9a70dbb",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "down",
+        "fadeSpeed": "1"
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

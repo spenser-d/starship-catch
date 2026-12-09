@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-09",
+  "status": "passed",
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 262144,
+    "sha256": "65e10a0a37cd74a94e6dbe223d145fb41d000c2156c7c4b90f4cc75a6d62c274",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 3,
+    "declaredRomSizeBytes": 262144,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 158,
+    "computedHeaderChecksum": 158,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "sourceIdentity": {
+    "romSha256": "65e10a0a37cd74a94e6dbe223d145fb41d000c2156c7c4b90f4cc75a6d62c274",
+    "projectRevision": "d50effb292f65291653144e9682590162852bc87e2076918790125fb8cd69e4e",
+    "sourceFingerprint": "96831f57646bc4eb700b6dce2e59dd27ac7ac100677666d627849d07fa0982d2",
+    "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+    "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+  },
+  "changes": {
+    "armGraphics": "Nine front/rear poses; front pad sweeps up while rear tip moves inward; pose follows arms/3. Original closed receiving geometry retained.",
+    "towerClarity": "Readable TOWER placard and downward pointer above each tower; lettering stays upright on the right. HUD spells TOWER LEFT / TOWER RIGHT offscreen and retains LEFT / RIGHT beside closure meter once visible.",
+    "randomSide": "Fresh Normal and Hard title launches both choose a side. Retry preserves the mission side.",
+    "graphicsAllocation": "Two exhaust flicker cels per engine stage share the existing12-frame timing and original nozzle roots. Full cinematic player prefix retained for the descent match cut."
+  },
+  "nativeTests": {
+    "selections": [
+      {
+        "mode": 0,
+        "delay": 0,
+        "side": 1
+      },
+      {
+        "mode": 0,
+        "delay": 1,
+        "side": 1
+      },
+      {
+        "mode": 0,
+        "delay": 5,
+        "side": 0
+      }
+    ],
+    "normalRight": {
+      "mode": "normal",
+      "side": 1,
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 1199,
+        "scene": "Flight Right",
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 1,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "fuel": 78,
+        "score": 1000,
+        "arms": 24,
+        "perfect": 1
+      },
+      "peakSampledObjects": 10,
+      "overLimitScanlines": 0,
+      "observedClosingPoses": [
+        {
+          "frame": 1010,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 20,
+          "tower_side": 1,
+          "x": 964,
+          "y": 6285,
+          "vy": 16,
+          "fuel": 169,
+          "score": 0,
+          "arms": 7,
+          "perfect": 0
+        },
+        {
+          "frame": 1018,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 4,
+          "tower_side": 1,
+          "x": 964,
+          "y": 6413,
+          "vy": 16,
+          "fuel": 169,
+          "score": 0,
+          "arms": 9,
+          "perfect": 0
+        },
+        {
+          "frame": 1033,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 17,
+          "tower_side": 1,
+          "x": 964,
+          "y": 6621,
+          "vy": 16,
+          "fuel": 169,
+          "score": 0,
+          "arms": 12,
+          "perfect": 0
+        },
+        {
+          "frame": 1045,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 4,
+          "tower_side": 1,
+          "x": 964,
+          "y": 6793,
+          "vy": 15,
+          "fuel": 157,
+          "score": 0,
+          "arms": 15,
+          "perfect": 0
+        },
+        {
+          "frame": 1065,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 21,
+          "tower_side": 1,
+          "x": 964,
+          "y": 7008,
+          "vy": 11,
+          "fuel": 138,
+          "score": 0,
+          "arms": 18,
+          "perfect": 0
+        },
+        {
+          "frame": 1089,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 19,
+          "tower_side": 1,
+          "x": 964,
+          "y": 7180,
+          "vy": 6,
+          "fuel": 115,
+          "score": 0,
+          "arms": 21,
+          "perfect": 0
+        },
+        {
+          "frame": 1157,
+          "scene": "Flight Right",
+          "phase": 2,
+          "tick": 6,
+          "tower_side": 1,
+          "x": 964,
+          "y": 7361,
+          "vy": 2,
+          "fuel": 88,
+          "score": 0,
+          "arms": 24,
+          "perfect": 0
+        }
+      ]
+    },
+    "normalLeft": {
+      "mode": "normal",
+      "side": 0,
+      "logicalUpdates": 548,
+      "final": {
+        "frame": 1203,
+        "scene": "Flight",
+        "phase": 3,
+        "tick": 20,
+        "tower_side": 0,
+        "x": 964,
+        "y": 7424,
+        "vy": 2,
+        "fuel": 78,
+        "score": 1000,
+        "arms": 24,
+        "perfect": 1
+      },
+      "peakSampledObjects": 10,
+      "overLimitScanlines": 0,
+      "observedClosingPoses": [
+        {
+          "frame": 1014,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 20,
+          "tower_side": 0,
+          "x": 964,
+          "y": 6285,
+          "vy": 16,
+          "fuel": 169,
+          "score": 0,
+          "arms": 7,
+          "perfect": 0
+        },
+        {
+          "frame": 1022,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 4,
+          "tower_side": 0,
+          "x": 964,
+          "y": 6413,
+          "vy": 16,
+          "fuel": 169,
+          "score": 0,
+          "arms": 9,
+          "perfect": 0
+        },
+        {
+          "frame": 1037,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 17,
+          "tower_side": 0,
+          "x": 964,
+          "y": 6621,
+          "vy": 16,
+          "fuel": 169,
+          "score": 0,
+          "arms": 12,
+          "perfect": 0
+        },
+        {
+          "frame": 1049,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 4,
+          "tower_side": 0,
+          "x": 964,
+          "y": 6793,
+          "vy": 15,
+          "fuel": 157,
+          "score": 0,
+          "arms": 15,
+          "perfect": 0
+        },
+        {
+          "frame": 1069,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 21,
+          "tower_side": 0,
+          "x": 964,
+          "y": 7008,
+          "vy": 11,
+          "fuel": 138,
+          "score": 0,
+          "arms": 18,
+          "perfect": 0
+        },
+        {
+          "frame": 1093,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 19,
+          "tower_side": 0,
+          "x": 964,
+          "y": 7180,
+          "vy": 6,
+          "fuel": 115,
+          "score": 0,
+          "arms": 21,
+          "perfect": 0
+        },
+        {
+          "frame": 1161,
+          "scene": "Flight",
+          "phase": 2,
+          "tick": 6,
+          "tower_side": 0,
+          "x": 964,
+          "y": 7361,
+          "vy": 2,
+          "fuel": 88,
+          "score": 0,
+          "arms": 24,
+          "perfect": 0
+        }
+      ]
+    },
+    "retry": {
+      "mode": "source",
+      "identity": {
+        "romSha256": "65e10a0a37cd74a94e6dbe223d145fb41d000c2156c7c4b90f4cc75a6d62c274",
+        "projectRevision": "d50effb292f65291653144e9682590162852bc87e2076918790125fb8cd69e4e",
+        "sourceFingerprint": "96831f57646bc4eb700b6dce2e59dd27ac7ac100677666d627849d07fa0982d2",
+        "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+        "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+      },
+      "frame": 1674,
+      "scene": {
+        "id": "4791050e-80e5-5631-8548-f2bfb5038c13",
+        "sceneId": "4791050e-80e5-5631-8548-f2bfb5038c13",
+        "name": "Flight",
+        "symbol": "scene_flight",
+        "resourcePath": "project/scenes/flight/scene.gbsres",
+        "type": "STARSHIP",
+        "width": 20,
+        "height": 72
+      },
+      "variables": [
+        {
+          "id": "2",
+          "variableId": "2",
+          "name": "phase",
+          "symbol": "var_phase",
+          "value": 2,
+          "unsignedValue": 2,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "1",
+          "variableId": "1",
+          "name": "mode",
+          "symbol": "var_mode",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "57",
+          "variableId": "57",
+          "name": "tower_side",
+          "symbol": "var_tower_side",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "49",
+          "variableId": "49",
+          "name": "entry_pending",
+          "symbol": "var_entry_pending",
+          "value": 0,
+          "unsignedValue": 0,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "9",
+          "variableId": "9",
+          "name": "fuel",
+          "symbol": "var_fuel",
+          "value": 180,
+          "unsignedValue": 180,
+          "resourcePath": "project/variables.gbsres"
+        },
+        {
+          "id": "4",
+          "variableId": "4",
+          "name": "y",
+          "symbol": "var_y",
+          "value": 934,
+          "unsignedValue": 934,
+          "resourcePath": "project/variables.gbsres"
+        }
+      ],
+      "variablesTruncated": false,
+      "unavailableVariables": [
+        {
+          "id": "32",
+          "variableId": "32",
+          "name": "intro_skip",
+          "symbol": "var_intro_skip",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        },
+        {
+          "id": "43",
+          "variableId": "43",
+          "name": "hud_thread",
+          "symbol": "var_hud_thread",
+          "reason": "Not allocated in this build's globals.i; it may be unused or optimized out."
+        }
+      ],
+      "unavailableVariableCount": 2,
+      "references": [],
+      "referencesTruncated": false,
+      "limitations": [
+        "Authored collision grids and event references describe source, not the currently executing VM instruction or dynamically modified collision state."
+      ]
+    },
+    "recording": {
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-cfceedab-8cf4-4f33-866b-8c19285f00ab",
+      "sessionId": "a2382f636cd546dea691c4f8f3cb4594",
+      "status": "recording",
+      "branchId": "branch-0001",
+      "frame": 120,
+      "totalFrames": 120,
+      "bytesUsed": 51241,
+      "limits": {
+        "sampleEveryFrames": 2,
+        "recentFrameCount": 64,
+        "maxBytes": 12000000,
+        "maxFrames": 10000,
+        "maxWallTimeMs": 900000
+      },
+      "eventCount": 63,
+      "eventDigest": "4e05ad1198a16c8269402658475dc04ec3f5ec12db59618de7f547069a3fa58f",
+      "branches": [
+        {
+          "branchId": "branch-0001",
+          "frame": 120
+        }
+      ]
+    },
+    "compiledBudget": "artifacts/compiled-catch-graphics-budget.json",
+    "physicalHardwareTested": false
+  },
+  "clips": {
+    "right": {
+      "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/visible-closing-arms-normal-right.gif",
+      "sha256": "26df762e96639e8805028f5eb363cd4c99f551b8cfc947be098fb9aed04cdb93",
+      "frameCount": 239,
+      "sourceFrameCount": 426,
+      "startFrame": 930,
+      "endFrame": 1539,
+      "durationMs": 10210,
+      "branchId": "branch-0001",
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-cfceedab-8cf4-4f33-866b-8c19285f00ab",
+      "width": 160,
+      "height": 144,
+      "recordingFinalFrame": 1539,
+      "lastEvidenceFrame": 1539,
+      "partialRecording": false
+    },
+    "left": {
+      "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/visible-closing-arms-normal-left.gif",
+      "sha256": "7a030708d303374139dd7b11cf9636a29cfec627ac793eef11e4bd4e9a2bb4c5",
+      "frameCount": 239,
+      "sourceFrameCount": 426,
+      "startFrame": 931,
+      "endFrame": 1543,
+      "durationMs": 10260,
+      "branchId": "branch-0003",
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-cfceedab-8cf4-4f33-866b-8c19285f00ab",
+      "width": 160,
+      "height": 144,
+      "recordingFinalFrame": 1543,
+      "lastEvidenceFrame": 1543,
+      "partialRecording": false
+    }
+  },
+  "web": {
+    "sourceRevision": "2a2fa6fe2343005316279b3d9deb9d512ae5de227d8a0ff312688aaf2c25fd86",
+    "exportIdentity": {
+      "rom": {
+        "path": "rom/starship-catch.gbc",
+        "sha256": "d3cbd6115638abfccc796b4b45599aaeffd9f55f09a2fa90f36b38b2e59c1c0a",
+        "sizeBytes": 262144
+      },
+      "index": {
+        "path": "index.html",
+        "sha256": "eabda2e5d8b89ab5ab38391a632c677d23c9d4e9da2b1307cdf1a591f59cf935",
+        "sizeBytes": 1169
+      },
+      "inventorySha256": "aa223509af46d946cbf9cd550ec8a3aa06a42b55eadc6d8e69c0494e395fb159",
+      "files": 9,
+      "logicalBytes": 442327
+    },
+    "status": {
+      "success": true,
+      "action": "status",
+      "preview": {
+        "url": "http://127.0.0.1:60838/9520ba001dc564d05a14cc08964b4d33aab530a0b00b8ab054c26dd5b72e28e4/",
+        "port": 60838,
+        "outputRoot": "/Users/sd/Developer/modretro_games/starship-catch/build/web",
+        "reused": true,
+        "listenerId": "93145d8535d7e7d74bcfd88340f40a37",
+        "startedAt": "2026-12-09T12:10:30.947Z",
+        "kind": "in-process-http",
+        "listening": true,
+        "closureState": "open",
+        "annotations": {
+          "injected": true,
+          "fingerprint": "ec7d8e75db06237514090dc51f083709111ddbc27b93eb2e97a48e2c2daddb9e"
+        }
+      },
+      "players": [
+        {
+          "id": "d75834f9-d523-4e4e-bfd0-aad3e4b69d19",
+          "frame": 2861,
+          "paused": false,
+          "lastSeen": 1796828315945,
+          "input": {
+            "generation": 1,
+            "ready": true,
+            "reason": ""
+          },
+          "recording": {
+            "generation": 0,
+            "available": true,
+            "visible": true,
+            "owner": null,
+            "phase": "idle",
+            "pending": false
+          }
+        }
+      ],
+      "identity": {
+        "romSha256": "d3cbd6115638abfccc796b4b45599aaeffd9f55f09a2fa90f36b38b2e59c1c0a",
+        "runtimeSha256": "69aa17be45fec5fde585af4f39ed850b5d64107ec094a6482f316fef2fe7c945",
+        "sourceRevision": "2a2fa6fe2343005316279b3d9deb9d512ae5de227d8a0ff312688aaf2c25fd86"
+      },
+      "input": {
+        "accepting": true
+      }
+    },
+    "previousPlayerSaved": {
+      "success": true,
+      "action": "capture_state",
+      "preview": {
+        "url": "http://127.0.0.1:60838/9520ba001dc564d05a14cc08964b4d33aab530a0b00b8ab054c26dd5b72e28e4/",
+        "port": 60838,
+        "outputRoot": "/Users/sd/Developer/modretro_games/starship-catch/build/web",
+        "reused": true,
+        "listenerId": "93145d8535d7e7d74bcfd88340f40a37",
+        "startedAt": "2026-12-09T12:10:30.947Z",
+        "kind": "in-process-http",
+        "listening": true,
+        "closureState": "open",
+        "annotations": {
+          "injected": true,
+          "fingerprint": "1b312286169817d3d36b02da13490002f21a34ecb356edd199249a0454a1e01b"
+        }
+      },
+      "state": {
+        "id": "58489895d26a6b031bc26da908ad3259cb63fd36a939ff4a419f21f84c8bd09e",
+        "title": "Starship Catch",
+        "frame": 94303,
+        "createdAt": "2026-12-09T14:57:35.147Z"
+      },
+      "paused": true
+    }
+  }
+}

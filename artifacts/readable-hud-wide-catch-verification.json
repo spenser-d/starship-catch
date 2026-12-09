@@ -1,0 +1,683 @@
+{
+  "feature": "Readable HUD and catches anywhere along usable chopstick span",
+  "rom": {
+    "path": "/Users/sd/Developer/modretro_games/starship-catch/build/rom/starship-catch.gb",
+    "sizeBytes": 131072,
+    "sha256": "e5e3f9386f6725fbb45fa03b458f4de3f81ff0722b6a13abe03f845a64a5c98f",
+    "title": "STARSHIPCATCH",
+    "colorMode": "gbc-only",
+    "colorFlag": 192,
+    "cartridgeType": 30,
+    "cartridgeTypeName": "MBC5+RUMBLE+RAM+BATTERY",
+    "mapper": "MBC5",
+    "romSizeCode": 2,
+    "declaredRomSizeBytes": 131072,
+    "ramSizeCode": 3,
+    "declaredRamSizeBytes": 32768,
+    "nintendoLogoValid": true,
+    "headerChecksum": 159,
+    "computedHeaderChecksum": 159,
+    "headerChecksumValid": true,
+    "valid": true
+  },
+  "web": {
+    "sourceRevision": "9a40ff40b2e3d739de64cf9b6239c56737f961d56ff9bd9bf645c65e3600d4b2",
+    "exportIdentity": {
+      "rom": {
+        "path": "rom/starship-catch.gbc",
+        "sha256": "dfd8da0cdd3a01a5f222f9b146571831f4b2ea3167a8d5cb163daec5f399a92c",
+        "sizeBytes": 131072
+      },
+      "index": {
+        "path": "index.html",
+        "sha256": "eabda2e5d8b89ab5ab38391a632c677d23c9d4e9da2b1307cdf1a591f59cf935",
+        "sizeBytes": 1169
+      },
+      "inventorySha256": "b2aa3942b1613c09af54afa526d85e9c1e74953fdd84874aed7add74999d33f4",
+      "files": 9,
+      "logicalBytes": 311255
+    }
+  },
+  "ui": {
+    "font": "bold5x7 replaces3x5",
+    "rows": [
+      "Fuel meter and percent",
+      "MOVE LEFT/RIGHT, RELEASE L/R or ALIGNED; BRAKE/SOFT/RISING/HOVER",
+      "ARMS OPEN/CLOSING/CLOSED/OPENING and closure meter"
+    ],
+    "warning": "Gold braking, low/empty fuel outlines and NO FUEL",
+    "tileCount": 63,
+    "reservedBudget": 64,
+    "pauseRetry": "Verified native reload and600best persists"
+  },
+  "catch": {
+    "fullQualityOriginSpan": [
+      52,
+      72
+    ],
+    "perfectTolerancePixels": 2,
+    "captureTolerancePixels": 6,
+    "towerClearanceOriginPixels": 47,
+    "shipSnap": "Vertical support row only; catch x retained",
+    "bananaOrigin": "Actual caught ship center"
+  },
+  "checks": {
+    "nativeCParityStates": 2000,
+    "hostPositionCasesBothModes": [
+      52,
+      57,
+      62,
+      67,
+      72
+    ],
+    "normalHardReferenceScore": 1000,
+    "realMiddlePerfect": {
+      "frame": 2111,
+      "tick": 5,
+      "phase": 3,
+      "fuel": 1050,
+      "arms": 24,
+      "x": 992,
+      "y": 4352,
+      "score": 1000,
+      "outcome": 1,
+      "perfect": 1,
+      "reason": 0
+    },
+    "realNearTowerRough": [
+      {
+        "id": "3",
+        "variableId": "3",
+        "name": "x",
+        "symbol": "var_x",
+        "value": 832,
+        "unsignedValue": 832,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "2",
+        "variableId": "2",
+        "name": "phase",
+        "symbol": "var_phase",
+        "value": 5,
+        "unsignedValue": 5,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "18",
+        "variableId": "18",
+        "name": "score",
+        "symbol": "var_score",
+        "value": 600,
+        "unsignedValue": 600,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "16",
+        "variableId": "16",
+        "name": "outcome",
+        "symbol": "var_outcome",
+        "value": 1,
+        "unsignedValue": 1,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "17",
+        "variableId": "17",
+        "name": "reason",
+        "symbol": "var_reason",
+        "value": 0,
+        "unsignedValue": 0,
+        "resourcePath": "project/variables.gbsres"
+      }
+    ],
+    "celebrationSamples": [
+      {
+        "frame": 2126,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 3,
+            "unsignedValue": 3,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 8,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      },
+      {
+        "frame": 2146,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 3,
+            "unsignedValue": 3,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 0,
+            "unsignedValue": 0,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 8,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      },
+      {
+        "frame": 2161,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 7,
+            "unsignedValue": 7,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 12,
+            "unsignedValue": 12,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 10,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            43
+          ]
+        }
+      },
+      {
+        "frame": 2176,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 7,
+            "unsignedValue": 7,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 28,
+            "unsignedValue": 28,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 10,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            41,
+            42,
+            43
+          ]
+        }
+      },
+      {
+        "frame": 2191,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 7,
+            "unsignedValue": 7,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 43,
+            "unsignedValue": 43,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 10,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            41
+          ]
+        }
+      },
+      {
+        "frame": 2206,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 7,
+            "unsignedValue": 7,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 58,
+            "unsignedValue": 58,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 10,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      },
+      {
+        "frame": 2221,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 7,
+            "unsignedValue": 7,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 72,
+            "unsignedValue": 72,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 10,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      },
+      {
+        "frame": 2241,
+        "scene": "Secured",
+        "variables": [
+          {
+            "id": "3",
+            "variableId": "3",
+            "name": "x",
+            "symbol": "var_x",
+            "value": 992,
+            "unsignedValue": 992,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "2",
+            "variableId": "2",
+            "name": "phase",
+            "symbol": "var_phase",
+            "value": 7,
+            "unsignedValue": 7,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "18",
+            "variableId": "18",
+            "name": "score",
+            "symbol": "var_score",
+            "value": 1000,
+            "unsignedValue": 1000,
+            "resourcePath": "project/variables.gbsres"
+          },
+          {
+            "id": "30",
+            "variableId": "30",
+            "name": "timer",
+            "symbol": "var_timer",
+            "value": 92,
+            "unsignedValue": 92,
+            "resourcePath": "project/variables.gbsres"
+          }
+        ],
+        "scanlineSummary": {
+          "peakObjects": 8,
+          "hardwareLimit": 10,
+          "overLimitScanlines": 0,
+          "peakScanlines": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      }
+    ],
+    "final": [
+      {
+        "id": "3",
+        "variableId": "3",
+        "name": "x",
+        "symbol": "var_x",
+        "value": 992,
+        "unsignedValue": 992,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "2",
+        "variableId": "2",
+        "name": "phase",
+        "symbol": "var_phase",
+        "value": 5,
+        "unsignedValue": 5,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "18",
+        "variableId": "18",
+        "name": "score",
+        "symbol": "var_score",
+        "value": 1000,
+        "unsignedValue": 1000,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "19",
+        "variableId": "19",
+        "name": "perfect",
+        "symbol": "var_perfect",
+        "value": 1,
+        "unsignedValue": 1,
+        "resourcePath": "project/variables.gbsres"
+      }
+    ],
+    "emptyFuel": [
+      {
+        "id": "9",
+        "variableId": "9",
+        "name": "fuel",
+        "symbol": "var_fuel",
+        "value": 0,
+        "unsignedValue": 0,
+        "resourcePath": "project/variables.gbsres"
+      },
+      {
+        "id": "2",
+        "variableId": "2",
+        "name": "phase",
+        "symbol": "var_phase",
+        "value": 2,
+        "unsignedValue": 2,
+        "resourcePath": "project/variables.gbsres"
+      }
+    ],
+    "health": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "evidence": {
+    "recording": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-a40ec115-311e-4a9a-8892-077d0b0418f7",
+    "clip": {
+      "path": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/readable-hud-wide-catch.gif",
+      "sha256": "b4786eb2279d22d0890abca84eb18604a923b4fd05a584f30f470f18d5775f70",
+      "frameCount": 40,
+      "sourceFrameCount": 79,
+      "startFrame": 2070,
+      "endFrame": 2301,
+      "durationMs": 3880,
+      "branchId": "branch-0001",
+      "recordingPath": "/Users/sd/Developer/modretro_games/starship-catch/artifacts/playtests/session-a40ec115-311e-4a9a-8892-077d0b0418f7",
+      "width": 160,
+      "height": 144,
+      "recordingFinalFrame": 2721,
+      "lastEvidenceFrame": 2721,
+      "partialRecording": false
+    }
+  }
+}

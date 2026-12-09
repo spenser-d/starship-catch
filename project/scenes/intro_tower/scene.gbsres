@@ -1,0 +1,91 @@
+{
+  "_resourceType": "scene",
+  "id": "b0c862db-f6e7-50e8-aa51-060af53ba9b2",
+  "_index": 2,
+  "type": "TOPDOWN",
+  "name": "Intro Tower",
+  "symbol": "scene_intro_tower",
+  "x": 480,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "ed35dbeb-d223-51c0-8f1e-cb4315d48180",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
+    "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
+    "f677fc6a-69cc-5c99-a236-bdb5d6fc6680",
+    "bbe15cd5-c5fa-5535-b50c-c99b261de83b",
+    "9dac8d87-e2f3-5177-adfc-e66c1bf75f94",
+    "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+    "default-ui"
+  ],
+  "spritePaletteIds": [
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
+    "b278d1d0-74fa-5519-9663-02406f33221d",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"
+  ],
+  "autoFadeSpeed": 0,
+  "script": [
+    {
+      "id": "aa35e4a6-c4d1-53bc-8ce5-8c9768f9358e",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "57",
+        "operator": "==",
+        "comparator": 1
+      },
+      "children": {
+        "true": [
+          {
+            "id": "94f27797-cb1b-55d8-8597-0d13e2f057d7",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "de9bd1a2-93fc-5369-8b2f-f531a6a9bc7d",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "down",
+              "fadeSpeed": "0"
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "104fcf89-a8cc-5fbf-a3b2-b285fcb4c07f",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "4791050e-80e5-5631-8548-f2bfb5038c13",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "down",
+              "fadeSpeed": "0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}
