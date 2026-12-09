@@ -1,73 +1,81 @@
-# Native Starship Catch artwork
+# Native artwork
 
-Run `python3 tools/build_art.py` from the project root. The generator requires
-only Python's standard library. `native_base.py` preserves the existing v2 source
-drawing data; the two original source packs remain unchanged.
+The repository keeps editable drawing data, approved opening references,
+native palette manifests, and enlarged source previews in this directory.
+Use the [development guide](../docs/DEVELOPMENT.md) for dependency installation
+and the complete resource regeneration order. The generators require Python 3
+and Pillow.
 
-The generated PNGs use the conventional manual GB Studio source shades. Sprite
-PNGs use opaque `#65ff00` as their transparent marker; alpha source siblings are
-retained here. Native RGB555 resource colors, frame sizes, anchors, and tile
-counts are in `manifest.json`. `tools/color_config.py` supplies the ordered
-background/sprite palette slots and complete tile attributes to the assembler.
-Color previews in `previews/` apply those exact tile attributes and the native
-sprite color remapping; they remain source-art mockups, not emulator captures.
-`before-gray-art-board.png` preserves the original gray preview for comparison.
+## Generators and manifests
 
-The color revision separates blue sky, deeper blue ocean, green marsh, bright
-silver steel, lavender/orange exhaust, and yellow bananas. In baked ship/plume
-tiles, only sky pixels outside exact opaque object masks are reindexed from
-source shade `#86c06c` to `#306850`. This allows blue sky and silver midtones to
-coexist in one hardware palette without gray tile boxes. No silhouette, anchor,
-arm travel, exhaust length, or collision geometry changes. The generator asserts
-that these are the only changed background source pixels.
+- `native_base.py` preserves the original drawing primitives and source data.
+- `tools/build_art.py` generates the base PNGs and `art-source/manifest.json`.
+- `tools/opening_assets.py` converts the approved plates in
+  `opening-keyframes/references/`; its native conversions and manifest are in
+  `opening-keyframes/`.
+- `tools/assemble.py` applies `tools/catch_visuals.py` and
+  `tools/orbital_intro.py` after base art generation. These produce the final
+  nine arm poses, shared exhaust cels, tower cue, and opening animation.
 
-Palette arrays use native resource order. GB Studio emits sprite colors as
-`[p0,p0,p1,p3]`, so the visible middle shade occupies resource slot 1. Every
-configured color is an exact expanded RGB555 value. Physical/emulator display
-correction can differ from these direct source-color previews.
+The base manifest describes its generation stage, including the original four
+arm poses. It is not the final compiled graphics budget. Use
+[steady-tower-graphics-budget.json](../artifacts/steady-tower-graphics-budget.json)
+for the current native allocation. Source previews and storyboards illustrate
+authored art; they are distinct from recorded emulator gameplay in `artifacts/`.
 
-The flight background is 160x384; its final 160x144 section retains the original
-coast and tower. Catch height remains ship source origin y272, arms
-origin `(43,272)`, source catch lugs `(3,13)` and `(12,13)`. All five ship poses
-retain the 16x48 frame and 8,24 pivot.
-The usable receiving span is ship origin x52..72 with capture tolerance and
-tower clearance. The secured ship keeps its actual catch x.
+## Palettes and transparency
 
-`ship.png` now contains 25 frames in five groups of five tilt poses: base 0..4,
+Generated PNGs use GB Studio's manual source shades. Sprite PNGs use opaque
+`#65ff00` as the transparent marker; alpha source variants are retained here.
+`tools/color_config.py` defines ordered background and sprite palette slots and
+per-tile attributes. Colors are expanded RGB555 values. The browser export uses
+`colorCorrection: none`; physical displays and other emulators can differ.
+
+GB Studio emits sprite colors as `[p0,p0,p1,p3]`, so the visible middle shade
+occupies resource slot 1. Source previews apply the native sprite color remap
+and tile attributes. In baked ship/plume tiles, source-shade remapping lets sky
+and steel coexist in a hardware palette without changing their silhouettes.
+
+## Current geometry and sprites
+
+Flight backgrounds are 160×576, including 192 pixels of upper-atmosphere coast.
+The secured backgrounds retain their local 160×384 coordinates. The catch uses
+ship origin y=464 in flight and y=272 in the secured scene. Left-tower receiving
+span x=52..72 is reflected for the right tower. The secured ship keeps the
+actual catch position.
+
+| Asset | Frame size | Source frames |
+| --- | --- | --- |
+| `ship.png` | 16×48 | 25: five tilts in five coast/side-jet groups |
+| `exhaust.png` | 16×32 | 12 timing frames sharing flicker cels |
+| `arms.png`, `arms_right.png` | 48×24 | Nine closure poses |
+| `rear_tip.png`, `rear_tip_right.png` | 16×16 | Nine matching closure poses |
+| `bananas.png` | 8×8 | Four quarter-turn poses |
+| `tower_tag.png` | 32×16 | One TOWER label |
+| `tower_arrow.png` | 8×16 | One arrow, flipped by metadata for the right side |
+
+The ship's 25 frames contain five tilt poses in each group: coast 0..4,
 emit-left-long/push-right 5..9, emit-right-long/push-left 10..14,
 emit-left-short/push-right 15..19, and emit-right-short/push-left 20..24.
-The cold-gas burst is four pixels long or two pixels short, uses the existing
-white/pale-blue steel palette, and stays inside the middle 8x16 object pair.
-All 25 frames still use exactly six sparse hardware objects. The silhouette and
-anchors are preserved; inset port shading is visible even while coasting. These
-fore/aft ports are a game-scale Starship interpretation, not verified engineering
-coordinates for a specific vehicle block. The manifest retains reference links.
-Inspect
-`previews/ship-rcs-contact-native.png` or its 3x sibling for emission directions.
+Cold-gas bursts stay within the existing silhouette/object layout and use the
+steel palette. Port placement is a game-scale interpretation rather than
+verified engineering coordinates for a particular vehicle.
 
-Foreground arms have four 48x24 stages. **Build sparse 8x16 objects with source
-Y=8**, covering rows 8..23. This uses 4/4/5/6 objects; a grid starting at Y=0
-unnecessarily doubles them. In the final pose, up to six arm objects overlap two
-ship objects on a scanline. `flight.png` bakes only the common rear arm beam
-and diagonal brace. Its moving tip is supplied as `rear_tip.png`, four 16x16
-poses, at world `(75,272)`. Change front-arm and rear-tip frames together; this
-uses at most ten objects on the catch scanline including the ship.
-The foreground tip moves13px from open to closed; rear tips converge from the
-opposite side. The native HUD names OPEN, CLOSING, CLOSED and OPENING states.
-`arms_rear_patches.png` provides four opaque 56x24 patch stages at world origin
-`(40,272)`, tile `(5,34)`. Update rear and foreground stage together.
-The same atlas is also supplied under `assets/tilesets/`. That folder additionally
-contains `secured_patch.png`, a56x64 opaque background-only patch with the
-closed rear structure. `assets/backgrounds/secured.png` supplies the full160x384
-version. Both leave the ship and foreground arm dynamic, preserving the actual
-catch position. Celebration particles share the hardware scanline budget with
-these actors; native admission keeps the total at or below ten objects.
+Foreground arms use sparse 8×16 objects starting at source y=8, covering rows
+8..23. The rear arm root is baked into the background; the tip animates with
+the foreground arms. Native code chooses the matching closure pose and admits
+celebration particles within the ten-object scanline budget.
 
-The banana sheet contains four exact 8x8 quarter-turn poses. If the engine uses
-8x16 objects, pad the unused lower tile transparently rather than duplicating
-the banana. Its own palette is dark brown, yellow, and pale yellow.
+The TOWER label and arrow use pinned actors, independent of the background map.
+They stay at screen y=8 on the selected tower side. The combined scene sprite
+allocation is 162 of 164 available tiles per bank in the current build.
 
-Opening ship shot: the baked ship is drawn at 2x source scale with origin
-`(64,16)`. An optional normal-size exhaust overlay belongs at `(72,108)`.
-Opening tower shot includes both open arms. Native animation/playback checks
-and actual compiler sprite allocation remain integration responsibilities.
+## Opening artwork
+
+`opening-keyframes/native/` contains the palette-converted orbital, entry, and
+flight plates. `tools/opening_design.py` shares ship geometry between opening
+poses and flight. `tools/orbital_intro.py` assembles the moving cloud bridge and
+matching live-flight sky, preserving framing through the handoff.
+
+Legacy close-up ship and tower backgrounds remain as source resources; the
+current launch uses the unskippable orbit → entry → flight sequence.

@@ -1,3 +1,9 @@
-Place plugin folders in this folder to extend the capabilities of your game
+# Project-local engine plugin
 
-Docs: https://www.gbstudio.dev/docs/extending-gbstudio/plugins
+`starship-flight/engine/` adds the `STARSHIP` scene type used for flight and
+secured scenes. Its C sources implement propulsion, catch logic, camera updates,
+HUD rendering, the pinned tower indicator, and banana particles.
+
+`starship-flight/tests/` contains host adapters and the native/Python parity
+check. See the [development guide](../docs/DEVELOPMENT.md) for build and validation
+commands. The engine plugin is included when GB Studio compiles this project.

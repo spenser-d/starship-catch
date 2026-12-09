@@ -1,30 +1,43 @@
-# Presentation integration notes
+# Presentation
 
-`presentation.py` exports the seven event-list builders from INTERFACE.md.
-It does not mutate native resources or call the plugin. The main assembler
-embeds each returned list exactly once so native event IDs remain unique.
+`presentation.py` builds editable GB Studio event lists for menus, launch,
+pause, catch confirmation, and results. `assemble.py` embeds them in the native
+project. Importing the module does not write files or invoke the compiler.
 
-The opening lasts 105 + 105 + 30 frames, plus short release gates. Close-shot
-exhaust actor origin is (72,108); the ship itself is baked into the composition.
-Press A or Start to skip. Held skip/menu input is consumed before flight.
-The flight scene must initialize physics after entry and own its release gate.
+## Launch and handoff
 
-The HUD is a nonmodal three-row bottom overlay at tile y15. It updates every
-eight simulation ticks and reads gameplay's derived fuel, speed, drift, height
-and closure variables. Text draw uses native GB Studio's instant draw command;
-it waits for rendering but never requests user input.
+Start or A launches the selected mode. Both modes seed and select a random tower
+side on a new title launch; retry preserves that side. `orbital_intro.py` owns
+the unskippable orbital animation and entry bridge. Phase 8 runs moving entry in
+the flight scene, then hands control to phase 2 without a second confirmation.
+Held launch input is consumed before thrust or pause can activate.
 
-Gameplay owns session records and the reason1..7 enum. Results consumes those
-outputs. The integrator must bake the secured ship and closed arms into the
-background and hide their objects before calling results(); this reserves OAM
-for12 small bananas. The burst checks score==1000 exactly, staggers emissions,
-uses a parabolic trajectory and four rotating frames, and hides every particle
-before results navigation. Gameplay remains frozen throughout.
+The legacy `intro_ship_script()` and `intro_tower_script()` builders are retained
+for their existing resources, but they are not part of the launch sequence.
 
-Validated locally: Python syntax/import; all355 generated native events resolve
-to installed4.3.2 commands; event IDs are unique. A host-side event interpreter
-checked all menu routes, normal/skip intro timing and release, pause/resume,
-retry/menu, all seven failure messages, score999 versus1000 gating, and all12
-banana actor emissions. These are source-level checks, not ROM playback proof.
-Main-agent ROM/emulator verification remains required for layout, visual timing,
-palette/scanline limits, rendered variable substitution, and actual sound.
+## HUD and pause
+
+`hud_init()` requests native HUD initialization. Drawing occurs in
+`plugins/starship-flight/engine/src/states/starship_hud.c`, using a three-row
+bottom window with fuel, vertical speed, height, and arm state/closure meter.
+The TOWER card and arrow use pinned sprite actors at screen y=8. The native
+update clears them outside entry and active flight, including on pause.
+
+Start enters phase 6 and freezes flight. The pause menu offers resume, retry,
+and main menu; release gates prevent held input from leaking into flight.
+
+## Catch and results
+
+Secured scenes retain the actual catch position on a dynamic ship actor. The
+rear tower structure is baked into the background, with closed arms in front.
+A score of exactly 1000 starts phase 7, the native 120-frame banana burst.
+Particle admission respects the remaining hardware scanline object budget.
+
+After settling or celebration, a fresh A press at the secured prompt opens the
+CAUGHT / BEST screen. Held landing thrust cannot acknowledge both screens.
+Results then offer retry or main menu. Session bests are separate for each mode.
+
+See the [current verification report](../artifacts/steady-tower-verification.json)
+and [development history](../docs/DEVELOPMENT_HISTORY.md) for build-specific
+native emulator evidence. Source-level checks do not establish rendered timing
+or hardware behavior.

@@ -5,9 +5,10 @@ Production flight uses the project-local `STARSHIP` scene plugin under
 simulation tick and direct actor/camera/HUD-data updates per engine frame.
 It leaves the upstream engine intact and adds a dedicated scene type. Native
 GB Studio scripts still own menus, introduction, attempt initialization, pause,
-results, and HUD drawing. Scene scripts must unlock before waiting for native
-state updates. Player physics runs in phase2; phase6 freezes it. Phase8 moves the entry at
-its live descent velocity before handing off in the same flight scene.
+results, and HUD initialization; native C draws the HUD. Scene scripts must
+unlock before waiting for native state updates. Player physics runs in phase 2;
+phase 6 freezes it. Phase 8 moves the entry at its live descent velocity before
+handing off in the same flight scene.
 
 `gameplay.py` retains editor-readable event builders for initialization and as
 the executable logic reference. Its `tick()`/`render()` are deliberately absent
@@ -25,19 +26,19 @@ to the authored variable registry.
 
 ## Units and assumed tuning
 
-`tower_side` is0forleft or1forright. Normal initializes0; Hard seeds native RNG
-and selects rnd(2) on a new title launch. Retry preserves the selection.
+`tower_side` is 0 for left or 1 for right. Both Normal and Hard seed native RNG
+and select rnd(2) on a new title launch. Retry preserves the selection.
 `flight_right` and `secured_right` use exact horizontal reflections of the
 approved backgrounds and arm frames. Physics keeps canonical left-tower
 coordinates for equal difficulty; right-side controls and rendered positions,
 tilt, RCS direction and celebration origins reflect into screen coordinates.
 The mirrored hull origin is144*16-x. The right arm/rear-tip origins are69px.
 
-The offscreen HUD row shows a directional TOWER arrow and the explicit arm
-state. At ship y368, the first tower pixel enters the120px playfield; the arrow
-is replaced by the arm closure meter. HUD glyphs stay within63native tiles.
-Catch-arm object tiles remain behind the HUD until fully above it at y392;
-window priority also prevents object overdraw on the dark panel.
+The bottom HUD shows fuel, vertical speed, height, and arm state with a closure
+meter throughout flight. A separate pinned TOWER card and arrow stay at screen
+y=8 on the selected tower side, independent of camera scrolling. HUD glyphs
+stay within the reserved 64-tile UI budget. Catch-arm objects remain behind the
+HUD until clear of it; window priority prevents overdraw on the dark panel.
 
 Positions and velocities use1/16pixel units. Flight starts at(112,40),
 descending at8units/update with180fuel units. The HUD retains the requested10%
@@ -124,9 +125,9 @@ each run is548 simulation updates, final x60.25,y464,vx0,vy2/16,fuel78,
 arms24,score1000. Begin the trace at the first
 simulation tick after `init_attempt()`; opening/menu/fade frames are excluded.
 
-This is authored logic and model evidence. The main agent must still build the
-genuine ROM, play actual emulator inputs, verify the scene loop's one-frame
-timing, catch/arm presentation, and hardware sprite/palette behavior.
+This is authored logic and model evidence. Build the genuine ROM and play actual
+emulator inputs to verify rendered timing, catch/arm presentation, and hardware
+sprite/palette behavior.
 
 ## Native C parity
 
