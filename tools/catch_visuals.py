@@ -12,8 +12,7 @@ REAR_Y=(0,1,2,2,3,3,4,4,5)
 STAGES=9
 
 def arms(stage,front=True):
-    # The secured pose and receiving span stay exactly as already approved.
-    if stage==STAGES-1:return legacy_arms(3,front)
+    if stage==STAGES-1 and not front:return legacy_arms(3,False)
     out=Canvas(48,24)
     end=(FRONT_ENDS if front else REAR_ENDS)[stage]
     tip=(FRONT_Y if front else REAR_Y)[stage]
@@ -23,7 +22,17 @@ def arms(stage,front=True):
             out.rect(x,y,1,4,SRC[0])
             if x>1:out.dot(x,y,SRC[3]);out.dot(x,y+1,SRC[2])
             if x%7==4:out.dot(x,y+1,SRC[0])
-        out.rect(end-2,tip-2,4,6,SRC[0])
+        # Repeated open truss bays share patterns across closure stages.
+        # Stay inside the same single 8x16 scanline band as the old rail.
+        for x in range(4,end-3,6):
+            y=13+round((tip-13)*x/end)
+            depth=min(6,22-y)
+            if depth>=4:
+                out.rect(x,y+2,6,depth-2,T)
+                out.rect(x,y+1,1,depth,SRC[0])
+                out.line(x,y+1,x+5,y+depth,SRC[0])
+                out.rect(x,y+depth,6,1,SRC[0])
+        out.rect(end-2,tip-2,4,min(24-tip+2,9),SRC[0])
         out.rect(end-1,tip-2,3,1,SRC[3])
         out.rect(end-1,tip-1,2,3,SRC[3])
     else:
@@ -38,6 +47,11 @@ def arms(stage,front=True):
     return out
 
 def build():
+    mist=Canvas(32,16)
+    for x,y,w,c in [(1,4,29,2),(5,3,18,3),(10,2,6,3),(20,5,12,3),
+                    (4,6,12,2),(8,6,5,3),(12,7,12,0),(0,5,5,3),(22,2,6,2)]:
+        mist.rect(x,y,w,1,SRC[c])
+    base.chromakey(mist).save('assets/sprites/mist.png')
     # Separate pinned text and arrow share one compact, stationary card.
     # The arrow's right-facing frame uses metadata flipX, with no extra pixels.
     tag=Canvas(32,16);tag.rect(0,0,32,10,SRC[0]);tag.rect(0,9,32,1,SRC[2])

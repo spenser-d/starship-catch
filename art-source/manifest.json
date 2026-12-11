@@ -2,22 +2,22 @@
   "provenance": "Native authored source art; not a gameplay capture.",
   "palette_resource_colors": {
     "sky_and_tower": [
-      "F7F7FF",
-      "7BBDEF",
-      "5A738C",
-      "102139"
+      "D6E7E7",
+      "425A73",
+      "A5BDD6",
+      "101831"
     ],
     "ocean": [
-      "D6F7FF",
-      "7BBDEF",
-      "397BA5",
-      "183952"
+      "DEE7DE",
+      "94AD9C",
+      "7394A5",
+      "4A6B63"
     ],
     "marsh": [
-      "FFF7DE",
-      "94BD7B",
-      "63844A",
-      "294A39"
+      "D6E7E7",
+      "94AD94",
+      "638473",
+      "395A5A"
     ],
     "baked_steel_on_sky": [
       "FFFFEF",
@@ -84,44 +84,155 @@
       "ADCEE7",
       "5A9CCE",
       "086BA5"
+    ],
+    "clouds": [
+      "F7F7DE",
+      "CED6DE",
+      "A5BDD6",
+      "8494AD"
+    ],
+    "high_haze": [
+      "FFF7D6",
+      "ADCEE7",
+      "5A9CCE",
+      "A5BDD6"
+    ],
+    "sea_truss": [
+      "D6E7E7",
+      "425A73",
+      "7394A5",
+      "101831"
+    ],
+    "flight_steel": [
+      "E7F7EF",
+      "8494AD",
+      "8494AD",
+      "101831"
+    ],
+    "catch_steel": [
+      "F7F7E7",
+      "94ADBD",
+      "94ADBD",
+      "182139"
+    ],
+    "catch_shadow": [
+      "B5CEDE",
+      "425A73",
+      "425A73",
+      "101831"
+    ],
+    "catch_lights": [
+      "FFE794",
+      "637B94",
+      "A5BDD6",
+      "101831"
+    ],
+    "catch_type": [
+      "FFF7D6",
+      "FFD66B",
+      "6B94AD",
+      "101831"
+    ],
+    "catch_vent": [
+      "FFFFFF",
+      "EFF7F7",
+      "EFF7F7",
+      "C6DEE7"
+    ],
+    "steel_logo": [
+      "FFF7DE",
+      "7BDEFF",
+      "2173B5",
+      "081831"
+    ],
+    "gold_logo": [
+      "FFF7AD",
+      "FFBD31",
+      "D64A21",
+      "081831"
+    ],
+    "title_ship": [
+      "FFF7DE",
+      "94C6E7",
+      "426394",
+      "081831"
+    ],
+    "title_flame": [
+      "FFF7DE",
+      "FFB55A",
+      "EF5242",
+      "081831"
+    ],
+    "title_rim": [
+      "D6FFFF",
+      "29DEEF",
+      "107BBD",
+      "081831"
+    ],
+    "title_water": [
+      "FFF7DE",
+      "8CCEE7",
+      "187BA5",
+      "083952"
+    ],
+    "sprite_mist": [
+      "F7FFFF",
+      "BDE7F7",
+      "BDE7F7",
+      "73B5CE"
+    ],
+    "sprite_marker": [
+      "FFD629",
+      "8CB5D6",
+      "8CB5D6",
+      "10294A"
     ]
   },
   "background_slots": [
-    "sky_and_tower",
+    "clouds",
     "ocean",
     "marsh",
-    "baked_steel_on_sky",
-    "baked_plume_on_sky",
-    "baked_plume_on_ocean",
-    "coastal_transition",
+    "opening_flight",
+    "sky_and_tower",
+    "sea_truss",
+    "high_haze",
+    "ui"
+  ],
+  "title_slots": [
+    "steel_logo",
+    "gold_logo",
+    "title_ship",
+    "title_flame",
+    "title_rim",
+    "title_water",
+    "steel_logo",
     "ui"
   ],
   "sprite_slots": [
     "sprite_steel",
     "sprite_exhaust",
     "sprite_banana",
-    "sprite_steel",
-    "sprite_steel",
+    "sprite_mist",
+    "sprite_marker",
     "sprite_steel",
     "sprite_steel",
     "sprite_steel"
   ],
-  "masked_source_reindex_counts": {
-    "title": 610
-  },
+  "masked_source_reindex_counts": {},
   "backgrounds": {
     "flight": {
       "size": [
         160,
         576
       ],
-      "unique_tiles": 320,
+      "unique_tiles": 381,
       "palette_tile_counts": {
-        "0": 260,
-        "1": 40,
-        "2": 40,
-        "3": 1080,
-        "6": 20
+        "0": 438,
+        "1": 128,
+        "3": 520,
+        "4": 42,
+        "5": 32,
+        "6": 280
       }
     },
     "title": {
@@ -129,15 +240,14 @@
         160,
         144
       ],
-      "unique_tiles": 180,
+      "unique_tiles": 267,
       "palette_tile_counts": {
-        "0": 164,
-        "1": 36,
-        "3": 14,
-        "4": 2,
-        "5": 4,
-        "6": 20,
-        "7": 120
+        "0": 148,
+        "1": 88,
+        "2": 58,
+        "3": 6,
+        "4": 40,
+        "5": 20
       }
     },
     "secured": {
@@ -145,21 +255,33 @@
         160,
         384
       ],
-      "unique_tiles": 321,
+      "unique_tiles": 200,
       "palette_tile_counts": {
-        "0": 860,
-        "1": 40,
-        "2": 40,
-        "6": 20
+        "0": 763,
+        "1": 129,
+        "2": 8,
+        "3": 60
       },
       "palette_layout": "secured",
+      "slots": [
+        "clouds",
+        "sky_and_tower",
+        "catch_lights",
+        "catch_type",
+        "clouds",
+        "clouds",
+        "clouds",
+        "ui"
+      ],
       "layers": [
-        "coast and tower",
-        "closed rear arm"
+        "daylight tower",
+        "rear girder",
+        "caption"
       ],
       "runtime_layers_required": [
-        "ship actor at actual catch x",
-        "foreground closed arm actor"
+        "suspended 32x96 ship at catch offset",
+        "48x16 girder",
+        "two vapor actors"
       ],
       "note": "No baked ship or foreground arm; legacy world_ship_target is an art reference, not a required landing point."
     }
@@ -174,7 +296,7 @@
         16,
         48
       ],
-      "unique_tiles": 76,
+      "unique_tiles": 75,
       "sparse_8x16_objects": [
         6,
         6,
@@ -253,7 +375,7 @@
           24
         ]
       },
-      "rcs_note": "Flush dark ports visible while coasting; diffuse white/pale-blue puffs at fore/aft source rows20/30. Six objects per frame; no protruding engine bells; original silhouette and anchors unchanged.",
+      "rcs_note": "Flush dark ports visible while coasting; diffuse white/pale-blue puffs at fore/aft source rows20/30. Six objects per frame; no protruding engine bells; redrawn hull with fixed catch anchors.",
       "rcs_port_rows": [
         20,
         30
@@ -287,7 +409,7 @@
         16,
         32
       ],
-      "unique_tiles": 54,
+      "unique_tiles": 41,
       "sparse_8x16_objects": [
         4,
         4,

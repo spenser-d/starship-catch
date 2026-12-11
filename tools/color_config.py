@@ -23,23 +23,58 @@ PALETTES = {
     'middle_atmosphere': ['D6F7FF','397BA5','5A738C','102139'],
     'opening_flight': ['FFF7D6','ADCEE7','5A9CCE','086BA5'],
 }
-BACKGROUND_SLOTS = ['sky_and_tower','ocean','marsh','baked_steel_on_sky',
-                    'baked_plume_on_sky','baked_plume_on_ocean','coastal_transition','ui']
-SPRITE_SLOTS = ['sprite_steel','sprite_exhaust','sprite_banana'] + ['sprite_steel']*5
-FLIGHT_BACKGROUND_SLOTS = BACKGROUND_SLOTS[:]
-FLIGHT_BACKGROUND_SLOTS[3:5] = ['opening_flight','opening_flight']
+# CGB swatches for the supplied v3.2 environment and the illustrated menu.
+def swatches(*colors):
+    return [bytes(((v>>3)<<3 | (v>>3)>>2) for v in bytes.fromhex(c)).hex().upper()
+            for c in colors]
+
+PALETTES.update(
+    clouds=swatches('F5F3DA','CBD7DE','A5BBD0','8092AC'),
+    high_haze=swatches('FFF1D6','ADCEE7','5A9CCE','A5BBD0'),
+    ocean=swatches('DBE7DB','94AA9B','7394A5','496E64'),
+    marsh=swatches('D4E5E6','94AD91','648471','395D59'),
+    sky_and_tower=swatches('D4E5E6','455C72','A5BBD0','101C31'),
+    sea_truss=swatches('D4E5E6','455C72','7394A5','101C31'),
+    flight_steel=swatches('E7F3EF','8496AD','8496AD','101C31'),
+    catch_steel=swatches('F2F6E2','94AABE','94AABE','18273B'),
+    catch_shadow=swatches('B5CADE','425A73','425A73','101C31'),
+    catch_lights=swatches('FFE694','667B91','A5BBD0','101C31'),
+    catch_type=swatches('FFF7D6','FFD66B','6996AB','101C31'),
+    catch_vent=swatches('FFFFFF','E8F4F7','E8F4F7','C7D9E3'),
+    steel_logo=swatches('FFF7DE','7BDEFF','2173B5','081831'),
+    gold_logo=swatches('FFF7AD','FFBD31','D64A21','081831'),
+    title_ship=swatches('FFF7DE','94C6E7','426394','081831'),
+    title_flame=swatches('FFF7DE','FFB55A','EF5242','081831'),
+    title_rim=swatches('D6FFFF','29DEEF','107BBD','081831'),
+    title_water=swatches('FFF7DE','8CCEE7','187BA5','083952'),
+    sprite_mist=swatches('F7FFFF','BDE7F7','BDE7F7','73B5CE'),
+    sprite_marker=swatches('FFD629','8CB5D6','8CB5D6','10294A'),
+)
+BACKGROUND_SLOTS=['clouds','ocean','marsh','opening_flight','sky_and_tower',
+                  'sea_truss','high_haze','ui']
+SECURED_SLOTS=['clouds','sky_and_tower','catch_lights','catch_type',
+               'clouds','clouds','clouds','ui']
+TITLE_SLOTS=['steel_logo','gold_logo','title_ship','title_flame',
+             'title_rim','title_water','steel_logo','ui']
+SPRITE_SLOTS = ['sprite_steel','sprite_exhaust','sprite_banana','sprite_mist',
+                'sprite_marker'] + ['sprite_steel']*3
 PALETTE_IDS = {name: str(uuid.uuid5(uuid.UUID('79f3bb9a-225f-401c-9917-12a421d72245'),
                                   'palette-'+name)) for name in PALETTES}
 # Each rectangle is (slot, x, y, width, height), in tiles. Later entries win.
-_TALL = [(1,0,43,20,2),(6,0,45,20,1),(2,0,46,20,2)]
-_SHORT = [(1,0,13,20,2),(6,0,15,20,1),(2,0,16,20,2)]
-BACKGROUND_REGIONS = {
-    'flight': [(3,0,0,20,(240+TOWER_OFFSET)//8)] + [(slot,x,y+TOWER_OFFSET//8,w,h) for slot,x,y,w,h in _TALL],
-    'secured': _TALL,
-    'title': _SHORT + [(3,12,5,2,7),(4,12,12,2,1),(5,12,13,2,2),
-                       (7,0,0,20,4),(7,0,16,20,2)],
-}
+def coast_slots(y):
+    slots=[(1,0,y+10,20,8),(4,3,y+2,3,8),(4,6,y+4,4,4),
+           (4,18,y+8,1,2)]
+    for x,w in [(3,3),(18,1)]:
+        slots.append((5,x,y+10,w,8))
+    return slots
 
+BACKGROUND_REGIONS = {
+    'flight': [(3,0,0,20,26),(6,0,26,20,14)] + coast_slots((240+TOWER_OFFSET)//8),
+    'secured': [(1,1,30,7,15),(1,8,35,7,3),(1,8,37,3,2),
+                (1,8,42,4,2),(2,5,35,2,4),(3,0,45,20,3)],
+    'title': [(1,0,4,12,4),(2,12,0,8,8),(3,12,6,3,2),
+              (4,0,8,20,3),(5,0,10,20,1),(1,0,16,20,2)],
+}
 def tile_slots(name, width, height):
     """Full row-major palette-index array; width/height are tile dimensions."""
     mirrored=name.endswith('_right')

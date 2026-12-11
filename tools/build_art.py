@@ -1,4 +1,4 @@
-"""Native, palette-safe art for Starship Catch; no external dependencies.
+"""Native, palette-safe art for Starship Catch.
 
 The original v2 drawing data is retained in art-source/native_base.py. This
 generator makes only project-owned PNGs and source previews, never .gbsres files.
@@ -6,8 +6,8 @@ generator makes only project-owned PNGs and source previews, never .gbsres files
 from pathlib import Path
 import importlib.util
 import json
-from color_config import PALETTES, BACKGROUND_SLOTS, FLIGHT_BACKGROUND_SLOTS, SPRITE_SLOTS, tile_slots, check_palettes
-from world import TOWER_OFFSET, WORLD_HEIGHT
+from color_config import PALETTES, BACKGROUND_SLOTS, SECURED_SLOTS, TITLE_SLOTS, SPRITE_SLOTS, tile_slots, check_palettes
+from world import TOWER_OFFSET
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('catch_native_base', ROOT/'art-source/native_base.py')
@@ -29,7 +29,7 @@ def mirror_x(im):
 def mirrored_tower_assets():
     # Read the existing approved source PNGs; never resample/repaint the scene.
     from PIL import Image
-    for kind,names in [('backgrounds',('flight','secured')),('sprites',('arms','rear_tip'))]:
+    for kind,names in [('backgrounds',('flight',)),('sprites',('arms','rear_tip'))]:
         for name in names:
             im=Image.open(ROOT/f'assets/{kind}/{name}.png').convert('RGBA')
             source=Canvas(im.width,im.height);source.p=list(im.getdata())
@@ -58,10 +58,6 @@ def ship(tilt=0):
     """Preserve the established 16x48 silhouette and its catch anchors."""
     from opening_design import hull
     out=hull(Canvas,SRC,game=True)
-    # Small hull glints and more legible mounting lugs; no geometry changes.
-    out.dot(7,19,SRC[3]); out.dot(7,20,SRC[3])
-    out.dot(7,35,SRC[3]); out.dot(7,36,SRC[3])
-    out.dot(3,13,SRC[3]); out.dot(12,13,SRC[3])
     if tilt==0: return out
     shifted=Canvas(16,48)
     for y in range(48):
@@ -126,17 +122,27 @@ def ship_frames():
             [ship_rcs(t,'right',2) for t in poses])
 
 def landing_plume(frame, engines=3):
-    """Three/two/one sea-level plumes in the existing16x32 object canvas."""
+    """Separate nozzles, incandescent core, lavender shock cells and sparks."""
     out=Canvas(16,32)
+    beat=frame%2
     roots={3:(4,7,10),2:(5,10),1:(7,)}[engines]
-    length={3:28,2:23,1:18}[engines]+(0,3,1,4)[frame]
-    for y in range(min(32,length)):
-        # Separated roots merge into the hot exhaust below the bells.
-        for root in roots:
-            center=root if y<7 else 7+(1 if (y+frame)%7==0 else 0)
-            half=1 if y<length-6 else 0
-            for x in range(center-half,center+half+1):
-                out.dot(x,y,SRC[3] if x==center and y<length-5 else SRC[2])
+    length={3:28,2:23,1:17}[engines]+beat*3
+    for root in roots:
+        for y in range(6):
+            out.rect(root-1,y,3,1,SRC[0] if y<2 else SRC[2])
+            out.dot(root,y,SRC[3])
+    for y in range(4,length):
+        center=7+int(y>=13 and (y+beat*5)%11<5)
+        flare=(y+beat*3)%9 in (4,5,6)
+        radius=min(engines+int(flare), (length-y+1)//4)
+        out.rect(center-radius,y,radius*2+1,1,SRC[2])
+        if y<length-4:
+            core=max(0,radius-1-int((y+beat)%5==0))
+            out.rect(center-core,y,core*2+1,1,SRC[3])
+        if y==9+beat*3 and engines>1:
+            out.dot(center-radius-2,y,SRC[0])
+            out.dot(center+radius+2,y+3,SRC[3])
+    out.dot(7,length,SRC[3])
     return out
 
 def exhaust_frames():
@@ -169,48 +175,6 @@ def arms(stage=0, front=True):
         out.rect(end-1,5,3,4,SRC[0]); out.rect(end,5,2,1,SRC[2])
         out.line(1,22,20,9,SRC[0])
         if stage<3: out.rect(end,5,2,3,SRC[3])
-    return out
-
-def clouds(out, positions):
-    for x,y,w in positions:
-        out.rect(x,y,w,3,SRC[3]); out.rect(x+5,y-3,max(1,w-12),3,SRC[3])
-        out.rect(x+10,y-5,6,2,SRC[3])
-
-def flight(stage=0,complete=False):
-    out=Canvas(160,384 if complete else WORLD_HEIGHT,SRC[2])
-    # Reuse cloud shapes and align vertical strata with 8px boundaries to keep
-    # the scrolling scene's tile set small and repeatable.
-    clouds(out,[(-8,48,28),(103,72,30),(59,112,27),(5,160,31),
-                (103,208,30),(-8,232,28),(59,280,27),(5,328,31),
-                (103,376,30),(-8,424,28)])
-    coast=base.background()
-    rear=arms(stage,False)
-    if not complete:
-        # Moving rear tip is a tiny actor. Avoid changing globally deduplicated
-        # background tile patterns when the catch assembly closes.
-        rear.rect(32,0,16,16,T)
-    coast.blit(rear,43,32)
-    out.blit(coast,0,240+(0 if complete else TOWER_OFFSET))
-    # Reuse the approved flight-camera plate as native repeating upper sky.
-    # The low coastal artwork and gameplay catch coordinates stay in place.
-    from PIL import Image
-    plate=Image.open(ROOT/'art-source/opening-keyframes/native/opening_flight-source.png').convert('RGBA')
-    native=Canvas(160,144);native.p=list(plate.getdata())
-    boundary=240+(0 if complete else TOWER_OFFSET)
-    for y in range(0,boundary,144):out.blit(crop(native,0,0,160,min(144,boundary-y)),0,y)
-    return out
-
-def title():
-    out=base.background()
-    out.blit(arms(0,False),43,32)
-    out.blit(ship(0),96,45)
-    out.blit(base.flame(0),96,91)
-    out.blit(arms(0,True),43,32)
-    # Keep the typography above the illustration; menus cover the lower strip.
-    out.rect(0,0,160,32,SRC[0])
-    label(out,'STARSHIP',8,6,3,2); label(out,'CATCH',84,6,3,2)
-    label(out,'ONE SHIP. ONE PERFECT CATCH.',8,23,2)
-    out.rect(0,130,160,14,SRC[0]); label(out,'A THRUST / B CATCH ON HARD',8,134,3)
     return out
 
 def bananas():
@@ -246,44 +210,19 @@ def sparse_objects(im,fw,fh,source_y=0):
         counts.append(n)
     return counts
 
-def opaque_mask(width,height,objects):
-    mask=set()
-    for obj,ox,oy in objects:
-        for y in range(obj.h):
-            for x in range(obj.w):
-                if obj.p[y*obj.w+x][3] and 0<=ox+x<width and 0<=oy+y<height:
-                    mask.add((ox+x,oy+y))
-    return mask
-
-def reindex_baked_background(im,name,objects):
-    """Separate blue sky from silver/plume midtones without moving any pixel."""
-    out=copy(im)
-    mask=opaque_mask(im.w,im.h,objects)
-    slots=tile_slots(name,im.w//8,im.h//8)
-    changes=0
-    for y in range(im.h):
-        for x in range(im.w):
-            if slots[(y//8)*(im.w//8)+x//8] in (3,4,5) and (x,y) not in mask:
-                i=y*im.w+x
-                if out.p[i]==SRC[2]: out.p[i]=SRC[1]; changes+=1
-    # The only permitted change is source index1->index2 outside exact objects.
-    assert all(a==b or (a==SRC[2] and b==SRC[1] and (i%im.w,i//im.w) not in mask)
-               for i,(a,b) in enumerate(zip(im.p,out.p)))
-    return out,changes
-
 def display_bg(im,name):
     """Render the same source indices+tile attributes used by the real compiler."""
     out=Canvas(im.w,im.h)
     slots=tile_slots(name,im.w//8,im.h//8)
     palettes=[[base.rgba(c) for c in PALETTES[n]] for n in
-              (FLIGHT_BACKGROUND_SLOTS if name in ('flight','flight_right') else BACKGROUND_SLOTS)]
+              (TITLE_SLOTS if name=='title' else SECURED_SLOTS if name.startswith('secured') else BACKGROUND_SLOTS)]
     indices={SRC[3]:0,SRC[2]:1,SRC[1]:2,SRC[0]:3}
     out.p=[palettes[slots[(i//im.w//8)*(im.w//8)+(i%im.w//8)]][indices[c]]
            for i,c in enumerate(im.p)]
     return out
 
 def display(im,sprite=False,banana=False):
-    name='sprite_banana' if banana else ('sprite_exhaust' if sprite=='exhaust' else 'sprite_steel')
+    name='sprite_banana' if banana else ('sprite_exhaust' if sprite=='exhaust' else 'flight_steel')
     colors=PALETTES[name]
     table={SRC[0]:base.rgba(colors[3]),SRC[2]:base.rgba(colors[1]),SRC[3]:base.rgba(colors[0])}
     out=Canvas(im.w,im.h); out.p=[table.get(c,c) for c in im.p]; return out
@@ -293,17 +232,18 @@ def build():
     previous=ROOT/'art-source/previews/art-board.png'
     before=ROOT/'art-source/previews/before-gray-art-board.png'
     if previous.exists() and not before.exists(): before.write_bytes(previous.read_bytes())
+    from coastal_art import flight
+    from title_art import title, cursor
+    base.chromakey(cursor()).save('assets/sprites/cursor.png')
     backgrounds={'flight':flight(),'title':title()}
     reindex_changes={}
-    backgrounds['title'],reindex_changes['title']=reindex_baked_background(
-        backgrounds['title'],'title',[(ship(),96,45),(base.flame(0),96,91)])
     sprites={'ship':(base.horizontal(ship_frames()),16,48),
              'exhaust':(base.horizontal(exhaust_frames()),16,32),
              'arms':(base.horizontal([arms(t,True) for t in range(4)]),48,24),
              'rear_tip':(base.horizontal([crop(arms(t,False),32,0,16,16) for t in range(4)]),16,16),
              'bananas':(base.horizontal(bananas()),8,8)}
     report={'provenance':'Native authored source art; not a gameplay capture.',
-            'palette_resource_colors':PALETTES,'background_slots':BACKGROUND_SLOTS,
+            'palette_resource_colors':PALETTES,'background_slots':BACKGROUND_SLOTS,'title_slots':TITLE_SLOTS,
             'sprite_slots':SPRITE_SLOTS,'masked_source_reindex_counts':reindex_changes,
             'backgrounds':{},'sprites':{},
             'anchors':{'ship_pivot':[8,24],'ship_catch_lugs':[[3,13],[12,13]],
@@ -331,7 +271,7 @@ def build():
                 frame_groups={'base':[0,4],'emit_left_long_push_right':[5,9],
                     'emit_right_long_push_left':[10,14],'emit_left_short_push_right':[15,19],
                     'emit_right_short_push_left':[20,24]},
-                rcs_note='Flush dark ports visible while coasting; diffuse white/pale-blue puffs at fore/aft source rows20/30. Six objects per frame; no protruding engine bells; original silhouette and anchors unchanged.',
+                rcs_note='Flush dark ports visible while coasting; diffuse white/pale-blue puffs at fore/aft source rows20/30. Six objects per frame; no protruding engine bells; redrawn hull with fixed catch anchors.',
                 rcs_port_rows=list(SHIP_PORT_ROWS),
                 rcs_design_basis={
                     'vehicle':'Existing Starship upper-stage silhouette; not Super Heavy.',
@@ -366,35 +306,22 @@ def build():
             contact.blit(display(frames[group*5+pose],True),10+pose*36,group*56+7)
     contact.save('art-source/previews/ship-rcs-contact-native.png')
     contact.scale(3).save('art-source/previews/ship-rcs-contact-3x.png')
-    # Retain the old authored composition as a source reference. The runtime
-    # secured scene now keeps the caught ship at its actual horizontal position.
-    old_secured=ROOT/'assets/backgrounds/secured.png'
-    old_reference=ROOT/'art-source/secured-full-catch-before-dynamic.png'
-    if old_secured.exists() and not old_reference.exists():
-        old_reference.write_bytes(old_secured.read_bytes())
-    secured=flight(3,complete=True)
-    secured.save('assets/backgrounds/secured.png')
-    # The matching runtime palette layout is the same sky/ocean/land layout as
-    # flight. Main owns color_config's scene assignment; no baked-steel rectangle
-    # or source-index remapping belongs in this background-only resource.
-    secured_display=display_bg(secured,'secured')
+    from daylight import build as build_daylight
+    secured,secured_display,final=build_daylight()
     secured_display.scale(3).save('art-source/previews/secured-3x.png')
     secured_slots=tile_slots('secured',20,48)
     assert set(secured.p)<=set(SRC)
     report['backgrounds']['secured']={'size':[160,384],'unique_tiles':tile_count(secured),
         'palette_tile_counts':{str(s):secured_slots.count(s) for s in sorted(set(secured_slots))},
         'palette_layout':'secured',
-        'layers':['coast and tower','closed rear arm'],
-        'runtime_layers_required':['ship actor at actual catch x','foreground closed arm actor'],
+        'slots':SECURED_SLOTS,'layers':['daylight tower','rear girder','caption'],
+        'runtime_layers_required':['suspended 32x96 ship at catch offset','48x16 girder','two vapor actors'],
         'note':'No baked ship or foreground arm; legacy world_ship_target is an art reference, not a required landing point.'}
     board=Canvas(496,352,base.DARK)
     board.blit(display_bg(backgrounds['title'],'title'),0,8)
     board.blit(crop(display_bg(backgrounds['flight'],'flight'),0,240+TOWER_OFFSET,160,144),168,8)
     board.blit(crop(secured_display,0,240,160,144),336,8)
-    final=copy(secured_display)
-    final.blit(display(ship_idle_ports(),True),60,272)
-    final.blit(display(arms(3),True),43,272)
-    final.scale(3).save('art-source/previews/secured-composite-example-3x.png')
+    crop(final,0,240,160,144).scale(3).save('art-source/previews/secured-composite-example-3x.png')
     board.blit(crop(final,0,240,160,144),0,168)
     board.blit(display(crop(sprites['ship'][0],0,0,80,48),True).scale(2),176,168)
     board.blit(display(sprites['arms'][0],True),176,280)

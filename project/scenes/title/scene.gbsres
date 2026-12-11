@@ -13,21 +13,21 @@
   "tilesetId": "",
   "colorModeOverride": "none",
   "paletteIds": [
-    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
-    "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
-    "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
-    "f677fc6a-69cc-5c99-a236-bdb5d6fc6680",
-    "bbe15cd5-c5fa-5535-b50c-c99b261de83b",
-    "9dac8d87-e2f3-5177-adfc-e66c1bf75f94",
-    "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+    "26365983-e070-59fb-9c62-4cc6c510c27d",
+    "5bbc8f8e-f384-535f-97dc-374f170bcf44",
+    "333fdda5-3689-5877-98ff-29caf3161a22",
+    "1a16fc32-6852-5e49-a8bb-5c8a486c67cb",
+    "513922f5-d720-563e-8a2c-c2952205019b",
+    "e3313d8a-8a33-5e5d-8918-16bf4ef164a6",
+    "26365983-e070-59fb-9c62-4cc6c510c27d",
     "default-ui"
   ],
   "spritePaletteIds": [
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
     "b278d1d0-74fa-5519-9663-02406f33221d",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "8adc599d-b3bc-57fa-8338-facb601ac618",
+    "d2912614-7ab9-5367-bcc1-db65631b36d0",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"
@@ -102,11 +102,18 @@
     },
     {
       "id": "3af51bcf-baff-51e6-bfb2-15530b4aaedc",
-      "command": "EVENT_OVERLAY_SHOW",
+      "command": "EVENT_ACTOR_SHOW",
       "args": {
-        "color": "black",
-        "x": 0,
-        "y": 11
+        "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f"
+      }
+    },
+    {
+      "id": "1047b63b-5787-5265-b26e-656733cb2acf",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "b140436f-cd56-5817-9d55-b1221cf21646",
+        "priority": "medium",
+        "wait": false
       }
     },
     {
@@ -129,14 +136,18 @@
         "true": [
           {
             "id": "19a625fe-baac-5133-9ddd-ce67657e0f8f",
-            "command": "EVENT_TEXT",
+            "command": "EVENT_ACTOR_SET_POSITION",
             "args": {
-              "text": "> NORMAL - AUTO\n  HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
-              "closeWhen": "notModal",
-              "minHeight": 7,
-              "maxHeight": 7,
-              "showFrame": true,
-              "clearPrevious": true
+              "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+              "x": {
+                "type": "number",
+                "value": 15
+              },
+              "y": {
+                "type": "number",
+                "value": 94
+              },
+              "units": "pixels"
             }
           }
         ],
@@ -163,14 +174,18 @@
         "true": [
           {
             "id": "ba5b9cff-5d70-5836-8f2e-b8f78003aff8",
-            "command": "EVENT_TEXT",
+            "command": "EVENT_ACTOR_SET_POSITION",
             "args": {
-              "text": "  NORMAL - AUTO\n> HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
-              "closeWhen": "notModal",
-              "minHeight": 7,
-              "maxHeight": 7,
-              "showFrame": true,
-              "clearPrevious": true
+              "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+              "x": {
+                "type": "number",
+                "value": 15
+              },
+              "y": {
+                "type": "number",
+                "value": 106
+              },
+              "units": "pixels"
             }
           }
         ],
@@ -197,14 +212,18 @@
         "true": [
           {
             "id": "4cc1b5d0-046b-5546-9d4f-2552f2fbe116",
-            "command": "EVENT_TEXT",
+            "command": "EVENT_ACTOR_SET_POSITION",
             "args": {
-              "text": "  NORMAL - AUTO\n  HARD - PRECISE\n> HOW TO FLY\n\nSTART / A: LAUNCH",
-              "closeWhen": "notModal",
-              "minHeight": 7,
-              "maxHeight": 7,
-              "showFrame": true,
-              "clearPrevious": true
+              "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+              "x": {
+                "type": "number",
+                "value": 15
+              },
+              "y": {
+                "type": "number",
+                "value": 118
+              },
+              "units": "pixels"
             }
           }
         ],
@@ -333,6 +352,15 @@
                   "children": {
                     "true": [
                       {
+                        "id": "3b644568-c6e8-5f3c-8419-360748284563",
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "6c89b239-a3d4-5e2e-84ab-ac29035d06d0",
+                          "priority": "medium",
+                          "wait": false
+                        }
+                      },
+                      {
                         "id": "b312cc8e-098b-5654-87c9-36c236f60958",
                         "command": "EVENT_VARIABLE_MATH_EVALUATE",
                         "args": {
@@ -371,14 +399,18 @@
                           "true": [
                             {
                               "id": "19a625fe-baac-5133-9ddd-ce67657e0f8f",
-                              "command": "EVENT_TEXT",
+                              "command": "EVENT_ACTOR_SET_POSITION",
                               "args": {
-                                "text": "> NORMAL - AUTO\n  HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
-                                "closeWhen": "notModal",
-                                "minHeight": 7,
-                                "maxHeight": 7,
-                                "showFrame": true,
-                                "clearPrevious": true
+                                "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+                                "x": {
+                                  "type": "number",
+                                  "value": 15
+                                },
+                                "y": {
+                                  "type": "number",
+                                  "value": 94
+                                },
+                                "units": "pixels"
                               }
                             }
                           ],
@@ -405,14 +437,18 @@
                           "true": [
                             {
                               "id": "ba5b9cff-5d70-5836-8f2e-b8f78003aff8",
-                              "command": "EVENT_TEXT",
+                              "command": "EVENT_ACTOR_SET_POSITION",
                               "args": {
-                                "text": "  NORMAL - AUTO\n> HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
-                                "closeWhen": "notModal",
-                                "minHeight": 7,
-                                "maxHeight": 7,
-                                "showFrame": true,
-                                "clearPrevious": true
+                                "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+                                "x": {
+                                  "type": "number",
+                                  "value": 15
+                                },
+                                "y": {
+                                  "type": "number",
+                                  "value": 106
+                                },
+                                "units": "pixels"
                               }
                             }
                           ],
@@ -439,14 +475,18 @@
                           "true": [
                             {
                               "id": "4cc1b5d0-046b-5546-9d4f-2552f2fbe116",
-                              "command": "EVENT_TEXT",
+                              "command": "EVENT_ACTOR_SET_POSITION",
                               "args": {
-                                "text": "  NORMAL - AUTO\n  HARD - PRECISE\n> HOW TO FLY\n\nSTART / A: LAUNCH",
-                                "closeWhen": "notModal",
-                                "minHeight": 7,
-                                "maxHeight": 7,
-                                "showFrame": true,
-                                "clearPrevious": true
+                                "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+                                "x": {
+                                  "type": "number",
+                                  "value": 15
+                                },
+                                "y": {
+                                  "type": "number",
+                                  "value": 118
+                                },
+                                "units": "pixels"
                               }
                             }
                           ],
@@ -465,6 +505,15 @@
                         },
                         "children": {
                           "true": [
+                            {
+                              "id": "11752d12-f758-532f-aa62-81b8435bddf1",
+                              "command": "EVENT_SOUND_PLAY_EFFECT",
+                              "args": {
+                                "type": "6c89b239-a3d4-5e2e-84ab-ac29035d06d0",
+                                "priority": "medium",
+                                "wait": false
+                              }
+                            },
                             {
                               "id": "360c667d-8aaf-52b9-8373-bcf7171d75fc",
                               "command": "EVENT_VARIABLE_MATH_EVALUATE",
@@ -504,14 +553,18 @@
                                 "true": [
                                   {
                                     "id": "19a625fe-baac-5133-9ddd-ce67657e0f8f",
-                                    "command": "EVENT_TEXT",
+                                    "command": "EVENT_ACTOR_SET_POSITION",
                                     "args": {
-                                      "text": "> NORMAL - AUTO\n  HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
-                                      "closeWhen": "notModal",
-                                      "minHeight": 7,
-                                      "maxHeight": 7,
-                                      "showFrame": true,
-                                      "clearPrevious": true
+                                      "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 15
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 94
+                                      },
+                                      "units": "pixels"
                                     }
                                   }
                                 ],
@@ -538,14 +591,18 @@
                                 "true": [
                                   {
                                     "id": "ba5b9cff-5d70-5836-8f2e-b8f78003aff8",
-                                    "command": "EVENT_TEXT",
+                                    "command": "EVENT_ACTOR_SET_POSITION",
                                     "args": {
-                                      "text": "  NORMAL - AUTO\n> HARD - PRECISE\n  HOW TO FLY\n\nSTART / A: LAUNCH",
-                                      "closeWhen": "notModal",
-                                      "minHeight": 7,
-                                      "maxHeight": 7,
-                                      "showFrame": true,
-                                      "clearPrevious": true
+                                      "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 15
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 106
+                                      },
+                                      "units": "pixels"
                                     }
                                   }
                                 ],
@@ -572,14 +629,18 @@
                                 "true": [
                                   {
                                     "id": "4cc1b5d0-046b-5546-9d4f-2552f2fbe116",
-                                    "command": "EVENT_TEXT",
+                                    "command": "EVENT_ACTOR_SET_POSITION",
                                     "args": {
-                                      "text": "  NORMAL - AUTO\n  HARD - PRECISE\n> HOW TO FLY\n\nSTART / A: LAUNCH",
-                                      "closeWhen": "notModal",
-                                      "minHeight": 7,
-                                      "maxHeight": 7,
-                                      "showFrame": true,
-                                      "clearPrevious": true
+                                      "actorId": "8a19f1db-95d6-51f9-a41d-51ea1f78b30f",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 15
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 118
+                                      },
+                                      "units": "pixels"
                                     }
                                   }
                                 ],
@@ -686,11 +747,12 @@
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "L/R: MOVE SIDEWAYS\nRELEASE: STOP DRIFT\nHOLD A: SLOW DOWN",
-                "10% RETURN RESERVE\nFALL TOWARD TOWER\nA SLOWS DESCENT",
-                "NORMAL: AUTO ARMS\nFOLLOW CATCH PATH\nARMS TRACK DESCENT",
-                "HARD: AUTO + B\nB: FORCE ARMS SHUT\nRELEASE: AUTO ARMS",
-                "AIM ALONG THE ARMS\nBRAKE BEFORE CATCH\nPERFECT = BANANAS!"
+                "L/R: STEER\nLET GO TO BRAKE\nHOLD A: SLOW FALL",
+                "CENTER AIM MARKER\nIN THE BLUE GATE\nARMS AUTO-CLOSE",
+                "BAR: FUEL RESERVE\nSTART AT 10% FUEL\nSAVE A FULL BLOCK",
+                "DOWN ARROW: SPEED\nGOLD: HIGH SPEED\nBLUE: GENTLE",
+                "HARD: CATCH AT 30\nOR SLOWER\nB: FORCE ARMS SHUT",
+                "AIM FOR THE ARMS\nSTOP SIDE DRIFT\nPERFECT = BANANAS!"
               ]
             }
           },
@@ -708,7 +770,7 @@
                 "value": 0
               },
               "direction": "down",
-              "fadeSpeed": "0"
+              "fadeSpeed": "1"
             }
           }
         ],
@@ -799,6 +861,15 @@
           "type": "number",
           "value": 1
         }
+      }
+    },
+    {
+      "id": "bfc3da80-13f7-515e-982a-434ac7a5084c",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "d68828a1-0578-5f5a-a270-442ad3d68bc2",
+        "priority": "medium",
+        "wait": false
       }
     },
     {

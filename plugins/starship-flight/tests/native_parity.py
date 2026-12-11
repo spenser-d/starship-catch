@@ -18,13 +18,20 @@ def main():
     with tempfile.TemporaryDirectory(prefix='starship-native-') as tmp:
         tmp=Path(tmp);(tmp/'data').mkdir()
         (tmp/'data/game_globals.h').write_text('\n'.join(f'#define VAR_{name.upper()} {i}' for i,name in enumerate(names))+'\n')
+        host_cc = ['cc', '-O2', '-Wno-unknown-pragmas', '-DSTARSHIP_HOST_TEST',
+                   '-I'+str(tmp), '-I'+str(plugin/'tests'), '-I'+str(plugin/'engine/include')]
+        for test in ('hud', 'sound'):
+            subprocess.run(host_cc + [str(plugin/f'tests/{test}_test.c'), '-o', str(tmp/test)], check=True)
+            subprocess.run([str(tmp/test)], check=True)
         library=tmp/'starship.so'
-        subprocess.run(['cc','-shared','-fPIC','-O2','-Wno-unknown-pragmas','-DSTARSHIP_HOST_TEST','-I'+str(tmp),'-I'+str(plugin/'tests'),str(plugin/'engine/src/states/starship.c'),'-o',str(library)],check=True)
+        subprocess.run(host_cc + ['-shared', '-fPIC', str(plugin/'engine/src/states/starship.c'),
+                                  '-o', str(library)], check=True)
         dll=ctypes.CDLL(str(library))
         memory=(ctypes.c_int16*128).in_dll(dll,'script_memory')
         buttons=ctypes.c_uint8.in_dll(dll,'host_input')
         index={name:i for i,name in enumerate(names)}
-        evidence={}
+        evidence={'hud': 'mirrored alignment, speed bands, reserve and closure meters passed'}
+        evidence['sound']='panning, stage changes, music gating, cutoff and restart passed'
         def reset(s):
             for i in range(128): memory[i]=0
             for name,value in vars(s).items(): memory[index[name]]=value
@@ -223,13 +230,35 @@ def main():
         # Frozen phases cannot consume fuel, move the hull, or progress closure.
         frozen=Flight(phase=6);reset(frozen);before=list(memory)
         buttons.value=15;dll.starship_update();assert list(memory)==before
+        # Contact stays fixed while the close-up pan, sway and vapor run.
+        for side in (0,1):
+            for px in (52,62,72):
+                reset(Flight(phase=9,tower_side=side,x=px*16))
+                memory[index['timer']]=0
+                poses=set();puffs=set()
+                for frame in range(120):
+                    dll.starship_update()
+                    assert memory[index['phase']]==(9 if frame<119 else 3)
+                    assert memory[index['x']]==px*16 and memory[index['fuel']]==FUEL
+                    assert actors[13].pos.x//32==(108-px if side else px+20)
+                    assert 258<=actors[13].pos.y//32<=261
+                    assert 304<=camera_y.value//32<=312
+                    poses.add(actors[13].frame)
+                    for j in (15,16):
+                        if not actors[j].flags&2:
+                            assert actors[j].pos.y//32>=300
+                            puffs.add(actors[j].frame)
+                assert camera_y.value==312*32 and actors[13].pos.y==260*32
+                assert poses==set(range(6)) and puffs==set(range(5))
+                assert actors[13].frame==0 and all(a.flags&2 for a in actors[15:17])
+        evidence['settle']='Both towers, edge and center offsets, six poses, vapor fade, caption hold'
         # Native celebration lasts exactly 120 engine updates, then returns.
         memory[index['phase']]=7;memory[index['timer']]=0
         peak=0;visible_samples=0
         for frame in range(120):
             dll.starship_update()
             if frame<119: assert memory[index['phase']]==7
-            scanlines=[(2 if 32<=row<80 else 0)+(6 if 40<=row<56 else 0) for row in range(144)]
+            scanlines=[(4 if 20<=row<116 else 0)+(6 if 43<=row<59 else 0) for row in range(144)]
             for banana in actors[1:13]:
                 if banana.flags&2:continue
                 visible_samples+=1

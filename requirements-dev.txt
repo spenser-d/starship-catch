@@ -1,2 +1,3 @@
 # Artwork and native resource generators
 Pillow
+numpy

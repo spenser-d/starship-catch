@@ -11,6 +11,15 @@ FAILURE_REASONS = {
     4: 'EARLY CLOSURE', 5: 'LATE CLOSURE', 6: 'MISSED THE TOWER',
     7: 'OUT OF BOUNDS',
 }
+FAILURE_TIPS = {
+    1: 'STOP AT THE ARMS',
+    2: 'SLOW DOWN WITH A',
+    3: 'CENTER AIM EARLY',
+    4: 'LET GO OF B',
+    5: 'LINE UP SOONER',
+    6: 'FOLLOW AIM',
+    7: 'STAY NEAR CENTER',
+}
 
 
 def compare(name, op, value, yes, no=None):
@@ -53,9 +62,13 @@ def menu(name, options):
     return E('EVENT_MENU', args)
 
 
-def beep(pitch=5, duration=0.08):
-    return E('EVENT_SOUND_PLAY_EFFECT', {'type': 'beep', 'pitch': pitch,
-        'duration': duration, 'wait': False, 'priority': 'medium'})
+def sound(name, key=None):
+    args = {'type': uid('sound-' + name), 'priority': 'medium', 'wait': False}
+    if key is None:
+        return E('EVENT_SOUND_PLAY_EFFECT', args)
+    # Added cues have named IDs to keep the generated IDs of existing
+    # scripts stable. Mirrored scenes receive their normal copy-specific IDs.
+    return {'id': uid('cue-' + key), 'command': 'EVENT_SOUND_PLAY_EFFECT', 'args': args}
 
 
 def text_settings():
@@ -64,35 +77,34 @@ def text_settings():
 
 
 def title_script():
+    from title_art import ROW_Y
+    from common import pos, show
+    selector=uid('selector')
     instructions = [text([
-        'L/R: MOVE SIDEWAYS\nRELEASE: STOP DRIFT\nHOLD A: SLOW DOWN',
-        '10% RETURN RESERVE\nFALL TOWARD TOWER\nA SLOWS DESCENT',
-        'NORMAL: AUTO ARMS\nFOLLOW CATCH PATH\nARMS TRACK DESCENT',
-        'HARD: AUTO + B\nB: FORCE ARMS SHUT\nRELEASE: AUTO ARMS',
-        'AIM ALONG THE ARMS\nBRAKE BEFORE CATCH\nPERFECT = BANANAS!']),
+        'L/R: STEER\nLET GO TO BRAKE\nHOLD A: SLOW FALL',
+        'CENTER AIM MARKER\nIN THE BLUE GATE\nARMS AUTO-CLOSE',
+        'BAR: FUEL RESERVE\nSTART AT 10% FUEL\nSAVE A FULL BLOCK',
+        'DOWN ARROW: SPEED\nGOLD: HIGH SPEED\nBLUE: GENTLE',
+        'HARD: CATCH AT 30\nOR SLOWER\nB: FORCE ARMS SHUT',
+        'AIM FOR THE ARMS\nSTOP SIDE DRIFT\nPERFECT = BANANAS!']),
         transition('title')]
     # Native EVENT_MENU accepts only A. This small editable selector accepts
     # Start too, with one selection per directional press.
-    choices = ['NORMAL - AUTO', 'HARD - PRECISE', 'HOW TO FLY']
-    redraw = [compare('choice', '==', index + 1, [E('EVENT_TEXT', {'text': '\n'.join(
-        ('> ' if index == row else '  ') + label
-        for row, label in enumerate(choices)) + '\n\nSTART / A: LAUNCH',
-        'closeWhen': 'notModal', 'minHeight': 7, 'maxHeight': 7,
-        'showFrame': True, 'clearPrevious': True})])
-        for index in range(len(choices))]
+    redraw = [compare('choice','==',index+1,[pos(selector,15,y)])
+              for index,y in enumerate(ROW_Y)]
     navigate = [compare('input_latch', '==', 0, [
-        inp(['up'], [mathv('choice', '({choice}+1)%3+1'), setv('input_latch', 1)] + redraw,
-            [inp(['down'], [mathv('choice', '{choice}%3+1'), setv('input_latch', 1)] + redraw)])]),
+        inp(['up'], [sound('cursor', 'up'), mathv('choice', '({choice}+1)%3+1'), setv('input_latch', 1)] + redraw,
+            [inp(['down'], [sound('cursor', 'down'), mathv('choice', '{choice}%3+1'), setv('input_latch', 1)] + redraw)])]),
         inp(['up', 'down'], [], [setv('input_latch', 0)]),
         inp(['a', 'start'], [setv('phase', 1)]), wait(1)]
     return [setv('phase', 0), overlay_hide(), text_settings(), hide('player'),
-            setv('entry_pending', 0), setv('choice', 1), setv('input_latch', 0), overlay(11)] + redraw + release_gate() + [
+            setv('entry_pending', 0), setv('choice', 1), setv('input_latch', 0), show(selector), sound('signal', 'title')] + redraw + release_gate() + [
             loop_condition({'type': 'eq', 'valueA': var('phase'), 'valueB': num(0)}, navigate),
             compare('choice', '==', 3, instructions),
             compare('choice', '==', 2, [setv('mode', 1)], [setv('mode', 0)]),
             E('EVENT_RNG_SEED'),
             E('EVENT_SET_VALUE',{'variable':V['tower_side'],'value':{'type':'rnd','value':num(2)}}),
-            setv('entry_pending', 1), setv('phase', 1), transition('intro_orbit',1)]
+            setv('entry_pending', 1), setv('phase', 1), sound('orbit', 'launch'), transition('intro_orbit',1)]
 
 
 def hud_init():
@@ -121,10 +133,14 @@ def banana_burst(count=BANANA_COUNT):
 
 
 def _secure_animation():
-    # The secured scene retains the real catch x on a ship actor; the closed
-    # foreground arm stays in front of it, with rear structure in the background.
-    return [hide('exhaust'), beep(4),
-            overlay(15), draw('SHIP SECURED\nENGINES OFF\nCATCH CONFIRMED'), wait(20)]
+    # The bottom caption is painted into the close-up. Wait for the swing
+    # and two vapor trails before the existing celebration or results gate.
+    tick={'id':uid('settle-wait'),'command':'EVENT_WAIT',
+          'args':{'units':'frames','frames':num(1)}}
+    panel={'id':uid('settle-panel'),'command':'EVENT_OVERLAY_SHOW',
+           'args':{'color':'black','x':0,'y':15}}
+    return [overlay_hide(),sound('secured'),setv('timer',0),setv('phase',9),
+            loop_condition({'type':'eq','valueA':var('phase'),'valueB':num(9)},[tick]),panel]
 
 
 def catch_results_gate():
@@ -141,19 +157,29 @@ def catch_results_gate():
             inp(['a'],[setv('input_latch',1)]),wait(1)])] + release_gate(('a',))
 
 
+def score_breakdown():
+    # Raw points avoid rounding each component separately.
+    return E('EVENT_TEXT', {'text': '\n'.join([
+        'CAUGHT ' + value('score_percent') + '%',
+        'BEST   ' + value('best_percent') + '%',
+        'AIM      %D3' + value('align_score') + '/400',
+        'SOFTNESS %D3' + value('soft_score') + '/400',
+        'FUEL     %D3' + value('fuel_score') + '/200',
+        'A: CONTINUE']), 'minHeight': 8, 'maxHeight': 8, 'textHeight': 6})
+
+
 def results():
-    failure = [E('EVENT_SOUND_PLAY_EFFECT', {'type': 'crash', 'duration': 0.15,
-                'priority': 'medium', 'wait': False}),
+    failure = [sound('miss'),
                overlay(15), draw('CATCH FAILED\nCHECK YOUR APPROACH\nTRY AGAIN')]
     for reason, label in FAILURE_REASONS.items():
         failure.append(compare('reason', '==', reason,
             [draw('CATCH FAILED\n' + label + '\nTRY AGAIN')]))
-    perfect = [draw('PERFECT CATCH!\n100% / GO BANANAS!\nSHIP SECURED'), beep(7, 0.15)] + banana_burst()
-    score_line = 'SCORE ' + value('score_percent') + '% BEST' + value('best_percent') + '%'
-    failure_summary = [text('CATCH FAILED\n' + score_line + '\nA: CONTINUE')]
+    perfect = [draw('PERFECT CATCH!\n100% / GO BANANAS!\nSHIP SECURED'), sound('perfect')] + banana_burst()
+    best_line = 'BEST ' + value('best_percent') + '%  A: NEXT'
+    failure_summary = [text('CATCH FAILED\nCHECK YOUR AIM\n' + best_line)]
     for reason, label in reversed(list(FAILURE_REASONS.items())):
         failure_summary = [compare('reason', '==', reason,
-            [text(label + '\n' + score_line + '\nA: CONTINUE')], failure_summary)]
+            [text(label + '\n' + FAILURE_TIPS[reason] + '\n' + best_line)], failure_summary)]
     return [hide('exhaust'), text_settings(),
             compare('outcome', '==', 1, _secure_animation() + [
                 compare('score', '==', 1000, perfect)] + catch_results_gate(), failure),
@@ -162,8 +188,7 @@ def results():
                     [mathv('best_percent', '{best_normal}/10')]),
             mathv('score_percent', '{score}/10'), overlay_hide(),
             compare('outcome', '==', 1,
-                [text('CAUGHT ' + value('score_percent') + '%\nBEST  ' + value('best_percent') + '%\nA: CONTINUE')],
-                failure_summary),
+                [score_breakdown()], failure_summary),
             menu('choice', ['RETRY', 'MAIN MENU']),
             compare('choice', '==', 1, [transition('flight')], [transition('title')])]
 

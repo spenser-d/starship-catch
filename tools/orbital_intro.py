@@ -9,7 +9,7 @@ import json,math
 from PIL import Image
 from common import E,uid,num,setv,wait,pos,show,hide,transition,iff,mathv
 from build_art import Canvas,SRC,T,base
-from opening_design import hull,plume,engine_offset,ANGLES
+from opening_design import hull,plume,engine_offset,ANGLES,ORBIT_END
 import opening_assets as assets
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -34,48 +34,59 @@ def entry_bridge():
     The catch world and its geometry are untouched.
     """
     entry=Image.open(assets.ART/'native/intro_entry-source.png').convert('RGBA')
-    sky=Image.open(assets.ART/'native/opening_flight-source.png').convert('RGBA')
+    from coastal_art import flight_plate, cloud, fit_patterns
+    sky=Image.new('RGBA',(160,144))
+    sky.putdata(flight_plate().p)
     out=Image.new('RGBA',(160,FLIGHT_PLATE_Y+144),SRC[0])
     out.paste(entry,(0,0));out.paste(sky,(0,FLIGHT_PLATE_Y))
     remap=(0,0,1,2,4,5,6)
     slots=[remap[slot] for slot in assets.get_manifest()['backgrounds']['intro_entry']['tile_colors']]
     slots += [3]*(20*((out.height-144)//8))
-    edges=(96,104,96,88,96,104,112,104,96,88)*2
-    for tx,edge in enumerate(edges):
+    # Vary the cloud height continuously. A single pale band hides the
+    # perspective change, with rippled blue folds on the exit side.
+    peaks=(98,95,91,94,100,101,109,111,109,105,104,97,91,90,87,92,94,100,101,99,95)
+    for tx in range(20):
+        edge=min(peaks[tx:tx+2])//8*8
         for ty in range(edge//8,FLIGHT_PLATE_Y//8):slots[ty*20+tx]=3
         for x in range(tx*8,tx*8+8):
-            bottom=144+(tx%3-1)*4
-            for y in range(edge,FLIGHT_PLATE_Y):
-                color=SRC[3] if y<bottom-4 else (SRC[2] if y<bottom else SRC[0])
+            crest=peaks[tx]+round((peaks[tx+1]-peaks[tx])*(x%8)/8)
+            crest+=(0,0,0,1,1,0,0,0)[x%8]
+            bottom=144+round(9*math.cos(x/18))+(0,0,1,1,1,2,1,0)[x%8]
+            for y in range(edge,bottom):
+                color=SRC[3]
+                if y<crest:color=SRC[0]
+                elif y<crest+2:color=SRC[2]
+                elif y>=bottom-3:color=SRC[1]
+                elif y>=bottom-8:color=SRC[2]
                 out.putpixel((x,y),color)
-    # Keep the exact live plate, while sharing a few similar Earth-texture
-    # cells. Reserve64 background patterns for the engine's font/window tiles.
-    # Greedy weighted error chooses the least visible whole-cell substitutions.
-    from collections import Counter
-    source_to_index={color:i for i,color in enumerate(SRC)}
-    cells=[tuple(source_to_index[c] for c in out.crop((x,y,x+8,y+8)).getdata())
-           for y in range(0,out.height,8) for x in range(0,160,8)]
-    counts=Counter(cells);protected=set(cells[FLIGHT_PLATE_Y//8*20:])
-    neighbors={cell:sorted((sum((a-b)**2 for a,b in zip(cell,p)),p)
-                          for p in counts if p!=cell)
-               for cell in counts if cell not in protected}
-    while len(counts)>310:
-        best=None
-        for cell,count in counts.items():
-            if cell in protected:continue
-            distance,other=next((d,p) for d,p in neighbors[cell] if p in counts)
-            error=count*distance
-            if best is None or error<best[0]:best=(error,cell,other)
-        _,cell,other=best
-        cells=[other if p==cell else p for p in cells]
-        counts[other]+=counts.pop(cell)
-    for i,cell in enumerate(cells):
-        x,y=(i%20)*8,(i//20)*8
-        tile=Image.new('RGBA',(8,8));tile.putdata([SRC[c] for c in cell]);out.paste(tile,(x,y))
+    edge_layer=Canvas(160,144)
+    for x,y,w,h in [(-24,13,64,10),(87,7,81,11),(35,24,74,11),
+                      (-29,39,94,17),(67,32,113,20),(90,65,84,12),(-18,86,96,17),(9,108,29,6)]:
+        cloud(edge_layer,x,y,w,h)
+    for i,c in enumerate(edge_layer.p):
+        if c!=T:out.putpixel((i%160,120+i//160),c)
+    # Give the live viewport an exact match at the scene boundary.
+    native=Canvas(160,out.height)
+    native.p=list(out.getdata())
+    sky_rows=range(FLIGHT_PLATE_Y//8*20,out.height//8*20)
+    out.putdata(fit_patterns(native,340,important=sky_rows).p)
     assert out.crop((0,FLIGHT_PLATE_Y,160,out.height)).tobytes()==sky.tobytes()
     out.save(ROOT/'assets/backgrounds/intro_entry.png')
     out.transpose(Image.Transpose.FLIP_LEFT_RIGHT).save(ROOT/'assets/backgrounds/intro_entry_right.png')
-    sky.save(ROOT/'assets/tilesets/descent_sky.png')
+    # Common tilesets are loaded verbatim before compiler auto-flipping.
+    # Include each orientation group once to keep both banks clear of OBJs.
+    prefix=Image.new('RGBA',sky.size,SRC[0])
+    seen=set()
+    for y in range(0,144,8):
+        for x in range(0,160,8):
+            tile=sky.crop((x,y,x+8,y+8))
+            key=min([tile.tobytes()]+[tile.transpose(f).tobytes()
+                    for f in (Image.Transpose.FLIP_LEFT_RIGHT,
+                              Image.Transpose.FLIP_TOP_BOTTOM,Image.Transpose.ROTATE_180)])
+            if key not in seen:
+                prefix.paste(tile,(x,y))
+                seen.add(key)
+    prefix.save(ROOT/'assets/tilesets/descent_sky.png')
     return out,slots
 
 def track_center(step):
@@ -84,8 +95,13 @@ def track_center(step):
     t=(step-32)/31
     return round(96+24*t),round(43-3*t)
 
-def pose_index(step):return min(POSES-1,round(step*(POSES-1)/(N_STEPS-1)))
-def burning(step):return (8<=step<20 or 42<=step<60) and step%4<2
+def pose_index(step):
+    if step<32:return round(ORBIT_END*step/31)
+    return ORBIT_END+round(4*min(1,(step-32)/22))
+def burning(step):return 8<=step<20 and step%4<2
+
+# Only the six lit orbital frames need independent flame patterns.
+BURNS=[step for step in range(32) if burning(step)]
 
 def ship_pose(pose=0,burn=False):
     # burn is retained for old review callers; exhaust has its own palette/actor.
@@ -142,10 +158,10 @@ def preview_frame(step):
 def build():
     manifest=assets.get_manifest()
     ship_frames=[ship_pose(i) for i in range(POSES)]
-    plume_frames=[plume(Canvas,SRC,i,f) for f in range(2) for i in range(POSES)]
-    ships=base.horizontal(ship_frames);plumes=base.horizontal(plume_frames)
+    plume_frames=[plume(Canvas,SRC,pose_index(step),step%2) for step in BURNS]
+    ships=base.horizontal(ship_frames[:ORBIT_END+1]);plumes=base.horizontal(plume_frames)
     base.chromakey(ships).save('assets/sprites/orbit_ship.png')
-    base.chromakey(base.horizontal([ship_frames[-1]]+ship_frames[4:-1])).save('assets/sprites/entry_ship.png')
+    base.chromakey(base.horizontal([ship_frames[-1]]+ship_frames[ORBIT_END:-1])).save('assets/sprites/entry_ship.png')
     base.chromakey(plumes).save('assets/sprites/orbit_plume.png')
     render_sprite(ships).scale(3).save('art-source/opening-keyframes/ship-poses-3x.png')
     render_sprite(plumes,True).scale(3).save('art-source/opening-keyframes/plume-poses-3x.png')
@@ -173,7 +189,8 @@ def build():
     ex=Image.open(ROOT/'assets/sprites/orbit_plume.png').convert('RGBA')
     report={'kind':'Authored native source study; not emulator evidence.','poses':list(ANGLES),
        'duration_nominal_frames':N_STEPS*HOLD_FRAMES,'backgrounds':manifest['backgrounds'],
-       'ship_frame_size':[48,48],'ship_frame_count':POSES,'plume_frame_count':POSES*2,
+       'ship_frame_size':[48,48],'ship_frame_count':POSES,'orbit_frame_count':ORBIT_END+1,
+       'plume_frame_count':len(BURNS),'plume_steps':BURNS,
        'ship_sparse_objects':sparse_counts(sp,48,48),'plume_sparse_objects':sparse_counts(ex,48,48),
        'flight_handoff':{'center':[120,40],'source_origin':[112,16],'pivot':[8,24]},
        'palettes':PALETTES,'source':'Three approved opening keyframes, rebuilt into source-shade PNGs and native animation polygons.'}
@@ -199,10 +216,10 @@ def script(stage='orbit'):
             # already occupies exactly the live camera's VRAM map rows.
             scroll=round(240*step/159) if step<=159 else 240+round((step-159)/32*16)
             x=round(96+24*t);y=round(43-3*t)
-            pose=min(POSES-1,4+round(min(1,t/0.7)*4))
+            pose=ORBIT_END+round(4*min(1,t/0.7))
             events += [setv('px',x-24),iff('tower_side','==',1,[setv('px',160-x-24)]),
                 pos('player','px',scroll+y-24),
-                E('EVENT_ACTOR_SET_FRAME',{'actorId':'player','frame':num(0 if pose==POSES-1 else pose-3)}),
+                E('EVENT_ACTOR_SET_FRAME',{'actorId':'player','frame':num(0 if pose==POSES-1 else pose-ORBIT_END+1)}),
                 E('EVENT_CAMERA_SET_POSITION',{'x':num(0),'y':num(scroll),'units':'pixels'}),wait(1)]
         # No black fade, hidden-ship frame, or position reset at the match cut.
         def match_cut(name):
@@ -221,7 +238,7 @@ def script(stage='orbit'):
                    pos(SHIP_ACTOR_ID,'px',y-24),E('EVENT_ACTOR_SET_FRAME',{'actorId':SHIP_ACTOR_ID,'frame':num(frame)})]
         dx,dy=engine_offset(frame)
         events += [mathv('px','{px}+'+str(dx)),pos(PLUME_ACTOR_ID,'px',y+dy-24),
-                   E('EVENT_ACTOR_SET_FRAME',{'actorId':PLUME_ACTOR_ID,'frame':num(frame+(POSES if step%2 else 0))}),
+                   E('EVENT_ACTOR_SET_FRAME',{'actorId':PLUME_ACTOR_ID,'frame':num(BURNS.index(step) if burning(step) else 0)}),
                    show(PLUME_ACTOR_ID) if burning(step) else hide(PLUME_ACTOR_ID),wait(HOLD_FRAMES)]
     return events+[hide(PLUME_ACTOR_ID),transition('intro_entry',1)]
 

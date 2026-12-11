@@ -7,6 +7,7 @@
 #else
 #include "states/starship.h"
 #include "states/starship_hud.h"
+#include "states/starship_sound.h"
 #include "actor.h"
 #include "camera.h"
 #include "input.h"
@@ -15,6 +16,8 @@
 #include "data_manager.h"
 #include "data/game_globals.h"
 #endif
+
+#include "states/starship_limits.h"
 
 #define M(NAME) script_memory[VAR_##NAME]
 #define REAR (actors + 1)
@@ -25,8 +28,6 @@
 /* Flight positions use 1/16px. Keep the 16x48 hull above the 24px HUD. */
 #define FLIGHT_MAX_X (144 * 16)
 #define FLIGHT_MAX_Y (504 * 16)
-#define CATCH_SPAN_LEFT (52 * 16)
-#define CATCH_SPAN_RIGHT (72 * 16)
 
 static INT16 flight_abs(INT16 value) { return value < 0 ? -value : value; }
 static INT16 flight_clamp(INT16 value, INT16 low, INT16 high) {
@@ -65,7 +66,7 @@ static void flight_secure(void) {
     M(ALIGN_SCORE) = flight_clamp(400 - penalty * 6, 0, 400);
     penalty = 0;
     if (M(ABS_VX) > 1) penalty += (M(ABS_VX) - 1) * 50;
-    if (M(VY) > 2) penalty += (M(VY) - 2) * 40;
+    if (M(VY) > SOFT_VY) penalty += (M(VY) - SOFT_VY) * 40;
     M(SOFT_SCORE) = flight_clamp(400 - penalty, 0, 400);
     M(FUEL_SCORE) = M(FUEL) >= 36 ? 200 : M(FUEL) * 50 / 9;
     M(SCORE) = M(ALIGN_SCORE) + M(SOFT_SCORE) + M(FUEL_SCORE);
@@ -88,6 +89,32 @@ static void flight_visible(actor_t *actor) {
     actor->flags &= ~(ACTOR_FLAG_HIDDEN | ACTOR_FLAG_DISABLED);
     if (!(actor->flags & ACTOR_FLAG_ACTIVE)) activate_actor(actor);
 }
+
+#ifndef STARSHIP_HOST_TEST
+static void coastal_mist(void) {
+    UBYTE i, drift;
+    actor_t *wisp;
+    INT16 x, y;
+    if (actors_len < 21) return;
+    /* Separate 8x16 rows below the moving jaws. Each can share its
+     * scanlines with the hull and exhaust without dropping objects. */
+    for (i = 0; i < 2; ++i) {
+        wisp = actors + 19 + i;
+        y = i ? 516 : 496;
+        if (y > M(CAM_Y) + 32) {
+            wisp->flags |= ACTOR_FLAG_HIDDEN;
+            continue;
+        }
+        drift = (UBYTE)(sys_time + (i ? 48 : 0));
+        if (drift > 127) drift = 255 - drift;
+        x = i ? 128 - (drift >> 2) : 4 + (drift >> 1);
+        wisp->pos.x = (M(TOWER_SIDE) ? 128 - x : x) * 32;
+        wisp->pos.y = y * 32;
+        wisp->anim_tick = 255;
+        flight_visible(wisp);
+    }
+}
+#endif
 
 static void flight_render(void) {
     UBYTE stage, ship_frame;
@@ -163,8 +190,56 @@ static void flight_render(void) {
     M(SCORE_PERCENT) = M(SCORE) / 10;
     M(BEST_PERCENT) = (M(MODE) == 0 ? M(BEST_NORMAL) : M(BEST_HARD)) / 10;
 #ifndef STARSHIP_HOST_TEST
+    coastal_mist();
     starship_hud_update();
 #endif
+}
+
+/* The close-up magnifies the hull, keeping the actual miss from catch
+ * center in pixels. The screen is reflected only for the opposite tower. */
+static INT16 catch_center(void) {
+    INT16 x = (M(X) >> 4) + 36;
+    return M(TOWER_SIDE) ? 160 - x : x;
+}
+
+static void settle_update(void) {
+    static const UBYTE sway[] = {2,2,3,1,0,4,5,5,4,0,1,1,0,4,0,0};
+    static const UBYTE pan[] = {8,7,6,5,4,3,2,2,1,1,0};
+    UBYTE age, i, t;
+    INT16 x;
+    actor_t *hull, *beam, *puff;
+    age = M(TIMER);
+    hull = actors + 13;
+    beam = actors + 14;
+    if (!age) {
+        /* Same activation order as the approach. The beam covers the
+         * attachment points even when the ship is at a span edge. */
+        deactivate_actor(beam);
+        deactivate_actor(hull);
+        flight_visible(beam);
+        flight_visible(hull);
+    }
+    camera_y = (312 - (age < 40 ? pan[age >> 2] : 0)) * 32;
+    hull->pos.x = (catch_center() - 16) * 32;
+    hull->pos.y = (age < 4 ? 258 : age < 9 ? 259 : age < 15 ? 261 : 260) * 32;
+    hull->frame = hull->frame_start + sway[age >> 3];
+    hull->anim_tick = 255;
+    for (i = 0; i < 2; ++i) {
+        puff = actors + 15 + i;
+        t = age - (i ? 22 : 0);
+        if (t >= 50) {
+            puff->flags |= ACTOR_FLAG_HIDDEN;
+            continue;
+        }
+        x = (i ? 12 : 4) + (t >> 1);
+        if (M(TOWER_SIDE)) x = -x;
+        puff->pos.x = (catch_center() - 12 + x) * 32;
+        puff->pos.y = ((i ? 315 : 342) - (t >> 2)) * 32;
+        puff->frame = puff->frame_start + t / 10;
+        puff->anim_tick = 255;
+        flight_visible(puff);
+    }
+    if (++M(TIMER) >= 120) M(PHASE) = 3;
 }
 
 /* The secured scene keeps its ship and foreground arm as objects so capture
@@ -186,7 +261,7 @@ static UBYTE banana_admit(INT16 y) {
 
 static void banana_update(void) {
     UBYTE i;
-    INT16 age, horizontal, x, y;
+    INT16 age, horizontal, x, y, center;
     actor_t *banana;
 #ifndef STARSHIP_HOST_TEST
     static UWORD burst_start;
@@ -196,9 +271,12 @@ static void banana_update(void) {
     if (!M(TIMER)) burst_start = sys_time;
     M(TIMER) = (UWORD)(sys_time - burst_start);
 #endif
+    center = catch_center();
+    /* At rest the hull uses 22 objects and the beam uses six. The 12
+     * remaining slots can be used where their 16 rows still have room. */
     for (i = 0; i != 144; ++i)
-        banana_scanlines[i] = (i >= 32 && i < 80 ? 2 : 0) +
-                             (i >= 40 && i < 56 ? 6 : 0);
+        banana_scanlines[i] = (i >= 20 && i < 116 ? 4 : 0) +
+                             (i >= 43 && i < 59 ? 6 : 0);
     for (i = 0; i != 12; ++i) {
         banana = actors + i + 1;
         age = M(TIMER) - (INT16)i * 3;
@@ -208,8 +286,8 @@ static void banana_update(void) {
         }
         horizontal = (INT16)(3 + i % 4);
         if (!(i & 1)) horizontal = -horizontal;
-        x = (M(TOWER_SIDE) ? (FLIGHT_MAX_X - M(X)) / 16 : M(X) / 16) + 8 + horizontal * age / 4;
-        y = 285 - age * (10 + i % 3) / 4 + age * age / 18;
+        x = center + horizontal * age / 4;
+        y = 267 - age * (10 + i % 3) / 4 + age * age / 18;
         if (x < 1 || x > 150 || y < 240 || y > 352 || !banana_admit(y)) {
             banana->flags |= ACTOR_FLAG_HIDDEN;
         } else {
@@ -235,6 +313,7 @@ void starship_init(void) BANKED {
     UBYTE i;
     /* Scene initialization scripts own every gameplay variable. */
 #ifndef STARSHIP_HOST_TEST
+    flight_sound_init();
     /* PLAYER is the renderer's active-list tail sentinel. Keep the hidden
      * player pinned so scrolling cannot disable it and break the next scene's
      * actor activation chain (including the celebration particles). */
@@ -275,8 +354,12 @@ void starship_update(void) BANKED {
     UBYTE thrust, left, right;
     player_moving = FALSE;
     #ifndef STARSHIP_HOST_TEST
-    if (M(PHASE) != 2 && M(PHASE) != 8) starship_hud_clear_indicator();
+    if (M(PHASE) != 2 && M(PHASE) != 8) {
+        starship_hud_clear_indicator();
+        if (M(PHASE) == 6) flight_sound_stop();
+    }
     #endif
+    if (M(PHASE) == 9) { settle_update(); return; }
     if (M(PHASE) == 7) { banana_update(); return; }
     if (M(PHASE) == 8) {
         /* One continuous camera: finish the entry at the live descent speed,
@@ -393,10 +476,14 @@ void starship_update(void) BANKED {
         if (dx > 96 || (M(MODE) != 0 && flight_abs(tilt) > 1)) flight_fail(3);
         /* Normal grades an aligned rough catch through the softness score.
          * Hard retains the physical impact limits and manual arm timing. */
-        else if (M(MODE) != 0 && (vy > 8 || abs_vx > 6)) flight_fail(2);
+        else if (M(MODE) != 0 && (vy > HARD_MAX_VY || abs_vx > 6)) flight_fail(2);
         else if (arms < 24) flight_fail(5);
         else flight_secure();
     }
 
     flight_render();
+#ifndef STARSHIP_HOST_TEST
+    if (M(PHASE) == 2) flight_sound_update();
+    else flight_sound_stop();
+#endif
 }

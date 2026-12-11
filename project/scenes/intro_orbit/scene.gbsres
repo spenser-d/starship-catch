@@ -23,11 +23,11 @@
     "default-ui"
   ],
   "spritePaletteIds": [
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "dd5b604d-e22f-57bf-8e14-3f774e67d381",
     "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
     "b278d1d0-74fa-5519-9663-02406f33221d",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "8adc599d-b3bc-57fa-8338-facb601ac618",
+    "d2912614-7ab9-5367-bcc1-db65631b36d0",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"
@@ -281,7 +281,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 9
+          "value": 0
         }
       }
     },
@@ -362,7 +362,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 0
+          "value": 1
         }
       }
     },
@@ -385,7 +385,7 @@
         },
         "y": {
           "type": "number",
-          "value": 11
+          "value": 12
         },
         "units": "pixels"
       }
@@ -478,7 +478,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 0
+          "value": 1
         }
       }
     },
@@ -501,7 +501,7 @@
         },
         "y": {
           "type": "number",
-          "value": 11
+          "value": 12
         },
         "units": "pixels"
       }
@@ -513,7 +513,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 9
+          "value": 0
         }
       }
     },
@@ -594,7 +594,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -617,7 +617,7 @@
         },
         "y": {
           "type": "number",
-          "value": 15
+          "value": 14
         },
         "units": "pixels"
       }
@@ -629,7 +629,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 0
         }
       }
     },
@@ -710,7 +710,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -733,7 +733,7 @@
         },
         "y": {
           "type": "number",
-          "value": 15
+          "value": 14
         },
         "units": "pixels"
       }
@@ -745,7 +745,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 10
+          "value": 0
         }
       }
     },
@@ -826,7 +826,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       }
     },
@@ -849,7 +849,7 @@
         },
         "y": {
           "type": "number",
-          "value": 16
+          "value": 15
         },
         "units": "pixels"
       }
@@ -861,7 +861,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 0
         }
       }
     },
@@ -942,7 +942,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 3
         }
       }
     },
@@ -977,7 +977,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 10
+          "value": 0
         }
       }
     },
@@ -1058,7 +1058,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 3
         }
       }
     },
@@ -1093,7 +1093,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 0
         }
       }
     },
@@ -1174,7 +1174,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 3
         }
       }
     },
@@ -1209,7 +1209,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 10
+          "value": 1
         }
       }
     },
@@ -1290,7 +1290,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 4
         }
       }
     },
@@ -1299,7 +1299,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+21"
+        "expression": "$13$+20"
       }
     },
     {
@@ -1313,7 +1313,7 @@
         },
         "y": {
           "type": "number",
-          "value": 17
+          "value": 18
         },
         "units": "pixels"
       }
@@ -1325,7 +1325,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 0
         }
       }
     },
@@ -1406,7 +1406,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 1
+          "value": 4
         }
       }
     },
@@ -1415,7 +1415,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+21"
+        "expression": "$13$+20"
       }
     },
     {
@@ -1429,7 +1429,7 @@
         },
         "y": {
           "type": "number",
-          "value": 17
+          "value": 18
         },
         "units": "pixels"
       }
@@ -1441,7 +1441,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 10
+          "value": 0
         }
       }
     },
@@ -1522,7 +1522,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 5
         }
       }
     },
@@ -1531,7 +1531,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+19"
+        "expression": "$13$+20"
       }
     },
     {
@@ -1545,7 +1545,7 @@
         },
         "y": {
           "type": "number",
-          "value": 21
+          "value": 20
         },
         "units": "pixels"
       }
@@ -1638,7 +1638,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 5
         }
       }
     },
@@ -1647,7 +1647,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+19"
+        "expression": "$13$+20"
       }
     },
     {
@@ -1661,7 +1661,7 @@
         },
         "y": {
           "type": "number",
-          "value": 22
+          "value": 21
         },
         "units": "pixels"
       }
@@ -1673,7 +1673,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 11
+          "value": 3
         }
       }
     },
@@ -1754,7 +1754,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 5
         }
       }
     },
@@ -1763,7 +1763,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+19"
+        "expression": "$13$+20"
       }
     },
     {
@@ -1777,7 +1777,7 @@
         },
         "y": {
           "type": "number",
-          "value": 22
+          "value": 21
         },
         "units": "pixels"
       }
@@ -1789,7 +1789,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 0
         }
       }
     },
@@ -1870,7 +1870,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 6
         }
       }
     },
@@ -1905,7 +1905,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 11
+          "value": 0
         }
       }
     },
@@ -1986,7 +1986,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 6
         }
       }
     },
@@ -2021,7 +2021,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 4
         }
       }
     },
@@ -2102,7 +2102,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 7
         }
       }
     },
@@ -2125,7 +2125,7 @@
         },
         "y": {
           "type": "number",
-          "value": 23
+          "value": 24
         },
         "units": "pixels"
       }
@@ -2137,7 +2137,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 11
+          "value": 5
         }
       }
     },
@@ -2218,7 +2218,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 7
         }
       }
     },
@@ -2241,7 +2241,7 @@
         },
         "y": {
           "type": "number",
-          "value": 23
+          "value": 24
         },
         "units": "pixels"
       }
@@ -2253,7 +2253,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 0
         }
       }
     },
@@ -2334,7 +2334,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 2
+          "value": 7
         }
       }
     },
@@ -2357,7 +2357,7 @@
         },
         "y": {
           "type": "number",
-          "value": 24
+          "value": 25
         },
         "units": "pixels"
       }
@@ -2369,7 +2369,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 11
+          "value": 0
         }
       }
     },
@@ -2450,7 +2450,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 8
         }
       }
     },
@@ -2459,7 +2459,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+17"
+        "expression": "$13$+18"
       }
     },
     {
@@ -2473,7 +2473,7 @@
         },
         "y": {
           "type": "number",
-          "value": 28
+          "value": 27
         },
         "units": "pixels"
       }
@@ -2485,7 +2485,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 0
         }
       }
     },
@@ -2566,7 +2566,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 8
         }
       }
     },
@@ -2575,7 +2575,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+17"
+        "expression": "$13$+18"
       }
     },
     {
@@ -2589,7 +2589,7 @@
         },
         "y": {
           "type": "number",
-          "value": 28
+          "value": 27
         },
         "units": "pixels"
       }
@@ -2601,7 +2601,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 12
+          "value": 0
         }
       }
     },
@@ -2682,7 +2682,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 9
         }
       }
     },
@@ -2717,7 +2717,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 0
         }
       }
     },
@@ -2798,7 +2798,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 9
         }
       }
     },
@@ -2833,7 +2833,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 12
+          "value": 0
         }
       }
     },
@@ -2914,7 +2914,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 9
         }
       }
     },
@@ -2949,7 +2949,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 0
         }
       }
     },
@@ -3030,7 +3030,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 10
         }
       }
     },
@@ -3053,7 +3053,7 @@
         },
         "y": {
           "type": "number",
-          "value": 29
+          "value": 30
         },
         "units": "pixels"
       }
@@ -3065,7 +3065,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 12
+          "value": 0
         }
       }
     },
@@ -3146,7 +3146,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 10
         }
       }
     },
@@ -3169,7 +3169,7 @@
         },
         "y": {
           "type": "number",
-          "value": 30
+          "value": 31
         },
         "units": "pixels"
       }
@@ -3181,7 +3181,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 0
         }
       }
     },
@@ -3262,7 +3262,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 3
+          "value": 10
         }
       }
     },
@@ -3285,7 +3285,7 @@
         },
         "y": {
           "type": "number",
-          "value": 30
+          "value": 31
         },
         "units": "pixels"
       }
@@ -3297,7 +3297,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 12
+          "value": 0
         }
       }
     },
@@ -3378,7 +3378,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 11
         }
       }
     },
@@ -3387,7 +3387,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+15"
+        "expression": "$13$+16"
       }
     },
     {
@@ -3401,7 +3401,7 @@
         },
         "y": {
           "type": "number",
-          "value": 33
+          "value": 32
         },
         "units": "pixels"
       }
@@ -3413,7 +3413,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 0
         }
       }
     },
@@ -3494,7 +3494,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 11
         }
       }
     },
@@ -3503,7 +3503,7 @@
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "13",
-        "expression": "$13$+15"
+        "expression": "$13$+16"
       }
     },
     {
@@ -3517,7 +3517,7 @@
         },
         "y": {
           "type": "number",
-          "value": 33
+          "value": 32
         },
         "units": "pixels"
       }
@@ -3529,7 +3529,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 13
+          "value": 0
         }
       }
     },
@@ -3610,7 +3610,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 12
         }
       }
     },
@@ -3645,7 +3645,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 0
         }
       }
     },
@@ -3726,7 +3726,7 @@
         "actorId": "9fc870a7-cc02-5550-b090-984226d52ebd",
         "frame": {
           "type": "number",
-          "value": 4
+          "value": 12
         }
       }
     },
@@ -3761,7 +3761,7 @@
         "actorId": "b9e2f71e-3771-5c4c-be8c-77fec5d9f476",
         "frame": {
           "type": "number",
-          "value": 13
+          "value": 0
         }
       }
     },
@@ -3843,6 +3843,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "",
-  "playerSpriteSheetId": "46d2c84e-58db-5024-a4b5-75e135774720"
+  "collisions": ""
 }

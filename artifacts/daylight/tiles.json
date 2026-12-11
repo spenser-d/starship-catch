@@ -1,0 +1,128 @@
+{
+  "romSha256": "c9243751c4a4cc94a5b3bfe5dc9cdb64d5fc91ad57421391ccad5b5194f9bd43",
+  "scenes": {
+    "flight": {
+      "backgroundBanks": [
+        142,
+        142
+      ],
+      "sprites": {
+        "player_sprite_entry_ship": 42,
+        "sprite_tower_arrow": 2,
+        "sprite_banana": 4,
+        "sprite_arms": 34,
+        "sprite_rear_tip": 16,
+        "sprite_ship": 38,
+        "sprite_tower_tag": 4,
+        "sprite_mist": 4,
+        "sprite_exhaust": 24
+      },
+      "allocated": 168,
+      "available": 178,
+      "spare": 10
+    },
+    "flight_right": {
+      "backgroundBanks": [
+        142,
+        142
+      ],
+      "sprites": {
+        "player_sprite_entry_ship": 42,
+        "sprite_tower_arrow": 2,
+        "sprite_banana": 4,
+        "sprite_ship": 38,
+        "sprite_rear_tip_right": 16,
+        "sprite_tower_tag": 4,
+        "sprite_mist": 4,
+        "sprite_exhaust": 24,
+        "sprite_arms_right": 34
+      },
+      "allocated": 168,
+      "available": 178,
+      "spare": 10
+    },
+    "intro_entry": {
+      "backgroundBanks": [
+        170,
+        170
+      ],
+      "sprites": {
+        "player_sprite_entry_ship": 42
+      },
+      "allocated": 42,
+      "available": 150,
+      "spare": 108
+    },
+    "intro_entry_right": {
+      "backgroundBanks": [
+        170,
+        170
+      ],
+      "sprites": {
+        "player_sprite_entry_ship": 42
+      },
+      "allocated": 42,
+      "available": 150,
+      "spare": 108
+    },
+    "intro_orbit": {
+      "backgroundBanks": [
+        128,
+        79
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_orbit_plume": 18,
+        "sprite_orbit_ship": 124
+      },
+      "allocated": 146,
+      "available": 192,
+      "spare": 46
+    },
+    "secured": {
+      "backgroundBanks": [
+        128,
+        69
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_catch_ship": 94,
+        "sprite_girder": 6,
+        "sprite_banana": 4,
+        "sprite_vapor": 14
+      },
+      "allocated": 122,
+      "available": 192,
+      "spare": 70
+    },
+    "secured_right": {
+      "backgroundBanks": [
+        128,
+        69
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_catch_ship": 94,
+        "sprite_banana": 4,
+        "sprite_vapor": 14,
+        "sprite_girder_right": 6
+      },
+      "allocated": 122,
+      "available": 192,
+      "spare": 70
+    },
+    "title": {
+      "backgroundBanks": [
+        131,
+        131
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_cursor": 2
+      },
+      "allocated": 6,
+      "available": 188,
+      "spare": 182
+    }
+  }
+}

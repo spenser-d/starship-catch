@@ -13,21 +13,21 @@
   "tilesetId": "846b309f-68ec-544a-9274-451c9c9e95fe",
   "colorModeOverride": "none",
   "paletteIds": [
-    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "3dfab66e-35f1-5ea8-890b-e575a29ae7c5",
     "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
     "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
     "413dcc36-f84e-51f1-87f4-4b9f5b99a31b",
-    "413dcc36-f84e-51f1-87f4-4b9f5b99a31b",
-    "9dac8d87-e2f3-5177-adfc-e66c1bf75f94",
-    "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "01b17da1-9725-5464-90d6-84e99300a504",
+    "2cdb205f-cacc-5584-991b-70c65ef77e22",
     "default-ui"
   ],
   "spritePaletteIds": [
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "dd5b604d-e22f-57bf-8e14-3f774e67d381",
     "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
     "b278d1d0-74fa-5519-9663-02406f33221d",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "8adc599d-b3bc-57fa-8338-facb601ac618",
+    "d2912614-7ab9-5367-bcc1-db65631b36d0",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"
@@ -1450,7 +1450,7 @@
                                               "value": 0
                                             },
                                             "direction": "down",
-                                            "fadeSpeed": "0"
+                                            "fadeSpeed": "1"
                                           }
                                         }
                                       ],
@@ -1469,7 +1469,7 @@
                                               "value": 0
                                             },
                                             "direction": "down",
-                                            "fadeSpeed": "0"
+                                            "fadeSpeed": "1"
                                           }
                                         }
                                       ]
@@ -1511,7 +1511,7 @@
                                         "value": 0
                                       },
                                       "direction": "down",
-                                      "fadeSpeed": "0"
+                                      "fadeSpeed": "1"
                                     }
                                   }
                                 ],
@@ -1647,6 +1647,15 @@
             "children": {
               "true": [
                 {
+                  "id": "02383dd5-8f87-559d-b068-7cfe954b3f2c",
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "e70d5f6d-3526-5c9e-85e1-5244aed96e4c",
+                    "priority": "medium",
+                    "wait": false
+                  }
+                },
+                {
                   "id": "15fdb4b0-819d-5ccc-8ff6-3d7532e58c5b",
                   "command": "EVENT_IF_VALUE",
                   "args": {
@@ -1670,7 +1679,7 @@
                             "value": 0
                           },
                           "direction": "down",
-                          "fadeSpeed": "0"
+                          "fadeSpeed": "1"
                         }
                       }
                     ],
@@ -1689,7 +1698,7 @@
                             "value": 0
                           },
                           "direction": "down",
-                          "fadeSpeed": "0"
+                          "fadeSpeed": "1"
                         }
                       }
                     ]
@@ -1746,50 +1755,79 @@
                     "true": [
                       {
                         "id": "98f2da6e-f740-521c-8da2-bc683a8b1aa0",
-                        "command": "EVENT_ACTOR_HIDE",
-                        "args": {
-                          "actorId": "27c9d860-cc04-59da-9d34-39bc6267c5c1"
-                        }
+                        "command": "EVENT_OVERLAY_HIDE",
+                        "args": {}
                       },
                       {
                         "id": "3627a2ba-7841-5391-922c-1cf161865a74",
                         "command": "EVENT_SOUND_PLAY_EFFECT",
                         "args": {
-                          "type": "beep",
-                          "pitch": 4,
-                          "duration": 0.08,
-                          "wait": false,
-                          "priority": "medium"
+                          "type": "bbb183c3-7fd1-555f-a2dc-9801619fc7d2",
+                          "priority": "medium",
+                          "wait": false
                         }
                       },
                       {
                         "id": "af32a479-b83d-5753-9b7c-8ea85184e11e",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "30",
+                          "value": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "ef515edc-645c-5e48-80dd-94edf257311e",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "2",
+                          "value": {
+                            "type": "number",
+                            "value": 9
+                          }
+                        }
+                      },
+                      {
+                        "id": "d2436d3f-f992-56c0-bd98-1ed7a44bb376",
+                        "command": "EVENT_LOOP_WHILE",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "2"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 9
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "e189770e-5fc5-5318-b1ab-24976789c38e",
+                              "command": "EVENT_WAIT",
+                              "args": {
+                                "units": "frames",
+                                "frames": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "bfec5933-4839-5545-a932-7d4541d26c50",
                         "command": "EVENT_OVERLAY_SHOW",
                         "args": {
                           "color": "black",
                           "x": 0,
                           "y": 15
-                        }
-                      },
-                      {
-                        "id": "ef515edc-645c-5e48-80dd-94edf257311e",
-                        "command": "EVENT_TEXT_DRAW",
-                        "args": {
-                          "text": "SHIP SECURED\nENGINES OFF\nCATCH CONFIRMED",
-                          "x": 0,
-                          "y": 0,
-                          "location": "overlay"
-                        }
-                      },
-                      {
-                        "id": "d2436d3f-f992-56c0-bd98-1ed7a44bb376",
-                        "command": "EVENT_WAIT",
-                        "args": {
-                          "units": "frames",
-                          "frames": {
-                            "type": "number",
-                            "value": 20
-                          }
                         }
                       },
                       {
@@ -1824,11 +1862,9 @@
                               "id": "c4499084-abe6-5da2-b411-f8a1eb91c503",
                               "command": "EVENT_SOUND_PLAY_EFFECT",
                               "args": {
-                                "type": "beep",
-                                "pitch": 7,
-                                "duration": 0.15,
-                                "wait": false,
-                                "priority": "medium"
+                                "type": "e5ed5952-61dc-52d7-a8ad-eed9a69f8fda",
+                                "priority": "medium",
+                                "wait": false
                               }
                             },
                             {
@@ -2141,8 +2177,7 @@
                         "id": "27e7eab1-d641-553c-85cd-79c4b7a34c66",
                         "command": "EVENT_SOUND_PLAY_EFFECT",
                         "args": {
-                          "type": "crash",
-                          "duration": 0.15,
+                          "type": "77db0fa2-adef-559d-a7bb-8eac7e318b4b",
                           "priority": "medium",
                           "wait": false
                         }
@@ -2489,7 +2524,10 @@
                         "id": "0e702f03-c812-5a92-aa00-b678da9cb94b",
                         "command": "EVENT_TEXT",
                         "args": {
-                          "text": "CAUGHT $39$%\nBEST  $41$%\nA: CONTINUE"
+                          "text": "CAUGHT $39$%\nBEST   $41$%\nAIM      %D3$22$/400\nSOFTNESS %D3$23$/400\nFUEL     %D3$24$/200\nA: CONTINUE",
+                          "minHeight": 8,
+                          "maxHeight": 8,
+                          "textHeight": 6
                         }
                       }
                     ],
@@ -2516,7 +2554,7 @@
                               "id": "f09c01ca-4d98-5da3-90bb-fab18d04edd6",
                               "command": "EVENT_TEXT",
                               "args": {
-                                "text": "TOWER STRIKE\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                "text": "TOWER STRIKE\nSTOP AT THE ARMS\nBEST $41$%  A: NEXT"
                               }
                             }
                           ],
@@ -2543,7 +2581,7 @@
                                     "id": "56b62e7c-d238-550d-884e-d56cfbda76b7",
                                     "command": "EVENT_TEXT",
                                     "args": {
-                                      "text": "TOO FAST\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                      "text": "TOO FAST\nSLOW DOWN WITH A\nBEST $41$%  A: NEXT"
                                     }
                                   }
                                 ],
@@ -2570,7 +2608,7 @@
                                           "id": "937a0534-03d1-5172-9b53-b63c8d80f434",
                                           "command": "EVENT_TEXT",
                                           "args": {
-                                            "text": "MISSED ALIGNMENT\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                            "text": "MISSED ALIGNMENT\nCENTER AIM EARLY\nBEST $41$%  A: NEXT"
                                           }
                                         }
                                       ],
@@ -2597,7 +2635,7 @@
                                                 "id": "ef58a742-09d3-5ba1-b593-2cac33f5e813",
                                                 "command": "EVENT_TEXT",
                                                 "args": {
-                                                  "text": "EARLY CLOSURE\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                  "text": "EARLY CLOSURE\nLET GO OF B\nBEST $41$%  A: NEXT"
                                                 }
                                               }
                                             ],
@@ -2624,7 +2662,7 @@
                                                       "id": "29b052e4-012d-513c-add5-5ecd92fe0462",
                                                       "command": "EVENT_TEXT",
                                                       "args": {
-                                                        "text": "LATE CLOSURE\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                        "text": "LATE CLOSURE\nLINE UP SOONER\nBEST $41$%  A: NEXT"
                                                       }
                                                     }
                                                   ],
@@ -2651,7 +2689,7 @@
                                                             "id": "35e72026-b26c-54c4-aa9e-f7f81218b9bd",
                                                             "command": "EVENT_TEXT",
                                                             "args": {
-                                                              "text": "MISSED THE TOWER\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                              "text": "MISSED THE TOWER\nFOLLOW AIM\nBEST $41$%  A: NEXT"
                                                             }
                                                           }
                                                         ],
@@ -2678,7 +2716,7 @@
                                                                   "id": "de7e6eb5-7c40-5bae-9346-fd43efd8f586",
                                                                   "command": "EVENT_TEXT",
                                                                   "args": {
-                                                                    "text": "OUT OF BOUNDS\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                                    "text": "OUT OF BOUNDS\nSTAY NEAR CENTER\nBEST $41$%  A: NEXT"
                                                                   }
                                                                 }
                                                               ],
@@ -2687,7 +2725,7 @@
                                                                   "id": "65752033-cce2-508b-b0a4-ce4c2de01359",
                                                                   "command": "EVENT_TEXT",
                                                                   "args": {
-                                                                    "text": "CATCH FAILED\nSCORE $39$% BEST$41$%\nA: CONTINUE"
+                                                                    "text": "CATCH FAILED\nCHECK YOUR AIM\nBEST $41$%  A: NEXT"
                                                                   }
                                                                 }
                                                               ]
@@ -2769,7 +2807,7 @@
                                   "value": 0
                                 },
                                 "direction": "down",
-                                "fadeSpeed": "0"
+                                "fadeSpeed": "1"
                               }
                             }
                           ],
@@ -2788,7 +2826,7 @@
                                   "value": 0
                                 },
                                 "direction": "down",
-                                "fadeSpeed": "0"
+                                "fadeSpeed": "1"
                               }
                             }
                           ]
@@ -2810,7 +2848,7 @@
                             "value": 0
                           },
                           "direction": "down",
-                          "fadeSpeed": "0"
+                          "fadeSpeed": "1"
                         }
                       }
                     ]

@@ -1,0 +1,222 @@
+{
+  "romSha256": "1a994659b4f78c8f35e6748e1f9fa3a54418bf1c6e189baf215732ab293f26a4",
+  "webSha256": "35e4bc41a2e5b0f8da83060832c249860e3166db49676d7fcb8b0275708ebae2",
+  "source": "ModRetro emulator observations at native 160x144. Frames counted from cold start. Scanline samples are instantaneous.",
+  "frames": {
+    "title": 120,
+    "orbit": 196,
+    "entry": 336,
+    "normalsky": 579,
+    "normalsteer": 700,
+    "normalburn": 1068,
+    "normalcaught": 1198,
+    "normalreward": 1296,
+    "hardburn": 1117,
+    "hardcaught": 1247,
+    "results": 1461
+  },
+  "normal": {
+    "launch": [
+      [
+        120,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        451,
+        ""
+      ]
+    ],
+    "steps": [
+      [
+        121,
+        "left"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ]
+    ],
+    "frame": 1198,
+    "variables": {
+      "phase": 3,
+      "tower_side": 0,
+      "mode": 0,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "altitude": 0,
+      "tick": 20,
+      "arms": 24,
+      "fuel": 78,
+      "score": 1000,
+      "reason": 0
+    }
+  },
+  "hard": {
+    "launch": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        450,
+        ""
+      ]
+    ],
+    "steps": [
+      [
+        121,
+        "right"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ]
+    ],
+    "frame": 1247,
+    "variables": {
+      "phase": 3,
+      "tower_side": 1,
+      "mode": 1,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "altitude": 0,
+      "tick": 20,
+      "arms": 24,
+      "fuel": 78,
+      "score": 1000,
+      "reason": 0
+    }
+  },
+  "afterCatch": [
+    [
+      210,
+      ""
+    ],
+    [
+      8,
+      "a"
+    ],
+    [
+      45,
+      ""
+    ]
+  ],
+  "samples": {
+    "orbit": {
+      "frame": 196,
+      "visibleObjects": 10,
+      "peakObjects": 6,
+      "overLimitScanlines": 0
+    },
+    "normalapproach": {
+      "frame": 1031,
+      "visibleObjects": 17,
+      "peakObjects": 6,
+      "overLimitScanlines": 0
+    },
+    "normalburn": {
+      "frame": 1068,
+      "visibleObjects": 30,
+      "peakObjects": 9,
+      "overLimitScanlines": 0
+    },
+    "normalmist": {
+      "frame": 1125,
+      "visibleObjects": 29,
+      "peakObjects": 9,
+      "overLimitScanlines": 0
+    },
+    "normalcaught": {
+      "frame": 1198,
+      "visibleObjects": 27,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "normalreward": {
+      "frame": 1296,
+      "visibleObjects": 24,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "hardapproach": {
+      "frame": 1080,
+      "visibleObjects": 17,
+      "peakObjects": 6,
+      "overLimitScanlines": 0
+    },
+    "hardburn": {
+      "frame": 1117,
+      "visibleObjects": 30,
+      "peakObjects": 9,
+      "overLimitScanlines": 0
+    },
+    "hardmist": {
+      "frame": 1174,
+      "visibleObjects": 29,
+      "peakObjects": 9,
+      "overLimitScanlines": 0
+    },
+    "hardcaught": {
+      "frame": 1247,
+      "visibleObjects": 27,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "hardreward": {
+      "frame": 1345,
+      "visibleObjects": 24,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    }
+  },
+  "otherChecks": [
+    "Normal pause, resume and missed-alignment screen",
+    "Host reference simulation and native parity with 2000 varied states",
+    "Browser preview title and selector"
+  ],
+  "hardwareTested": false
+}

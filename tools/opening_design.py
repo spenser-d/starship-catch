@@ -1,7 +1,10 @@
 """Shared native Starship geometry for cinematic poses and flight hulls."""
 import math
 
-ANGLES=(-90,-78.75,-67.5,-56.25,-45,-33.75,-22.5,-11.25,0)
+# Orbit has its own object bank. Entry reserves a smaller five-pose
+# prefix which survives the seamless handoff to the flight scene.
+ORBIT_END=12
+ANGLES=tuple(-90+45*i/ORBIT_END for i in range(ORBIT_END+1))+(-33.75,-22.5,-11.25,0)
 
 def poly(out,vertices,c):
     for y in range(max(0,min(v[1] for v in vertices)),min(out.h-1,max(v[1] for v in vertices))+1):
@@ -13,42 +16,46 @@ def poly(out,vertices,c):
             lo,hi=math.ceil(xs[i]),math.floor(xs[i+1])
             out.rect(lo,y,hi-lo+1,1,c)
 
-def hull(Canvas,SRC,pose=8,game=False):
+
+# Each row is centred on the engine line. The top lugs, two clear jet rows
+# and aft bell line are fixed relative to the gameplay pivot in all five leans.
+HULL = [
+    '................','.......##.......','......#++#......','......#+*#......',
+    '.....##+*+#.....','.....##+*+#.....','....###+*++#....','...####+*++##...',
+    '..#####+*++#+#..','..#####+*++###..','..##.##+*++#....','....###+*++#....',
+    '....###+*++#....','...####+*++##...','....##+++++#....','....###+*++#....',
+] + ['....###+*++#....']*16 + [
+    '....##+++++#....','...####+*++##...','...####+*++#+#..','..#####+*++#+#..',
+    '..#####+*++#+#..','..#####+*++#+#..','..#####+*++#+#..','..#####+*++#+#..',
+    '..#####+*++#+#..','..####+++++#+#..','..#####+*++#+#..','..#####+*++###..',
+    '..############..','....##+##+##....','................','................',
+]
+
+def hull(Canvas,SRC,pose=len(ANGLES)-1,game=False):
+    # Sample from a common silhouette, so the flaps and steel bands don't
+    # disconnect or change lengths as the ship rolls through the diagonal.
+    assert len(HULL)==48 and all(len(row)==16 for row in HULL)
     out=Canvas(16 if game else 48,48)
-    cx,cy=(8,24) if game else (24,24)
+    cx=out.w/2-0.5
     angle=math.radians(ANGLES[pose]); co,si=math.cos(angle),math.sin(angle)
-    def points(vertices):
-        return [(round(cx+x*co-y*si),round(cy+x*si+y*co)) for x,y in vertices]
-    # Independent whole-cell polygons, with the same contours in every pose.
-    for vertices in [
-      [(-3,-16),(-6,-12),(-6,-9),(-3,-11)],
-      [(3,-16),(6,-12),(6,-9),(3,-11)],
-      [(-3,9),(-6,15),(-6,20),(-3,19)],
-      [(3,9),(6,15),(6,20),(3,19)]]:
-        poly(out,points(vertices),SRC[0])
-    poly(out,points([(0,-22),(-2,-18),(-4,-12),(-4,20),(3,20),(3,-12),(2,-18)]),SRC[0])
-    poly(out,points([(-3,-12),(-3,19),(-1,19),(-1,-17)]),SRC[2])
-    poly(out,points([(0,-20),(0,19),(2,19),(2,-12),(1,-18)]),SRC[3])
-    for y in (-2,7,15):
-        a,b=points([(-3,y),(2,y)]); out.line(*a,*b,SRC[0])
-    a,b=points([(-3,20),(2,20)]); out.line(*a,*b,SRC[2])
-    # Small silver outer edges on the swept aft surfaces.
-    for x in (-6,5):
-        a,b=points([(x,15),(x,19)]); out.line(*a,*b,SRC[2])
-    if game:
-        # Preserve the exact gameplay catch anchors.
-        out.dot(3,13,SRC[3]);out.dot(12,13,SRC[3])
+    shades={'#':SRC[0],'+':SRC[2],'*':SRC[3]}
+    for y in range(48):
+        for x in range(out.w):
+            u=round(7.5+(x-cx)*co+(y-23.5)*si)
+            v=round(23.5-(x-cx)*si+(y-23.5)*co)
+            if 0<=u<16 and 0<=v<48 and HULL[v][u]!='.':
+                out.dot(x,y,shades[HULL[v][u]])
     return out
 
 def engine_offset(pose):
     angle=math.radians(ANGLES[pose])
     return round(-21*math.sin(angle)),round(21*math.cos(angle))
 
-def plume(Canvas,SRC,pose=8,flicker=0):
+def plume(Canvas,SRC,pose=len(ANGLES)-1,flicker=0):
     out=Canvas(48,48); angle=math.radians(ANGLES[pose]);co,si=math.cos(angle),math.sin(angle)
     def points(vertices):
         return [(round(24+x*co-y*si),round(24+x*si+y*co)) for x,y in vertices]
     length=18 if flicker else 21
-    poly(out,points([(-2,0),(-1,10),(0,length),(2,8),(2,0)]),SRC[2])
-    poly(out,points([(-1,0),(0,length-2),(1,7),(1,0)]),SRC[3])
+    poly(out,points([(-4,0),(-2,8),(-3,12),(0,length),(2,12),(1,8),(3,0)]),SRC[2])
+    poly(out,points([(-2,0),(-1,9),(0,length-3),(1,7),(1,0)]),SRC[3])
     return out

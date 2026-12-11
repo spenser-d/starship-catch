@@ -4,6 +4,15 @@ A Starship catching game for Game Boy Color and ModRetro Chromatic. Guide the
 returning ship toward the tower, manage a 10% fuel reserve, and brake into the
 chopstick arms. A perfect catch earns a shower of bananas.
 
+![Title](artifacts/visuals/title.png) ![Orbit](artifacts/visuals/orbit.png) ![Landing burn](artifacts/daylight/burn.png) ![Daylight close-up](artifacts/daylight/secured.png)
+
+[Watch the landing and close-up](artifacts/daylight/landing.gif). The camera
+moves in as the ship settles beneath the truss and residual vapor clears.
+
+[Listen to a perfect catch](artifacts/sound/starship-catch.wav) from the
+title theme through the final burn and the two-stage latch. Headphones
+bring out the movement of the side jets.
+
 ## Requirements
 
 Choose one way to play:
@@ -14,7 +23,7 @@ Choose one way to play:
 - **Browser:** a modern browser and a local HTTP server. Python 3 can serve the
   included [browser build](build/web).
 
-To edit or compile the game, use GB Studio 4.3.2. Python 3 and Pillow are needed
+To edit or compile the game, use GB Studio 4.3.2. Python 3, Pillow and NumPy are needed
 only when regenerating artwork and project resources.
 
 ## Play in your browser
@@ -50,9 +59,15 @@ provides on-screen controls.
 - Catch anywhere along the receiving arm span with enough tower clearance.
   The arms close automatically as the descending path aligns with the tower.
   Hard has stricter impact limits and lets you hold B to force closure.
-- The lower HUD shows fuel, vertical speed, height above the catch, and arm
-  state: OPEN, CLOSING, CLOSED, or OPENING. The arm meter tracks closure.
-- Alignment, a gentle approach, and fuel efficiency determine your score.
+- Steer the AIM marker into the cyan gate. ALIGNED means the ship is over
+  the arm span. Release the D-pad to let the side jets stop your drift.
+- The four fuel blocks show the return reserve. The number shows the share
+  of the entire tank left, starting at 10%. The lower bar tracks arm closure.
+- ALT counts down to the catch. The speed arrow turns gold above 30 in the
+  last 96 pixels. A cyan down arrow means a gentle descent. In Hard, arrive
+  at 30 or less and settle sideways motion too.
+- The results show up to 400 points each for aim and softness, plus up to
+  200 for fuel. Keep at least a fifth of the return reserve for full fuel points.
   A 100% catch triggers the banana celebration. Press A at the secured prompt
   to see CAUGHT / BEST, then choose a retry or the main menu.
 
@@ -70,18 +85,19 @@ explains native sprites, palettes, and source previews.
 
 ## Verification
 
-The current ROM and browser build identities are recorded in
-[repository-cleanup-verification.json](artifacts/repository-cleanup-verification.json).
-The cleanup build passes project health, reference simulation, and native C
-parity checks. A native emulator playthrough verifies the continuous opening,
-Normal's 100% catch, banana celebration, results prompt, and retry. Reference
-checks cover both modes and the mirrored tower layout.
+The [sound verification report](artifacts/sound/verification.json)
+records the cartridge and browser builds. Native emulator playthroughs scored
+100% on Normal with the left tower and Hard with the right. The native
+and web ROMs produced identical audio when replayed in PyBoy. Physical
+hardware remains untested.
 
-The active artwork and flight engine are unchanged from the prior verified
-build. Its [graphics budget](artifacts/steady-tower-graphics-budget.json) records
-162 of 164 available sprite tiles per bank. Physical hardware has not been tested.
+The [earlier approach checks](artifacts/approach/verification.json) show
+how a full-speed landing loses softness points.
 
-Watch a [recorded gameplay demo from the prior build](artifacts/steady-tower-right.gif).
+| Lining up | Braking | Full-speed catch |
+| --- | --- | --- |
+| ![Alignment gauge](artifacts/approach/lineup.png) | ![Final burn](artifacts/approach/burn.png) | ![Score breakdown](artifacts/approach/rough.png) |
+
 Earlier reports and clips are indexed in the
 [development history](docs/DEVELOPMENT_HISTORY.md).
 

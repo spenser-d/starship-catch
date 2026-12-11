@@ -109,3 +109,36 @@ The eight reachable scenes retain the same gameplay behavior. The rebuilt ROM,
 official browser export, and native regression observations are documented in
 [repository-cleanup-verification.json](../artifacts/repository-cleanup-verification.json).
 Earlier reports may refer to those retired source files as historical evidence.
+
+## Approach instruments and scoring
+
+The [approach report](../artifacts/approach/verification.json) records the
+reserve meter, lateral gauge, speed bands, scene fades and results checks.
+Compare [a perfect catch](../artifacts/approach/results.png) with
+[a rough catch](../artifacts/approach/rough.png) and
+[the Hard speed failure](../artifacts/approach/fast.png). The
+[previous demo](../artifacts/steady-tower-right.gif) shows the older instruments.
+
+## Native audio
+
+The [sound report](../artifacts/sound/verification.json) records the cartridge
+and browser exports. The [stereo replay](../artifacts/sound/starship-catch.wav)
+includes the launch theme, steering, coasting, engine staging, latch and
+perfect-catch fanfare.
+
+## Illustrated title and coastal descent
+
+The [visual checks](../artifacts/visuals/verification.json) cover a Normal
+left catch and Hard right catch in the updated cartridge. Compare the
+[previous approach](../artifacts/approach/burn.png) with the
+[new coastline](../artifacts/visuals/normalburn.png). The window now starts
+at screen x=0, keeping the entire lateral gauge visible. The catch geometry,
+scoring rules, fuel model and soundtrack carry over from the sound build.
+
+## Flight 15 and daylight recovery
+
+The [landing replay](../artifacts/daylight/landing.gif) shows the new steel
+hull, higher tower roof, tidal flats, trussed arms and the daylight camera
+cut. The [verification report](../artifacts/daylight/verification.json)
+records the Normal and Hard controls and scanline samples. The score,
+physics, sound assets and title screen are unchanged.

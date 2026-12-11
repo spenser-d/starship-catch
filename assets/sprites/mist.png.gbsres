@@ -1,0 +1,154 @@
+{
+  "_resourceType": "sprite",
+  "id": "c37ac3f2-a72c-588a-b5a2-ac12921711aa",
+  "name": "Mist",
+  "symbol": "sprite_mist",
+  "states": [
+    {
+      "id": "1f0cd924-a85b-5650-a5fc-c24ae420ac23",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "b9e5c4fe-fda2-538e-b481-2192626c6a7e",
+          "frames": [
+            {
+              "id": "cd2f8454-3087-5e2e-b34e-bd9c631dde28",
+              "tiles": [
+                {
+                  "id": "9ce842b8-7695-5b52-a761-57db79ae466e",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "bf92de2a-8edb-5924-a860-523939e7144b",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "42d9d18e-159c-5f88-b67b-cf7f448edc1b",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "20f7bb94-f0b9-5c18-8ebb-b99eacf681cb",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "958997b0-ef29-5de5-a1b9-02fe2cb1ecda",
+          "frames": [
+            {
+              "id": "d7234c52-1dd6-549c-8610-43fbb5fbfaf9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f1a98d1-83d3-5d1c-995e-b2a75a3abc93",
+          "frames": [
+            {
+              "id": "a3b430d7-2ab6-5b2d-9e45-bdc3eba55c6f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5171edf2-6f31-5abd-9680-15778c689407",
+          "frames": [
+            {
+              "id": "eb2ee2fa-38aa-5d69-910c-f532008ba04a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86d5ad54-45d4-509c-8c24-ded81fb0d9c7",
+          "frames": [
+            {
+              "id": "50c1e89b-27e3-5081-b06d-3ee07bbbb9f7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c20b9424-5bcb-5e08-9bc7-11670774130a",
+          "frames": [
+            {
+              "id": "489c3721-8b7e-5b22-86d7-db22cc55bb56",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af053290-c47b-5d11-9552-51f1f2d8d1dd",
+          "frames": [
+            {
+              "id": "e7d2bf8e-42bd-502e-bae6-b29f8cf56a2e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f4a94dc-5aff-5e8c-8b5f-cbbeb781b865",
+          "frames": [
+            {
+              "id": "89f38160-e1c2-5fd3-a241-6fdbe0c53473",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": -8,
+  "canvasOriginY": -8,
+  "canvasWidth": 32,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 32,
+  "boundsHeight": 16,
+  "animSpeed": 255,
+  "filename": "mist.png",
+  "width": 32,
+  "height": 16
+}

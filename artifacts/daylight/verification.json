@@ -1,0 +1,216 @@
+{
+  "romSha256": "c9243751c4a4cc94a5b3bfe5dc9cdb64d5fc91ad57421391ccad5b5194f9bd43",
+  "webSha256": "180653b64b87a4247a26ef1f4037d52288cb0f5fa9432dfd737b9697e805f207",
+  "hardwareTested": false,
+  "title": "Compared the frame 120 PNG against the previous ROM and verified file checksums for title, cursor and scene resources.",
+  "method": "ModRetro source-debug emulator. Each input pair is a count of emulator frames followed by the full held buttons. Empty means neutral. Initial neutral frames start at boot.",
+  "normal": {
+    "inputs": [
+      [
+        120,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        451,
+        ""
+      ],
+      [
+        121,
+        "left"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ]
+    ],
+    "frame": 1198,
+    "contact": {
+      "phase": 3,
+      "tower_side": 0,
+      "mode": 0,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "altitude": 0,
+      "tick": 20,
+      "arms": 24,
+      "fuel": 78,
+      "score": 1000,
+      "reason": 0
+    },
+    "afterContact": [
+      [
+        321,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        48,
+        ""
+      ]
+    ]
+  },
+  "hard": {
+    "inputs": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        450,
+        ""
+      ],
+      [
+        121,
+        "right"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ]
+    ],
+    "frame": 1247,
+    "contact": {
+      "phase": 3,
+      "tower_side": 1,
+      "mode": 1,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "altitude": 0,
+      "tick": 20,
+      "arms": 24,
+      "fuel": 78,
+      "score": 1000,
+      "reason": 0
+    },
+    "afterContact": [
+      [
+        341,
+        "a"
+      ],
+      [
+        12,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        40,
+        ""
+      ]
+    ]
+  },
+  "otherChecks": [
+    "Normal left, 101 left frames from frame 579 then neutral. Catch at x=69 with a 60% score, close-up and results without bananas.",
+    "Retry then no steering produced MISSED ALIGNMENT.",
+    "Held A in Hard through cinematic and celebration. Results opened on release and a fresh press."
+  ],
+  "gif": {
+    "file": "landing.gif",
+    "sampleSource": "169 unchanged 160x144 RGB emulator_step samples of the Normal run. Frame intervals preserved to nearest 10 ms. No audio.",
+    "firstFrame": 1034,
+    "lastFrame": 1519,
+    "encodedFrames": 131,
+    "durationMs": 8170
+  },
+  "images": {
+    "burn": 1073,
+    "contact": 1198,
+    "vapor": 1264,
+    "secured": 1324,
+    "perfect": 1393,
+    "right": 1382
+  },
+  "oamSamples": {
+    "approach": {
+      "frame": 1073,
+      "visibleObjects": 30,
+      "peakObjects": 9,
+      "overLimitScanlines": 0
+    },
+    "leftContact": {
+      "frame": 1198,
+      "visibleObjects": 27,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "vapor": {
+      "frame": 1264,
+      "visibleObjects": 34,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "settled": {
+      "frame": 1324,
+      "visibleObjects": 28,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "perfect": {
+      "frame": 1393,
+      "visibleObjects": 34,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "rightContact": {
+      "frame": 1247,
+      "visibleObjects": 27,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    },
+    "rightVapor": {
+      "frame": 1310,
+      "visibleObjects": 34,
+      "peakObjects": 10,
+      "overLimitScanlines": 0
+    }
+  }
+}

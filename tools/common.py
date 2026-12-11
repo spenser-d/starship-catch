@@ -18,9 +18,13 @@ IDS.update({name:uid(name) for name in ['secured','secured_bg','rear_tip','rear_
 IDS.update({name:uid(name) for name in ['intro_orbit','intro_orbit_bg','orbit_ship','orbit_ship_sprite']})
 IDS.update({name:uid(name) for name in ['intro_entry','intro_entry_bg','orbit_plume','orbit_plume_sprite']})
 IDS.update({name:uid(name) for name in ['intro_entry_right','intro_entry_right_bg']})
+IDS['cursor_sprite']=uid('cursor_sprite')
+IDS['mist_sprite']=uid('mist_sprite')
 IDS['entry_ship_sprite']=uid('entry_ship_sprite')
 IDS.update({name:uid(name) for name in ['tower_tag','tower_arrow','tower_tag_sprite','tower_arrow_sprite']})
 IDS.update({name:uid(name) for name in ['flight_right','flight_right_bg','secured_right','secured_right_bg','arms_right_sprite','rear_tip_right_sprite']})
+for key in ('catch_ship','girder','girder_right','vapor'):
+    IDS[key+'_sprite']=uid(key+'_sprite')
 _counter=0
 def E(command,args=None,**children):
     global _counter
@@ -43,7 +47,9 @@ def show(actor): return E('EVENT_ACTOR_SHOW',{'actorId':IDS.get(actor,actor)})
 def hide(actor): return E('EVENT_ACTOR_HIDE',{'actorId':IDS.get(actor,actor)})
 def frame(actor,index): return E('EVENT_ACTOR_SET_FRAME',{'actorId':IDS.get(actor,actor),'frame':num(index)})
 def text(s): return E('EVENT_TEXT',{'text':s})
-def transition(scene,fade_speed=0):
+# Hide VRAM replacement on ordinary scene switches. The matched entry
+# handoff uses its own continuous scene change in orbital_intro.py.
+def transition(scene,fade_speed=1):
     def switch(name):
         return E('EVENT_SWITCH_SCENE',{'sceneId':IDS[name],'x':num(0),'y':num(0),'direction':'down','fadeSpeed':str(fade_speed)})
     if scene in ('flight','secured','intro_entry'):

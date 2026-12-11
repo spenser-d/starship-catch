@@ -12,21 +12,21 @@
   "sgbEnabled": false,
   "customHead": "",
   "defaultBackgroundPaletteIds": [
-    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "3dfab66e-35f1-5ea8-890b-e575a29ae7c5",
     "30fdfaa5-ce5d-5460-a791-3d492d63c5f3",
     "4b8e07c5-5661-5eea-b2dd-bb152eef2547",
-    "f677fc6a-69cc-5c99-a236-bdb5d6fc6680",
-    "bbe15cd5-c5fa-5535-b50c-c99b261de83b",
-    "9dac8d87-e2f3-5177-adfc-e66c1bf75f94",
-    "3ff37137-bd1a-5895-9ca3-acc667b377f1",
+    "413dcc36-f84e-51f1-87f4-4b9f5b99a31b",
+    "ccf73950-7ab5-50ad-8267-ff1790fcb685",
+    "01b17da1-9725-5464-90d6-84e99300a504",
+    "2cdb205f-cacc-5584-991b-70c65ef77e22",
     "default-ui"
   ],
   "defaultSpritePaletteIds": [
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "4ce8d1dd-e4fa-5116-b639-f9336ba2c162",
     "b278d1d0-74fa-5519-9663-02406f33221d",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
-    "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
+    "8adc599d-b3bc-57fa-8338-facb601ac618",
+    "d2912614-7ab9-5367-bcc1-db65631b36d0",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f",
     "cb6b8f6d-c84c-5f14-a631-a91c3d60709f"

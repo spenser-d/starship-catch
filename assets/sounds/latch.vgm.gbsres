@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "e70d5f6d-3526-5c9e-85e1-5244aed96e4c",
+  "name": "Latch",
+  "symbol": "sound_latch",
+  "filename": "latch.vgm",
+  "type": "vgm"
+}

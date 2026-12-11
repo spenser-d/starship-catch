@@ -20,7 +20,10 @@ All commands below run from the repository root.
 | `tools/propulsion.py`, `tools/world.py` | Assumed mass/fuel model, world size, and catch height |
 | `tools/build_art.py`, `tools/color_config.py` | Base artwork and native RGB555 palette assignments |
 | `tools/opening_assets.py`, `tools/opening_design.py` | Opening reference conversion and shared ship geometry |
+| `tools/daylight.py` | Post-catch scenery, foreground girder, sway and vapor cels |
+| `tools/coastal_art.py`, `tools/title_art.py` | Descent, shoreline, lettering, menu and tile sharing |
 | `tools/catch_visuals.py` | Nine arm poses, shared exhaust cels, and pinned tower cue |
+| `tools/build_sound.py` | Musical phrases and mechanical cues for the GB Studio VGM importer |
 | `tools/build_hud.py` | HUD glyphs and meter tiles |
 | `tools/assemble.py` | Native resource generation, including sparse metasprite metadata |
 | `art-source/` | Editable drawing data, opening references, manifests, and previews |
@@ -29,7 +32,7 @@ All commands below run from the repository root.
 
 ## Regenerate resources
 
-Install the artwork dependency:
+Install the artwork dependencies.
 
 ```sh
 python3 -m pip install -r requirements-dev.txt
@@ -65,6 +68,24 @@ scene actor ordering; native code relies on those indices. Change both together.
 See [flight implementation notes](../tools/GAMEPLAY.md) and
 [presentation notes](../tools/PRESENTATION.md) for details.
 
+## Sound
+
+Run `python3 tools/build_sound.py` to regenerate the seven VGM files and
+their metadata. Assembly also runs this step. These are register sequences
+timed for the GB Studio 4.3 effect player. A standalone VGM player may use
+a different tempo. Listen to the compiled ROM for timing and balance.
+
+In flight, `starship_sound.c` uses pulse 1 for side jets and the arm relay,
+pulse 2 for the engine, wave for the descent melody and noise for exhaust.
+The wave part leaves space during burns and the last 96 pixels. Flight
+releases the channels on pause and at the end of an attempt. The latch
+plays before the switch to the secured scene so contact stays in sync.
+The scripted effects share a single player, so a new cue interrupts its
+predecessor.
+
+The [sound report](../artifacts/sound/verification.json) includes the
+button timings and capture settings for the stereo replay.
+
 ## Validate changes
 
 Run the existing gameplay reference checks:
@@ -85,6 +106,14 @@ banking, rendered animation, palette allocation, or hardware scanline limits.
 Compile and play the resulting ROM to check those properties. Existing reports
 identify the exact builds they verified; retain matching ROM hashes when
 updating checked-in playable builds.
+
+With a fresh debug build and its matching `symbols.noi`, run
+`python3 tools/check_graphics.py` to check the compiled tile counts. This
+includes the hidden player and common sky prefix. The check assumes the
+current static 8×16 sprite sheets and GB Studio 4.3 CGB allocation.
+See the [scene budgets](../artifacts/daylight/tiles.json) and
+[emulator observations](../artifacts/daylight/verification.json). The latter
+include input timings, frame numbers and sampled scanline peaks.
 
 ## Repository housekeeping
 

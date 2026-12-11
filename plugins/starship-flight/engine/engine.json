@@ -5,7 +5,7 @@
     {
       "key": "STARSHIP",
       "label": "Starship Flight",
-      "files": ["include/states/starship.h", "src/states/starship.c", "include/states/starship_hud.h", "src/states/starship_hud.c"],
+      "files": ["include/states/starship.h", "src/states/starship.c", "include/states/starship_hud.h", "src/states/starship_hud.c", "include/states/starship_sound.h", "src/states/starship_sound.c"],
       "collisionTiles": []
     }
   ]

@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "77db0fa2-adef-559d-a7bb-8eac7e318b4b",
+  "name": "Miss",
+  "symbol": "sound_miss",
+  "filename": "miss.vgm",
+  "type": "vgm"
+}

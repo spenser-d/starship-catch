@@ -1,0 +1,104 @@
+{
+  "nativeBuild": {
+    "path": "build/rom/starship-catch.gb",
+    "valid": true,
+    "identity": {
+      "romSha256": "af23bd19420e82a4db3da85f526a5e38123a0be8f62c6176663734924e0d7709",
+      "projectRevision": "5bff090cce8855cf45749867f4db0d4616c1f81ba5b035f593c892f120582708",
+      "sourceFingerprint": "409f77edcbf96e10e6f9aba665af85ece36671fd23b09b446b9c9c8621f74d2b",
+      "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+      "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+    }
+  },
+  "webBuild": {
+    "path": "build/web",
+    "sourceRevision": "731b708689e7f6aa689a9fbce1a6af6aa9de5dffde8bfce578651a169fc53578",
+    "rom": {
+      "path": "rom/starship-catch.gbc",
+      "sha256": "c7c401ab37475bdd560817ea5483c5efe1b7563c509bfbfda95bf59ac09560c1",
+      "sizeBytes": 262144
+    },
+    "index": {
+      "path": "index.html",
+      "sha256": "eabda2e5d8b89ab5ab38391a632c677d23c9d4e9da2b1307cdf1a591f59cf935",
+      "sizeBytes": 1169
+    },
+    "inventorySha256": "735810af108c42e7922a664b007ab603c7d12f18f66fbd3c7008295c41d6a356",
+    "files": 9,
+    "logicalBytes": 442327
+  },
+  "health": {
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "byCode": {}
+  },
+  "checks": [
+    "Reference simulation and native C parity including 2000 varied states",
+    "HUD, panning, engine stage changes, shift register width, cutoff and restart",
+    "Pause during main and side thrust was silent. Resuming restored audio. A missed approach played the failure cue.",
+    "Browser player loaded the new export at the title screen."
+  ],
+  "nativePlaytest": {
+    "runtime": "PyBoy 2.7.0",
+    "normal": {
+      "tower": "left",
+      "handoff": 580,
+      "catch": 1199,
+      "score": 1000,
+      "fuel": 78
+    },
+    "hard": {
+      "tower": "right",
+      "handoff": 631,
+      "catch": 1250,
+      "score": 1000,
+      "fuel": 78
+    }
+  },
+  "audio": {
+    "file": "starship-catch.wav",
+    "sha256": "550443f1c63c58d9ac30d0a68cfd0e157e87e4daa90eb6f6f8784b7226b3a193",
+    "source": "Normal run, PyBoy sound.ndarray after each tick with audio enabled at 24000 Hz stereo. Both ROMs yielded identical WAVs in PyBoy. Browser audio output was not recorded.",
+    "buttonsFrames": [
+      [
+        "neutral",
+        120
+      ],
+      [
+        "start",
+        8
+      ],
+      [
+        "neutral",
+        452
+      ],
+      [
+        "left",
+        121
+      ],
+      [
+        "neutral",
+        331
+      ],
+      [
+        "a",
+        139
+      ],
+      [
+        "neutral",
+        15
+      ],
+      [
+        "a",
+        13
+      ],
+      [
+        "neutral",
+        210
+      ]
+    ],
+    "capture": "Frames 70 through 1369 inclusive. DC removed per channel by subtracting a running mean, updated by 0.006 times each residual. Residuals scaled by 1050 for signed 16-bit PCM."
+  },
+  "physicalHardwareTested": false
+}

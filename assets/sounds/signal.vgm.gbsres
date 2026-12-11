@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "b140436f-cd56-5817-9d55-b1221cf21646",
+  "name": "Signal",
+  "symbol": "sound_signal",
+  "filename": "signal.vgm",
+  "type": "vgm"
+}

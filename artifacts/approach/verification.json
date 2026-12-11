@@ -1,0 +1,96 @@
+{
+  "nativeBuild": {
+    "path": "build/rom/starship-catch.gb",
+    "valid": true,
+    "identity": {
+      "romSha256": "46071ec4d4fcf7a9eb18091da3db221c739f401cee21f8c4ac2080a8bf3563a3",
+      "projectRevision": "6e966736e9cc02f42c4a624f465c7f2b45b38f9aa3a8df7c054ba2e725a227a4",
+      "sourceFingerprint": "4ee46dd7bf4725e2afda90e868703a822acf40e5209952f63e94669170f0c9ae",
+      "compilerSha256": "78961636939edb44b0539ae26badfa07055be38124dbf08e3b84ec5608a2e627",
+      "engineAbiVersion": "gbvm-farptr3-uword16-v1:85e65e9be4efe6b794debf0d0a299c88a2f888a48eaf0b35efed6d3c9a2269f0"
+    }
+  },
+  "webBuild": {
+    "path": "build/web",
+    "sourceRevision": "e6fc523b66af58cb18aae685ff1141341e445fac4b32849fb3f6587255e0cfee",
+    "rom": {
+      "path": "rom/starship-catch.gbc",
+      "sha256": "28337166d5b0eee788daae570800d080ac29826e675ddabdcfc124eb96eed6f2",
+      "sizeBytes": 262144
+    },
+    "index": {
+      "path": "index.html",
+      "sha256": "eabda2e5d8b89ab5ab38391a632c677d23c9d4e9da2b1307cdf1a591f59cf935",
+      "sizeBytes": 1169
+    },
+    "inventorySha256": "a6b9fa16e8e56b31d8898f0388f6e23b148dfef5e0c3742acbe08362f21fa3c2",
+    "files": 9,
+    "logicalBytes": 442327,
+    "preview": "Loaded the new browser export at the title screen."
+  },
+  "projectHealth": {
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "byCode": {}
+  },
+  "checks": {
+    "simulation": "Normal, Hard and mirrored Hard each took 548 updates, scored 1000 and retained 78 fuel units.",
+    "nativeParity": "Passed both modes, mirrored Hard, 2000 varied states and the HUD tests.",
+    "hudTiles": 58
+  },
+  "nativePlaytest": {
+    "runtime": "PyBoy 2.7.0, live frames and source variables",
+    "recording": "Retained recording quota full. Individual frame captures preserved here.",
+    "normal": {
+      "tower": "left",
+      "handoff": 579,
+      "catch": 1198,
+      "score": 1000,
+      "fuel": 78,
+      "retry": "Same side, full reserve, then unbraked catch for 600. Best remained 100%.",
+      "frames": {
+        "lineup": 579,
+        "aligned": 1031,
+        "burn": 1170,
+        "bananas": 1286,
+        "results": 1469,
+        "rough": 2257
+      }
+    },
+    "hard": {
+      "tower": "right",
+      "handoff": 862,
+      "catch": 1481,
+      "score": 1000,
+      "fuel": 78,
+      "retry": "Paused, resumed and coasted. Failed for excessive speed with best still 100%.",
+      "frames": {
+        "fast": 2506
+      }
+    },
+    "inputFramesFromHandoff": [
+      [
+        "toward tower",
+        121
+      ],
+      [
+        "neutral",
+        331
+      ],
+      [
+        "A",
+        139
+      ],
+      [
+        "neutral",
+        15
+      ],
+      [
+        "A",
+        13
+      ]
+    ]
+  },
+  "physicalHardwareTested": false
+}

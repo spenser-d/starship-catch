@@ -100,6 +100,19 @@
               "id": "b6bf919a-0b71-5ab4-91e8-d33de53b59bf",
               "tiles": [
                 {
+                  "id": "6baa64b1-95dc-5416-852d-4e8f55a0caad",
+                  "x": -16,
+                  "y": 32,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
                   "id": "e657a050-f235-5450-8a06-daddec3daa43",
                   "x": -8,
                   "y": 32,
@@ -324,19 +337,6 @@
                   "paletteIndex": 0,
                   "objPalette": "OBP0",
                   "priority": false
-                },
-                {
-                  "id": "767613aa-e493-5625-9d36-6c25af77adde",
-                  "x": 24,
-                  "y": 0,
-                  "sliceX": 136,
-                  "sliceY": 32,
-                  "flipX": false,
-                  "flipY": false,
-                  "palette": 0,
-                  "paletteIndex": 0,
-                  "objPalette": "OBP0",
-                  "priority": false
                 }
               ]
             },
@@ -422,6 +422,32 @@
                   "priority": false
                 },
                 {
+                  "id": "41939836-f1f3-539f-9f6d-aae6802d74e5",
+                  "x": 16,
+                  "y": 16,
+                  "sliceX": 176,
+                  "sliceY": 16,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "7c5b6cf2-8801-5a3b-bf6f-04659bd064e9",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 160,
+                  "sliceY": 32,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
                   "id": "75fa47d8-0715-54eb-b965-82658d6e14f6",
                   "x": 8,
                   "y": 0,
@@ -452,6 +478,19 @@
             {
               "id": "7108dc75-e2bb-5876-b6b6-661cb5efcbf9",
               "tiles": [
+                {
+                  "id": "9ef678d6-b669-5409-8c49-733dfedea8da",
+                  "x": -8,
+                  "y": 32,
+                  "sliceX": 200,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
                 {
                   "id": "666ccaf2-0193-5f82-8eb1-a79263ad2a5d",
                   "x": 0,

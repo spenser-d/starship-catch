@@ -15,21 +15,19 @@ the executable logic reference. Its `tick()`/`render()` are deliberately absent
 from the production per-frame VM loop: actual ROM profiling found that the full
 scripted path took approximately six hardware frames per simulation tick.
 
-The native scene also handles phase 7: a 120-engine-frame banana burst, after
-which it hides all bananas and returns phase 3. It uses the exact authored
-particle trajectories from presentation. Flight actors occupy slots 1 rear tip,
-2 ship, 3 exhaust, 4 foreground arms; secured scenes have slots1..12 as bananas,
-13 as the ship at its actual catch x, and14 as the closed foreground arm. The
-rear structure is baked into the secured background. Particles are admitted
-within the remaining scanline object budget. Generated `VAR_*` aliases bind C
-to the authored variable registry.
+Phase 9 animates the catch for 120 updates before returning to phase 3.
+Secured slots 13 and 14 hold the ship and foreground girder. Slots 15 and
+16 hold vapor. Once the vapor clears, perfect catches run phase 7 using
+slots 1 through 12 for a 120-frame banana burst. The stationary hull and
+beam use 28 objects together. Their busiest rows can use all ten hardware
+slots, so particle admission checks each occupied scanline.
 
 ## Units and assumed tuning
 
 `tower_side` is 0 for left or 1 for right. Both Normal and Hard seed native RNG
 and select rnd(2) on a new title launch. Retry preserves the selection.
 `flight_right` and `secured_right` use exact horizontal reflections of the
-approved backgrounds and arm frames. Physics keeps canonical left-tower
+tower backgrounds and arm frames. The caption stays left to right. Physics keeps canonical left-tower
 coordinates for equal difficulty; right-side controls and rendered positions,
 tilt, RCS direction and celebration origins reflect into screen coordinates.
 The mirrored hull origin is144*16-x. The right arm/rear-tip origins are69px.
@@ -48,8 +46,9 @@ start on its1800-unit game scale. The underlying assumed model maps180units to
 `world.py` adds192pixels of upper-atmosphere coast. Flight is160x576; the usable
 receiving span is x52..72 at y464, with the original2px perfect and6px capture
 tolerances. The camera center clamps72..504 and hull origin clampsx0..144,
-y0..504. Secured/celebration scenes keep their original local y272 anchor,
-producing the same on-screen catch position when changing scene.
+y0..504. The close-up places the ship center at 98 plus the catch offset
+from x=62, reflected about screen x=80 for the opposite tower. Its final
+world y is 260 and the camera stops at y=240 measured from the top.
 
 Main propulsion uses Q256 velocity impulse and propellant accounting:
 
