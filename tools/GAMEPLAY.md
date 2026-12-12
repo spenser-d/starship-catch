@@ -27,10 +27,10 @@ slots, so particle admission checks each occupied scanline.
 `tower_side` is 0 for left or 1 for right. Both Normal and Hard seed native RNG
 and select rnd(2) on a new title launch. Retry preserves the selection.
 `flight_right` and `secured_right` use exact horizontal reflections of the
-tower backgrounds and arm frames. The caption stays left to right. Physics keeps canonical left-tower
-coordinates for equal difficulty; right-side controls and rendered positions,
-tilt, RCS direction and celebration origins reflect into screen coordinates.
-The mirrored hull origin is144*16-x. The right arm/rear-tip origins are69px.
+tower backgrounds and arm frames. The caption stays left to right. Physics
+uses left-tower coordinates for both sides. On the right, the game reflects
+the controls, rendered positions, tilt, jet direction and celebration origins.
+The mirrored hull origin is `144 * 16 - x`. Both right arm origins are at x=69.
 
 The bottom HUD shows fuel, vertical speed, height, and arm state with a closure
 meter throughout flight. A separate pinned TOWER card and arrow stay at screen
@@ -38,77 +38,84 @@ y=8 on the selected tower side, independent of camera scrolling. HUD glyphs
 stay within the reserved 64-tile UI budget. Catch-arm objects remain behind the
 HUD until clear of it; window priority prevents overdraw on the dark panel.
 
-Positions and velocities use1/16pixel units. Flight starts at(112,40),
-descending at8units/update with180fuel units. The HUD retains the requested10%
-start on its1800-unit game scale. The underlying assumed model maps180units to
-45t of landing propellant and uses150t dry mass. These are game tuning inputs.
+Positions use sixteenths of a pixel. Flight starts at (112, 40), descending
+at 8 subpixels per update with 180 fuel units. A full tank holds 1,800 units,
+so the initial HUD reads 10%. The game models that reserve as 45 t of
+propellant and assumes a dry mass of 150 t.
 
-`world.py` adds192pixels of upper-atmosphere coast. Flight is160x576; the usable
-receiving span is x52..72 at y464, with the original2px perfect and6px capture
-tolerances. The camera center clamps72..504 and hull origin clampsx0..144,
-y0..504. The close-up places the ship center at 98 plus the catch offset
-from x=62, reflected about screen x=80 for the opposite tower. Its final
-world y is 260 and the camera stops at y=240 measured from the top.
+`world.py` adds 192 pixels of upper-atmosphere coast. The flight scene is
+160×576 pixels. The receiving span runs from x=52 to 72 at y=464, with a
+2-pixel tolerance for perfect aim and 6 pixels for capture. The camera center
+ranges from y=72 to 504. The hull origin ranges from x=0 to 144 and y=0 to
+504. The close-up places the ship center at 98 plus the catch offset from
+x=62, reflected about x=80 for the opposite tower. The final ship and camera
+heights are y=260 and y=240 respectively.
 
-Main propulsion uses Q256 velocity impulse and propellant accounting:
+### Propulsion
 
-- Gravity contributes21/256velocity units per update.
-- Each sea-level engine represents250tf. Gross impulse is
-  floor(21000*engine_count/(600+fuel)), preserving the assumed thrust/weight
-  ratio while the mass gradually falls from195t toward150t.
-- Each lit engine costs96/256fuel units/update, approximating330s Isp with
-  about7.5physical seconds per game second for fuel pacing. World motion and
-  vehicle/camera scale remain tuned for the game.
-- Start with three engines. Below80pixels above the catch and at vy<=6,
-  reduce to two. At vy<=3 reduce to one. A renewed fast descent restores two
-  engines at vy>=8, then three at vy>=10/12. Selection is automatic.
-- A requests full thrust from the selected engines. Releasing A coasts; there
-  is no free hover assistance. One-engine button duty cycling can hold a hover.
-- Charge fractional propellant and deliver proportional impulse every lit
-  update. The final partial burn is prorated. Tapping cannot obtain the old
-  fourth-global-tick thrust for a quarter of the cost.
-- Keep fractional velocity and fuel carries through normal updates and pause;
-  reset all carries and engine state on retry. Lit engines are represented by
-  three/two/one plume frame groups in the existing16x32exhaust actor.
+- Gravity adds 21/256 velocity units per update.
+- Each engine represents 250 tf. Gross impulse is
+  `floor(21000 * engine_count / (600 + fuel))` as mass falls from 195 t to 150 t.
+- Each lit engine costs 96/256 fuel units per update. The fuel model assumes
+  330 s specific impulse and about 7.5 physical seconds per game second.
+- Start with three engines. Within 80 pixels of the catch, drop to two at
+  `vy <= 6`, then one at `vy <= 3`. A faster descent restores a second engine
+  at `vy >= 8` and a third at `vy >= 10`. At `vy >= 12` all three come on
+  regardless of the previous stage.
+- A requests full thrust from the selected engines. Releasing A lets the ship
+  coast. Pulsing A with one engine can hold a hover. A partial final burn
+  delivers impulse proportional to fuel spent.
+- Fractional velocity and fuel persist across updates and pauses. Retry resets
+  both carries and engine staging. The 16×32 exhaust actor shows the active
+  engine count.
 
-Left/right responds immediately, then adds one lateral unit every3firing
-updates. Full lateral speed takes22updates. Powered release braking removes
-one unit every2updates, stopping full drift in15updates over3.5pixels. Each
-actual lateral impulse costs64/256fuel units; partial final impulses retain
-fractional velocity. Main thrust has fuel priority. Empty tanks coast without
-powered steering/braking; outward input against a stopped edge spends nothing.
-Velocity bounds remain vx-8..8 and vy-8..16. Source positions stay signed until
-clamped before conversion to native unsigned1/32pixel actor coordinates.
+Left or right adds one lateral unit immediately and every 3 firing updates
+thereafter. Full lateral speed takes 22 updates. Releasing the D-pad removes
+one unit every 2 updates, stopping full drift in 15 updates over 3.5 pixels.
+Each lateral impulse costs 64/256 fuel units. Partial impulses retain fractional
+velocity. Main thrust has priority. Empty tanks disable steering and braking.
+Pushing outwards at a stopped edge spends nothing. Velocity limits are
+`-8 <= vx <= 8` and `-8 <= vy <= 16`. Positions stay signed until clamped
+and converted to unsigned actor coordinates in units of 1/32 pixel.
 
-Both modes automatically acquire the projected descending path from y368,
-96pixels above the catch. Closure follows approach height, holds during hover,
-and reopens when the path is abandoned. Hard B overrides closure. Normal grades
-an aligned rough catch through softness; Hard retains vy<=8,|vx|<=6 and
-|tilt|<=1 impact limits. Fast crossings still check previous/current y.
+### Approach
 
-The reference pilot coasts, predicts stopping distance through engine changes,
-and uses ordinary controls. Both reference catches take548logical updates
-(9.13simulation seconds), reach1000points, and retain78fuel units, roughly19.5t
-in the assumed model. Hardware frame timing is established separately by ROM
-playtests. From an assumed20t remainder, the host/native-C hover check supports
-330updates (5.5simulation seconds); a genuine ordinary-input cartridge replay
-also verifies120updates of stationary hover with decreasing fuel.
+Both modes acquire a projected descending path starting at y=368, 96 pixels
+above the catch. Closure follows approach height, holds during hover and
+reverses when the ship abandons the path. Holding B in Hard forces closure.
+Normal grades an aligned rough catch through softness. Hard also requires
+`vy <= 8`, `abs(vx) <= 6` and `abs(tilt) <= 1` at impact. The game checks
+both previous and current y to detect fast crossings.
+
+The reference pilot coasts and predicts stopping distance through engine
+changes. Both catches take 548 simulation updates (9.13 simulation seconds),
+score 1,000 points and retain 78 fuel units (19.5 t in the model). Cartridge
+frame timings are measured separately. With 20 t left, the native C hover test
+supports 330 updates (5.5 simulation seconds). A cartridge replay also verifies
+120 updates of stationary hover with decreasing fuel.
 
 ## Score
 
-Alignment is400 points anywhere in the receiving span or within two pixels of
-its edges, then loses six points per excess subpixel. Softness is400 at |vx|<=1
-and vy<=2, with penalties above those bands.
-Fuel is200points at >=36remaining (20% of the entry reserve), then scales as
-fuel*50/9. Score1000
-sets perfect1; all other scores set perfect0. Percentages truncate score/10.
-The perfect fuel band explicitly allows real engine use. Session bests are
-updated only on successful capture, separately by mode, and survive retries.
+- **Aim** awards 400 points within two pixels of the span, then deducts six
+  per additional subpixel.
+- **Softness** awards 400 points at `abs(vx) <= 1` and `vy <= 2`, with
+  penalties above those bands.
+- **Fuel** awards 200 points for at least 36 units (20% of the reserve).
+  Below that threshold the score is `floor(fuel * 50 / 9)`.
+
+Only 1,000 points sets `perfect = 1`. The displayed percentage is
+`floor(score / 10)`. Successful catches update separate session records for
+each mode. Both records survive retries.
 
 ## Reason codes
 
-1 tower strike; 2 too fast; 3 missed alignment/tilt; 4 early closure/arm strike;
-5 late closure; 6 fell below tower; 7 out of bounds.
+1. Tower strike
+2. Too fast
+3. Missed alignment or excessive tilt
+4. Early closure or arm strike
+5. Late closure
+6. Fell below the tower
+7. Out of bounds
 
 ## Evidence and playback
 
@@ -118,21 +125,21 @@ failure, early/late closure, release reversal, fuel exhaustion/coasting, missed
 alignment, excessive speed, pause freezing, and retry/record persistence.
 
 An independent interpreter runs the generated native event arrays and checks
-every frame of both reference runs against the pure simulation. Generated
-`reference_inputs.json` contains run-length encoded button holds for replay:
-each run is548 simulation updates, final x60.25,y464,vx0,vy2/16,fuel78,
-arms24,score1000. Begin the trace at the first
-simulation tick after `init_attempt()`; opening/menu/fade frames are excluded.
+every frame of both reference runs against the simulation. The generated
+[reference inputs](reference_inputs.json) contain run-length encoded button
+holds. Each run ends after 548 updates at (60.25, 464) with `vx=0`,
+`vy=2/16` pixel per update, 78 fuel units, arm position 24 and 1,000 points.
+Start at the first simulation tick after `init_attempt()`, excluding opening,
+menu and fade frames.
 
-This is authored logic and model evidence. Build the genuine ROM and play actual
-emulator inputs to verify rendered timing, catch/arm presentation, and hardware
-sprite/palette behavior.
+For rendered timing, catch animation, palette and sprite checks, see the
+[cartridge replay report](../artifacts/daylight/verification.json).
 
 ## Native C parity
 
 Run `python3 plugins/starship-flight/tests/native_parity.py`. It compiles the
 exact production C using small host adapters and compares every gameplay
-variable against the Python reference on every frame of both548-frame
+variable against the Python reference on every frame of both 548-frame
 perfect runs. It also verifies paused-state freezing and the exact 120-frame
 banana phase transition. The adapters do not emulate actor rendering, banking,
 CPU-cycle timing, or hardware sprite limits; genuine GBDK/emulator checks remain

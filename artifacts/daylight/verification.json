@@ -1,8 +1,20 @@
 {
-  "romSha256": "c9243751c4a4cc94a5b3bfe5dc9cdb64d5fc91ad57421391ccad5b5194f9bd43",
-  "webSha256": "180653b64b87a4247a26ef1f4037d52288cb0f5fa9432dfd737b9697e805f207",
+  "romSha256": "c04a03a67376c1cfa72bad60143538fab16bb7c874526afe57b277a25ddcee3a",
+  "webSha256": "022651ccdb29fe60bc60bfebb638f6485663a7e4344dc0022d0e5c2d29da999e",
   "hardwareTested": false,
-  "title": "Compared the frame 120 PNG against the previous ROM and verified file checksums for title, cursor and scene resources.",
+  "title": {
+    "frame": 120,
+    "file": "artifacts/visuals/title.png",
+    "source": "ModRetro emulator, native 160x144. Title hull projected from the neutral catch sprite.",
+    "changedPixels": 1481,
+    "changedBoundsInclusive": [
+      96,
+      4,
+      154,
+      63
+    ],
+    "replayComparison": "Replayed both input traces on the old and new cartridge and browser ROMs in PyBoy. All RGB frames matched after frame 133 through 1575 on Normal and after frame 182 through 1648 on Hard. Both new cartridge runs also scored 1000 in the ModRetro emulator."
+  },
   "method": "ModRetro source-debug emulator. Each input pair is a count of emulator frames followed by the full held buttons. Empty means neutral. Initial neutral frames start at boot.",
   "normal": {
     "inputs": [
@@ -212,5 +224,10 @@
       "peakObjects": 10,
       "overLimitScanlines": 0
     }
+  },
+  "previousBuild": {
+    "romSha256": "c9243751c4a4cc94a5b3bfe5dc9cdb64d5fc91ad57421391ccad5b5194f9bd43",
+    "webSha256": "180653b64b87a4247a26ef1f4037d52288cb0f5fa9432dfd737b9697e805f207",
+    "note": "Original recording, scene stills, additional checks and scanline samples. All listed landing stills were matched to the new builds at their original frames."
   }
 }

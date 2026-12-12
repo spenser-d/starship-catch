@@ -2,6 +2,7 @@
   "romSha256": "1a994659b4f78c8f35e6748e1f9fa3a54418bf1c6e189baf215732ab293f26a4",
   "webSha256": "35e4bc41a2e5b0f8da83060832c249860e3166db49676d7fcb8b0275708ebae2",
   "source": "ModRetro emulator observations at native 160x144. Frames counted from cold start. Scanline samples are instantaneous.",
+  "titleScreenshot": "title.png now shows the current cartridge at frame 120. See ../daylight/verification.json for its build and comparison.",
   "frames": {
     "title": 120,
     "orbit": 196,

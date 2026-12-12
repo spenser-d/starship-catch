@@ -43,8 +43,8 @@ PALETTES.update(
     catch_vent=swatches('FFFFFF','E8F4F7','E8F4F7','C7D9E3'),
     steel_logo=swatches('FFF7DE','7BDEFF','2173B5','081831'),
     gold_logo=swatches('FFF7AD','FFBD31','D64A21','081831'),
-    title_ship=swatches('FFF7DE','94C6E7','426394','081831'),
-    title_flame=swatches('FFF7DE','FFB55A','EF5242','081831'),
+    title_ship=swatches('F2F6E2','94AABE','354F69','081831'),
+    title_flame=swatches('FFF7EF','D6B5FF','FFAD63','081831'),
     title_rim=swatches('D6FFFF','29DEEF','107BBD','081831'),
     title_water=swatches('FFF7DE','8CCEE7','187BA5','083952'),
     sprite_mist=swatches('F7FFFF','BDE7F7','BDE7F7','73B5CE'),
@@ -72,7 +72,7 @@ BACKGROUND_REGIONS = {
     'flight': [(3,0,0,20,26),(6,0,26,20,14)] + coast_slots((240+TOWER_OFFSET)//8),
     'secured': [(1,1,30,7,15),(1,8,35,7,3),(1,8,37,3,2),
                 (1,8,42,4,2),(2,5,35,2,4),(3,0,45,20,3)],
-    'title': [(1,0,4,12,4),(2,12,0,8,8),(3,12,6,3,2),
+    'title': [(1,0,4,12,4),(2,12,0,8,8),(3,12,6,2,2),
               (4,0,8,20,3),(5,0,10,20,1),(1,0,16,20,2)],
 }
 def tile_slots(name, width, height):

@@ -1,6 +1,6 @@
 """Pixel lettering and the orbital illustration above the native selector."""
 from build_art import Canvas, SRC
-from opening_design import poly
+from daylight import close_ship
 from build_hud import FONT
 
 ROW_Y=(94,106,118)
@@ -36,10 +36,56 @@ def word(out,text,x,y,scale,height):
         if (u,v+1) not in face:c=2
         out.dot(u,v,SRC[c])
 
+def starship(out):
+    """Project the catch scene's neutral hull onto the title diagonal."""
+    body = close_ship(0)
+    nose_x, nose_y = 154, 4
+    axis = body.w // 2
+    for y in range(nose_y, 64):
+        for x in range(96, out.w):
+            # Inverse 45-degree projection, with the dark side facing Earth.
+            dx, dy = x - nose_x, y - nose_y
+            u, v = axis + dx + dy, dy - dx
+            if not 0 <= u < body.w or v < 0:
+                continue
+            if v >= 90:
+                # Three cores merge into a single tapered exhaust.
+                d = v - 90
+                if abs(u - axis) > (27 - d) // 4:
+                    continue
+                if d < 5:
+                    hot = u in (12, 13, 16, 17, 20, 21)
+                else:
+                    hot = abs(u - axis) <= (19 - d) // 4
+                out.dot(x, y, SRC[3 if hot else 2])
+                continue
+
+            c = body.p[v * body.w + u]
+            if not c[3]:
+                continue
+            # Against space the black silhouette needs a rim on the far side.
+            if c == SRC[0]:
+                edge = u == body.w - 1 or not body.p[v * body.w + u + 1][3]
+                c = SRC[2 if u >= axis and edge else 1]
+            # Group the two thin glints into one continuous diagonal reflection.
+            if u == axis and v < 8:
+                c = SRC[3]
+            if 10 <= v < 87:
+                if u == axis:
+                    c = SRC[2]
+                if u in (13, 14):
+                    c = SRC[3]
+            if v in (21, 22, 69, 70, 85, 86) and 9 <= u <= 21:
+                c = SRC[2 if u < axis else 1]
+            if 24 <= u < 28 and 70 <= v < 88:
+                c = SRC[0 if u == 24 else 1]
+            if 9 <= u <= 22 and v >= 88:
+                c = SRC[0]
+            out.dot(x, y, c)
+
+
 def title():
     out=Canvas(160,144,SRC[0])
-    def shape(points,c):
-        poly(out,points,SRC[c])
     for x,y,r in [(4,6,0),(21,4,0),(35,7,0),(65,4,1),(85,6,0),(98,15,0),
                   (12,33,0),(88,34,0),(5,48,0),(46,62,0),(82,64,0),
                   (102,5,0),(111,11,2),(132,4,0),(152,31,1),(144,54,0),
@@ -52,27 +98,7 @@ def title():
         out.rect(0,y,w,1,SRC[2 if y%2 else 1])
     word(out,'STARSHIP',4,10,2,17)
     word(out,'CATCH',6,35,3,23)
-    # A larger steel ship clear of the type. Hard edges and reflected blue
-    # on the heat-shield side read even with three opaque hues per cell.
-    shape([(111,43),(121,49),(96,64),(102,55),(98,56)],1)
-    shape([(111,44),(119,48),(99,61)],2)
-    shape([(112,44),(117,47),(102,58)],3)
-    shape([(134,17),(130,11),(123,7),(123,17),(128,24)],1)
-    shape([(132,19),(125,11),(125,17),(128,22)],2)
-    shape([(140,22),(151,24),(153,30),(142,29),(135,27)],1)
-    shape([(142,24),(150,25),(151,27),(139,26)],2)
-    shape([(119,27),(102,27),(98,33),(112,38)],1)
-    shape([(117,28),(103,28),(100,32),(110,34)],2)
-    shape([(116,29),(103,29),(101,31),(112,31)],3)
-    shape([(128,37),(131,54),(124,58),(119,46)],1)
-    shape([(126,39),(129,53),(126,55),(121,46)],2)
-    shape([(107,40),(132,14),(142,9),(153,6),(149,15),(143,24),(119,50)],1)
-    shape([(107,39),(132,14),(142,9),(153,6),(144,19),(117,48)],2)
-    shape([(110,39),(133,14),(143,9),(151,7),(136,19),(114,43)],3)
-    for x,y in [(112,35),(119,28),(133,14)]:
-        out.line(x,y,x+11,y+10,SRC[1])
-        out.line(x+1,y,x+7,y+5,SRC[3])
-    out.line(107,40,118,50,SRC[0]);out.line(108,39,119,49,SRC[3])
+    starship(out)
     # Atmospheric limb, ocean and small cloud systems.
     for x in range(160):
         h=66+((x-84)**2//346)

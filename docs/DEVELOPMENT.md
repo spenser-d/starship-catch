@@ -83,8 +83,9 @@ plays before the switch to the secured scene so contact stays in sync.
 The scripted effects share a single player, so a new cue interrupts its
 predecessor.
 
-The [sound report](../artifacts/sound/verification.json) includes the
-button timings and capture settings for the stereo replay.
+The earlier [sound report](../artifacts/sound/verification.json) includes
+the button timings and capture settings for the
+[stereo replay](../artifacts/sound/starship-catch.wav).
 
 ## Validate changes
 
@@ -114,6 +115,21 @@ current static 8×16 sprite sheets and GB Studio 4.3 CGB allocation.
 See the [scene budgets](../artifacts/daylight/tiles.json) and
 [emulator observations](../artifacts/daylight/verification.json). The latter
 include input timings, frame numbers and sampled scanline peaks.
+
+## Instruction booklet
+
+The [player guide](../README.md) links to the [reading edition](manual/booklet.pdf)
+and the [duplex print layout](manual/print.pdf). The latter places pages
+8/1 and 6/3 on the front, with 2/7 and 4/5 on the reverse.
+
+When refreshing the illustrations, match the cartridge hash to the
+[daylight playtest](../artifacts/daylight/verification.json) and replay its
+Normal inputs from boot. Use the [title capture](../artifacts/visuals/title.png)
+at frame 120 for the README banner, front cover and controls page. The
+booklet also uses orbit at 210 and entry at 365. The extra screenshots in `docs/manual/` show steering
+at 614, approach at 1031 and results at 1575. The [landing clip](../artifacts/daylight/landing.gif)
+and stills match the frames after the title update.
+Older captures stay with their development reports.
 
 ## Repository housekeeping
 

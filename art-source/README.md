@@ -9,7 +9,9 @@ and the complete resource regeneration order. The generators require Python 3, P
 
 - `native_base.py` preserves the original drawing primitives and source data.
 - `tools/daylight.py` draws the close-up, suspended ship, girder, vapor and caption.
-- `tools/title_art.py` draws the two-tone lettering, ship, Earth and menu.
+- `tools/title_art.py` draws the two-tone lettering, Earth and menu. It projects
+  the neutral `daylight.close_ship(0)` pose onto a 45-degree diagonal and
+  lights the heat shield against space. The title and catch share one hull.
 - `tools/coastal_art.py` adapts the supplied v3.2 cloud contours and coast
   to the live catch location. The sky uses 124 shared patterns at the entry
   handoff. The tower and lift are protected during pattern sharing.

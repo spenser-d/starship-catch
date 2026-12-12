@@ -24,7 +24,7 @@ The wider catch span and readable HUD are verified in
 `artifacts/readable-hud-wide-catch-verification.json`; the genuine native demo
 is `artifacts/readable-hud-wide-catch.gif`.
 
-The current low-reserve/heavy-motion build is verified in
+The low-reserve revision is verified in
 `artifacts/heavy-return-instruments-verification.json`, with a genuine native
 playthrough in `artifacts/heavy-return-instruments.gif`.
 
@@ -55,50 +55,49 @@ manifest is `art-source/opening-keyframes/manifest.json`. Bright cyan atmosphere
 blue water, cream clouds and the cream/blue/navy ship are quantized to RGB555.
 The catch area and gameplay engine retain their previous geometry and behavior.
 
-The updated art is now compiled into the main ROM. Native emulator playtests
+The opening artwork was integrated into the main ROM. Native emulator playtests
 verified the full unskippable opening and continuous flight handoff, followed by
 100% catches on Normal's left tower and Hard's right tower. Both reference
 approaches retain the same fuel balance. See
 `artifacts/new-art-main-rom-verification.json` and the genuine recorded
 playthrough in `artifacts/new-art-main-rom.gif`.
 
-
 `artifacts/opening-keyframes/verification.json` records this conversion's native
 build and static graphics checks. The authored storyboard and source animation
 are design previews, not captured gameplay. Earlier real-ROM playthroughs above
 verify their respective older builds, not this converted opening.
 
-The current descent transition is verified in
+The continuous descent transition is verified in
 `artifacts/continuous-descent-verification.json`. Atmospheric entry scrolls
 through a cloud bank into the exact gameplay sky. The final cut keeps matching
 framing and has no fade to black; shared background and ship tile allocations
 keep the artwork visible during loading. The HUD appears once all rows are
 ready. Hard's right-side mission mirrors both the entry and gameplay views.
-Both unchanged reference approaches still score100% with78fuel units left,
-from the same10% reserve. Watch the genuine short transition in
+Both reference approaches scored 100% with 78 fuel units left
+from the same 10% reserve. Watch the genuine short transition in
 `artifacts/continuous-descent-handoff.gif`, or the full native playthrough in
 `artifacts/continuous-descent-playthrough.gif`. The earlier orbit-to-entry
 shot retains its short cinematic fade.
 
-The latest arm graphics, persistent tower direction, and randomized Normal
+The revised arm graphics, persistent tower direction, and randomized Normal
 layout are verified in `artifacts/visible-arms-random-tower-verification.json`.
 Real Normal playthroughs independently chose and caught both tower sides at
-100%, each retaining78fuel units. Retry kept its tower side. Sampled approach
+100%, each retaining 78 fuel units. Retry kept its tower side. Sampled approach
 OAM peaked at ten objects with no over-limit scanlines. The compiled graphics
 allocation fits with three tiles spare per bank; exact counts are recorded in
 `artifacts/compiled-catch-graphics-budget.json`. Watch the actual closing motion
 in `artifacts/visible-closing-arms-normal-left.gif` and
 `artifacts/visible-closing-arms-normal-right.gif`.
 
-The tower cue now uses pinned native sprites, keeping its exact screen position
-8pixels below the top as the camera descends or rises. Its arrow and placement
+The tower cue switched to pinned native sprites, keeping its exact screen position
+8 pixels below the top as the camera descends or rises. Its arrow and placement
 identify the tower side. It hides on pause and returns to the same position on
 resume. The lower HUD remains reserved for telemetry and arm closure; the old
-scenery placards were removed. Both Normal layouts still score100% with78fuel
-units remaining. The marker stayed at y8 through all eight camera pixel offsets,
+scenery placards were removed. Both Normal layouts scored 100% with 78 fuel
+units remaining. The marker stayed at y=8 through all eight camera pixel offsets,
 and sampled scanlines stayed within the ten-object hardware limit. Verification
 and a genuine recorded view are in `artifacts/steady-tower-verification.json`
-and `artifacts/steady-tower-right.gif`. The compiled allocation uses162of164
+and `artifacts/steady-tower-right.gif`. The compiled allocation used 162 of 164
 sprite tiles per bank, recorded in `artifacts/steady-tower-graphics-budget.json`.
 
 ## Repository cleanup
@@ -131,7 +130,7 @@ perfect-catch fanfare.
 The [visual checks](../artifacts/visuals/verification.json) cover a Normal
 left catch and Hard right catch in the updated cartridge. Compare the
 [previous approach](../artifacts/approach/burn.png) with the
-[new coastline](../artifacts/visuals/normalburn.png). The window now starts
+[first coastal build](../artifacts/visuals/normalburn.png). The window now starts
 at screen x=0, keeping the entire lateral gauge visible. The catch geometry,
 scoring rules, fuel model and soundtrack carry over from the sound build.
 
@@ -142,3 +141,10 @@ hull, higher tower roof, tidal flats, trussed arms and the daylight camera
 cut. The [verification report](../artifacts/daylight/verification.json)
 records the Normal and Hard controls and scanline samples. The score,
 physics, sound assets and title screen are unchanged.
+
+## Shared Starship artwork
+
+The [title screen](../artifacts/visuals/title.png) now uses the same hull as
+the daylight catch. The new illustration also appears in the README, on the
+booklet cover and beside the controls. The [replay comparison](../artifacts/daylight/verification.json)
+checks the title region and both tower approaches in the cartridge and web ROMs.

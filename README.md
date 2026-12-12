@@ -1,104 +1,133 @@
-# Starship Catch
+<h1 align="center">
+  <img src="docs/manual/cover.png" width="816" alt="Starship Catch · Instruction Booklet">
+</h1>
 
-A Starship catching game for Game Boy Color and ModRetro Chromatic. Guide the
-returning ship toward the tower, manage a 10% fuel reserve, and brake into the
-chopstick arms. A perfect catch earns a shower of bananas.
+<p align="center">
+  <b>1 PLAYER &nbsp; • &nbsp; GAME BOY COLOR &nbsp; • &nbsp; MODRETRO CHROMATIC</b><br>
+  <a href="build/rom/starship-catch.gb">Game ROM</a> &nbsp; / &nbsp;
+  <a href="#getting-started">Play in your browser</a> &nbsp; / &nbsp;
+  <a href="docs/manual/booklet.pdf">Read the booklet</a> &nbsp; / &nbsp;
+  <a href="docs/manual/print.pdf">Print and fold</a>
+</p>
 
-![Title](artifacts/visuals/title.png) ![Orbit](artifacts/visuals/orbit.png) ![Landing burn](artifacts/daylight/burn.png) ![Daylight close-up](artifacts/daylight/secured.png)
+> **Tower to Starship.** We have you in sight. Ten percent fuel remaining.
+> Bring her in.
 
-[Watch the landing and close-up](artifacts/daylight/landing.gif). The camera
-moves in as the ship settles beneath the truss and residual vapor clears.
+Somewhere under those clouds, two steel arms are waiting for you. Find the
+tower, line up between the arms and fire your engines just in time to settle
+into their grip. There's no landing pad down there!
 
-[Listen to a perfect catch](artifacts/sound/starship-catch.wav) from the
-title theme through the final burn and the two-stage latch. Headphones
-bring out the movement of the side jets.
+**Contents** &nbsp; [Getting started](#getting-started) · [Controls](#controls) ·
+[Flight instruments](#flight-instruments) · [Your first catch](#your-first-catch) ·
+[Scoring](#scoring) · [Pilot's log](#pilots-log)
 
-## Requirements
+## Getting started
 
-Choose one way to play:
+**On a handheld or emulator** load [Starship Catch](build/rom/starship-catch.gb)
+on a Codex cartridge for ModRetro Chromatic or open it in a Game Boy Color
+emulator.
 
-- **ModRetro Chromatic:** a Chromatic and a Codex cartridge loaded with
-  [starship-catch.gb](build/rom/starship-catch.gb).
-- **Emulator:** a Game Boy Color compatible emulator and the same ROM.
-- **Browser:** a modern browser and a local HTTP server. Python 3 can serve the
-  included [browser build](build/web).
-
-To edit or compile the game, use GB Studio 4.3.2. Python 3, Pillow and NumPy are needed
-only when regenerating artwork and project resources.
-
-## Play in your browser
-
-From the repository root, run:
+**In a browser** run the following command from the repository root with
+Python 3, then open [localhost:8000](http://localhost:8000). You can also use
+the on-screen buttons.
 
 ```sh
 python3 -m http.server 8000 --directory build/web
 ```
 
-Open [localhost:8000](http://localhost:8000) to play. The browser build also
-provides on-screen controls.
+On the title screen, press **Up** or **Down** to choose, then press **START** or **A**.
 
-| Action | Chromatic / game buttons | Browser keyboard |
+- **NORMAL** lets you learn the approach. A rough catch can still count.
+- **HARD** requires a straight ship, little sideways drift and a descent speed of **30 or less** at contact.
+- **HOW TO FLY** gives you a quick refresher. Press **A** to turn the pages.
+
+## Controls
+
+| Game button | Keyboard | What it does |
 | --- | --- | --- |
-| Move sideways | D-pad left / right | Left / right arrows |
-| Slow descent | Hold A | Hold Z |
-| Force arms closed in Hard | Hold B | Hold X |
-| Launch a mission | Start or A | Enter or Z |
-| Confirm menus / results | A | Z |
-| Pause | Start | Enter |
+| **↑ ↓** | <kbd>↑</kbd> <kbd>↓</kbd> | Move the menu cursor. |
+| **← →** | <kbd>←</kbd> <kbd>→</kbd> | Fire the side jets. Release to brake sideways. |
+| **A** | <kbd>Z</kbd> | Hold to slow your fall. Release to coast. Press to confirm a choice. |
+| **B** | <kbd>X</kbd> | Hold to force the arms shut in Hard mode. |
+| **START** | <kbd>Enter</kbd> | Launch from the title screen or pause in flight. |
 
-## How to play
+**Need another try?** Press **START**, choose **RETRY** and press **A**.
+You'll skip the orbital opening and approach the same tower again.
+Starting a new mission from the title screen picks a tower side at random.
 
-- Choose Normal or Hard, then press Start or A. The orbital opening plays in
-  full and continues into the descent. Retries return directly to flight.
-- Coast toward the tower, then hold A to brake. The ship has momentum; side
-  thrusters and powered drift braking also consume fuel, at a lower rate than
-  the main engines.
-- Watch the TOWER arrow near the top of the screen. It stays fixed while the
-  camera scrolls. New missions choose a left or right tower in either mode;
-  retries keep the same side.
-- Catch anywhere along the receiving arm span with enough tower clearance.
-  The arms close automatically as the descending path aligns with the tower.
-  Hard has stricter impact limits and lets you hold B to force closure.
-- Steer the AIM marker into the cyan gate. ALIGNED means the ship is over
-  the arm span. Release the D-pad to let the side jets stop your drift.
-- The four fuel blocks show the return reserve. The number shows the share
-  of the entire tank left, starting at 10%. The lower bar tracks arm closure.
-- ALT counts down to the catch. The speed arrow turns gold above 30 in the
-  last 96 pixels. A cyan down arrow means a gentle descent. In Hard, arrive
-  at 30 or less and settle sideways motion too.
-- The results show up to 400 points each for aim and softness, plus up to
-  200 for fuel. Keep at least a fifth of the return reserve for full fuel points.
-  A 100% catch triggers the banana celebration. Press A at the secured prompt
-  to see CAUGHT / BEST, then choose a retry or the main menu.
+## Flight instruments
 
-Best scores last for the current game session, separately for Normal and Hard.
+| Find the tower | Check your aim | Watch your speed |
+| :---: | :---: | :---: |
+| ![The TOWER arrow points left while the ship steers toward the gate](docs/manual/steer.png) | ![ALIGNED above the cyan gate, descending at 60 with 56 altitude left](docs/manual/approach.png) | ![The landing burn slows the ship to 33 at ALT 22](artifacts/daylight/burn.png) |
 
-## Edit and build
+- **TOWER** points toward the tower even while it's hidden below the clouds.
+- **AIM** shows your position over the arms. Move the marker into the cyan
+  gate until **ALIGNED** appears. You can still drift right through it!
+- **FUEL** starts at **10%** of a full tank. The four blocks show that entire
+  landing reserve. Steering, stopping a drift and firing the main engines all use fuel.
+- **ALT** counts down to the arms. The arrow beside your speed turns gold
+  above **30** in the last **96** units of altitude. A cyan down arrow means
+  you're descending gently.
+- **ARMS** shows how far the arms have closed. They follow your projected
+  path automatically in both modes. Watch for **CLOSING** as you come in.
 
-Open [project.gbsproj](project.gbsproj) in GB Studio 4.3.2. The checked-in
-resources and project-local engine plugin are ready to compile. The current
-ROM is [build/rom/starship-catch.gb](build/rom/starship-catch.gb).
+## Your first catch
 
-See the [development guide](docs/DEVELOPMENT.md) for the source layout,
-resource regeneration, and validation commands. The [artwork guide](art-source/README.md)
-explains native sprites, palettes, and source previews.
+1. **Steer early.** As soon as you take control, follow the tower arrow.
+   Let go of the D-pad as the marker enters the gate. Give the side jets
+   time to bring you to a stop.
+2. **Let her fall.** With the ship lined up, take your thumb off **A**.
+   Save the main engines for the last stretch.
+3. **Make the burn.** If you're falling at **60**, try holding **A** around
+   **ALT 50**. When the down arrow turns cyan, ease off. Tap **A** again if
+   you start picking up speed.
+4. **Listen for the latch.** Let the arms take the weight. Once the vapor
+   clears and the results prompt appears, release **A** and press it again.
 
-## Verification
+> **From the pilot's log** &nbsp; In [this perfect run](artifacts/daylight/landing.gif)
+> we started the burn at ALT 51, eased off at 3 and fired once more at 2.
+> The ship met the arms at speed 7. We never touched **B**.
 
-The [sound verification report](artifacts/sound/verification.json)
-records the cartridge and browser builds. Native emulator playthroughs scored
-100% on Normal with the left tower and Hard with the right. The native
-and web ROMs produced identical audio when replayed in PyBoy. Physical
-hardware remains untested.
+**Trouble on Hard?** If you see **EARLY CLOSURE**, leave **B** alone on
+your next run. For **LATE CLOSURE**, line up higher so the arms have time
+to close. If you see **TOO FAST** even at 30 or less, check your sideways drift.
 
-The [earlier approach checks](artifacts/approach/verification.json) show
-how a full-speed landing loses softness points.
+## Scoring
 
-| Lining up | Braking | Full-speed catch |
-| --- | --- | --- |
-| ![Alignment gauge](artifacts/approach/lineup.png) | ![Final burn](artifacts/approach/burn.png) | ![Score breakdown](artifacts/approach/rough.png) |
+| Contact | Ship secured | Flight report |
+| :---: | :---: | :---: |
+| ![The arms close around the ship at speed 7](artifacts/daylight/contact.png) | ![Starship hangs beneath the truss in daylight](artifacts/daylight/secured.png) | ![A 100 percent catch with full points in all three categories](docs/manual/results.png) |
 
-Earlier reports and clips are indexed in the
-[development history](docs/DEVELOPMENT_HISTORY.md).
+| Category | Maximum | How to earn full marks |
+| --- | ---: | --- |
+| AIM | 400 | Settle anywhere along the usable arm span. |
+| SOFTNESS | 400 | Come in with a cyan down arrow and almost no sideways motion. |
+| FUEL | 200 | Save at least one fifth of your starting reserve. One full block is plenty. |
+| **TOTAL** | **1,000** | **100%** |
 
-Inspired by SpaceX catch footage.
+<details>
+<summary><b>What happens on a perfect catch?</b></summary>
+
+![Bananas rain down over the secured ship](artifacts/daylight/perfect.png)
+
+**GO BANANAS!** The tower crew packed a little something extra.
+
+</details>
+
+## Pilot's log
+
+**BEST** keeps a separate record for each mode until you switch off.
+Pencil in your best catches on the back of the booklet before you do.
+
+To make the booklet, print [both sides of one US Letter sheet](docs/manual/print.pdf)
+in portrait at actual size. Flip on the **long edge**. Cut across the middle.
+Fold each half down the center, then tuck pages 3–6 inside the cover.
+
+---
+
+**Workshop** &nbsp; [GB Studio project](project.gbsproj) ·
+[Build and test](docs/DEVELOPMENT.md) · [Artwork](art-source/README.md) ·
+[Current playtest](artifacts/daylight/verification.json) · [History](docs/DEVELOPMENT_HISTORY.md)
+
+Inspired by SpaceX catch footage. Tested in emulation. Physical hardware is untested.
