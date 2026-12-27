@@ -1,0 +1,278 @@
+{
+  "romSha256": "ce850eb1ba099749482922488392b5a0b882676f5fbc1bea2973308709c4717d",
+  "burnAltitude": 44,
+  "hard": {
+    "inputs": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        442,
+        ""
+      ],
+      [
+        107,
+        "right"
+      ],
+      [
+        301,
+        ""
+      ],
+      [
+        111,
+        "a"
+      ],
+      [
+        318,
+        ""
+      ],
+      [
+        16,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        0,
+        ""
+      ],
+      [
+        30,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        42,
+        ""
+      ],
+      [
+        107,
+        "left"
+      ],
+      [
+        300,
+        ""
+      ],
+      [
+        111,
+        "a"
+      ]
+    ],
+    "flights": [
+      {
+        "side": 1,
+        "start": 620,
+        "contact": 1139,
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "score": 1000,
+        "phases": {
+          "steer": {
+            "frames": 107,
+            "updates": 107,
+            "gapFrames": []
+          },
+          "coast": {
+            "frames": 301,
+            "updates": 301,
+            "gapFrames": []
+          },
+          "burn": {
+            "frames": 111,
+            "updates": 111,
+            "gapFrames": []
+          }
+        },
+        "gapsBeforeFourthUpdate": 0,
+        "longestUpdateInterval": 1,
+        "trace": "3b72708b701550469923207401612cda6012ab2bb1d7aef7a2f36ec8596acd7a"
+      },
+      {
+        "side": 0,
+        "start": 1561,
+        "contact": 2079,
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "score": 1000,
+        "phases": {
+          "steer": {
+            "frames": 107,
+            "updates": 107,
+            "gapFrames": []
+          },
+          "coast": {
+            "frames": 300,
+            "updates": 300,
+            "gapFrames": []
+          },
+          "burn": {
+            "frames": 111,
+            "updates": 111,
+            "gapFrames": []
+          }
+        },
+        "gapsBeforeFourthUpdate": 0,
+        "longestUpdateInterval": 1,
+        "trace": "2071b065b7627b794b1fd4fac1cc0eae11b7b3bf7ada88ab71383f981cd9ff49"
+      }
+    ],
+    "repeatable": true
+  },
+  "normal": {
+    "inputs": [
+      [
+        150,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        443,
+        ""
+      ],
+      [
+        107,
+        "right"
+      ],
+      [
+        301,
+        ""
+      ],
+      [
+        111,
+        "a"
+      ],
+      [
+        318,
+        ""
+      ],
+      [
+        16,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        0,
+        ""
+      ],
+      [
+        30,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        42,
+        ""
+      ],
+      [
+        107,
+        "left"
+      ],
+      [
+        300,
+        ""
+      ],
+      [
+        111,
+        "a"
+      ]
+    ],
+    "flights": [
+      {
+        "side": 1,
+        "start": 601,
+        "contact": 1120,
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "score": 1000,
+        "phases": {
+          "steer": {
+            "frames": 107,
+            "updates": 107,
+            "gapFrames": []
+          },
+          "coast": {
+            "frames": 301,
+            "updates": 301,
+            "gapFrames": []
+          },
+          "burn": {
+            "frames": 111,
+            "updates": 111,
+            "gapFrames": []
+          }
+        },
+        "gapsBeforeFourthUpdate": 0,
+        "longestUpdateInterval": 1,
+        "trace": "3b72708b701550469923207401612cda6012ab2bb1d7aef7a2f36ec8596acd7a"
+      },
+      {
+        "side": 0,
+        "start": 1542,
+        "contact": 2060,
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "score": 1000,
+        "phases": {
+          "steer": {
+            "frames": 107,
+            "updates": 107,
+            "gapFrames": []
+          },
+          "coast": {
+            "frames": 300,
+            "updates": 300,
+            "gapFrames": []
+          },
+          "burn": {
+            "frames": 111,
+            "updates": 111,
+            "gapFrames": []
+          }
+        },
+        "gapsBeforeFourthUpdate": 0,
+        "longestUpdateInterval": 1,
+        "trace": "2071b065b7627b794b1fd4fac1cc0eae11b7b3bf7ada88ab71383f981cd9ff49"
+      }
+    ],
+    "repeatable": true
+  }
+}

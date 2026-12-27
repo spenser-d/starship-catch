@@ -1,0 +1,15 @@
+{
+  "romSha256": "cc464db2e8257b3bf5d795852f585a9575eec4091f6a9400258577dff86936e1",
+  "layouts": {
+    "left": {
+      "allocated": 156,
+      "available": 164,
+      "spare": 8
+    },
+    "_right": {
+      "allocated": 156,
+      "available": 164,
+      "spare": 8
+    }
+  }
+}

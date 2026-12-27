@@ -1,0 +1,160 @@
+{
+  "romSha256": "3cca5fa3419c13381c25115826da6f626e294322bcde161dde34acc13e4ea200",
+  "scenes": {
+    "flight": {
+      "backgroundBanks": [
+        142,
+        142
+      ],
+      "sprites": {
+        "player_sprite_handoff_ship": 16,
+        "sprite_tower_arrow": 2,
+        "sprite_banana": 4,
+        "sprite_arms": 34,
+        "sprite_rear_tip": 16,
+        "sprite_ship": 22,
+        "sprite_tower_tag": 16,
+        "sprite_mist": 4,
+        "sprite_exhaust": 64
+      },
+      "allocated": 178,
+      "available": 178,
+      "spare": 0
+    },
+    "flight_right": {
+      "backgroundBanks": [
+        142,
+        142
+      ],
+      "sprites": {
+        "player_sprite_handoff_ship": 16,
+        "sprite_tower_arrow": 2,
+        "sprite_banana": 4,
+        "sprite_ship": 22,
+        "sprite_rear_tip_right": 16,
+        "sprite_tower_tag": 16,
+        "sprite_mist": 4,
+        "sprite_exhaust": 64,
+        "sprite_arms_right": 34
+      },
+      "allocated": 178,
+      "available": 178,
+      "spare": 0
+    },
+    "intro_entry": {
+      "backgroundBanks": [
+        170,
+        170
+      ],
+      "sprites": {
+        "player_sprite_entry_ship": 104
+      },
+      "allocated": 104,
+      "available": 150,
+      "spare": 46
+    },
+    "intro_entry_right": {
+      "backgroundBanks": [
+        170,
+        170
+      ],
+      "sprites": {
+        "player_sprite_entry_ship": 104
+      },
+      "allocated": 104,
+      "available": 150,
+      "spare": 46
+    },
+    "intro_orbit": {
+      "backgroundBanks": [
+        128,
+        79
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_orbit_plume": 18,
+        "sprite_orbit_ship": 124
+      },
+      "allocated": 146,
+      "available": 192,
+      "spare": 46
+    },
+    "panorama": {
+      "backgroundBanks": [
+        128,
+        41
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_banana": 4,
+        "sprite_arms": 34,
+        "sprite_rear_tip": 16,
+        "sprite_ship": 22
+      },
+      "allocated": 80,
+      "available": 192,
+      "spare": 112
+    },
+    "panorama_right": {
+      "backgroundBanks": [
+        128,
+        41
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_banana": 4,
+        "sprite_ship": 22,
+        "sprite_rear_tip_right": 16,
+        "sprite_arms_right": 34
+      },
+      "allocated": 80,
+      "available": 192,
+      "spare": 112
+    },
+    "secured": {
+      "backgroundBanks": [
+        92,
+        0
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_catch_ship": 96,
+        "sprite_girder": 6,
+        "sprite_banana": 4,
+        "sprite_vapor": 16
+      },
+      "allocated": 126,
+      "available": 192,
+      "spare": 66
+    },
+    "secured_right": {
+      "backgroundBanks": [
+        92,
+        0
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_catch_ship": 96,
+        "sprite_banana": 4,
+        "sprite_vapor": 16,
+        "sprite_girder_right": 6
+      },
+      "allocated": 126,
+      "available": 192,
+      "spare": 66
+    },
+    "title": {
+      "backgroundBanks": [
+        128,
+        127
+      ],
+      "sprites": {
+        "player_sprite_workshop_courier": 4,
+        "sprite_cursor": 2
+      },
+      "allocated": 6,
+      "available": 192,
+      "spare": 186
+    }
+  }
+}

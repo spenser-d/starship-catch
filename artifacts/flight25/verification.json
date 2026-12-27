@@ -1,0 +1,521 @@
+{
+  "romSha256": "ce850eb1ba099749482922488392b5a0b882676f5fbc1bea2973308709c4717d",
+  "webSha256": "787c1277aae93ea9138f9d169d2dc7d6a2bd68e3c54892bc4d8238bd44b0d300",
+  "hardwareTested": false,
+  "method": "PyBoy. Frames and button held from boot. Named screens matched both exports.",
+  "captures": {
+    "title": {
+      "run": "help",
+      "frame": 120,
+      "phase": 0
+    },
+    "steer": {
+      "run": "help",
+      "frame": 167,
+      "panel": 1
+    },
+    "burn-help": {
+      "run": "help",
+      "frame": 202,
+      "panel": 2
+    },
+    "catch-help": {
+      "run": "help",
+      "frame": 277,
+      "panel": 3
+    },
+    "paused": {
+      "run": "miss",
+      "frame": 794,
+      "panel": 4
+    },
+    "pause-retry": {
+      "run": "miss",
+      "frame": 834,
+      "panel": 4,
+      "y": 3037
+    },
+    "miss": {
+      "run": "miss",
+      "frame": 1454,
+      "panel": 6,
+      "streak": 0
+    },
+    "tower-save": {
+      "run": "normal-guidance",
+      "frame": 1148,
+      "panel": 6,
+      "reason": 2,
+      "score": 0,
+      "streak": 0,
+      "arms": 24
+    },
+    "ease": {
+      "run": "hard-guidance",
+      "frame": 1128,
+      "phase": 2
+    },
+    "overburn": {
+      "run": "hard-guidance",
+      "frame": 1808,
+      "panel": 6,
+      "reason": 2,
+      "fuel": 0,
+      "temp2": 1
+    },
+    "approach": {
+      "run": "hard",
+      "frame": 1018,
+      "altitude": 54
+    },
+    "contact": {
+      "run": "hard",
+      "frame": 1151,
+      "score": 1000
+    },
+    "secured": {
+      "run": "hard",
+      "frame": 1243,
+      "score": 1000
+    },
+    "perfect": {
+      "run": "hard",
+      "frame": 1384,
+      "score": 1000
+    },
+    "perfect-ready": {
+      "run": "hard",
+      "frame": 1499,
+      "score": 1000
+    },
+    "results": {
+      "run": "hard",
+      "frame": 1554,
+      "panel": 12,
+      "streak": 1,
+      "tower_side": 1
+    },
+    "catch": {
+      "run": "hard",
+      "frame": 2411,
+      "panel": 10,
+      "score": 880
+    },
+    "streak": {
+      "run": "hard",
+      "frame": 2450,
+      "panel": 12,
+      "streak": 2,
+      "best_hard": 1000
+    },
+    "options": {
+      "run": "hard",
+      "frame": 2495,
+      "panel": 5,
+      "streak": 2
+    },
+    "retry": {
+      "run": "hard",
+      "frame": 2578,
+      "panel": 5
+    },
+    "burn": {
+      "run": "normal",
+      "frame": 1054
+    }
+  },
+  "inputs": {
+    "help": [
+      [
+        120,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        40,
+        ""
+      ],
+      [
+        10,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "left"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "right"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        80,
+        ""
+      ]
+    ],
+    "miss": [
+      [
+        120,
+        ""
+      ],
+      [
+        7,
+        "start"
+      ],
+      [
+        620,
+        ""
+      ],
+      [
+        7,
+        "start"
+      ],
+      [
+        40,
+        ""
+      ],
+      [
+        40,
+        "down"
+      ],
+      [
+        8,
+        ""
+      ],
+      [
+        7,
+        "up"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        60,
+        ""
+      ],
+      [
+        520,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        80,
+        ""
+      ],
+      [
+        530,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        85,
+        ""
+      ]
+    ],
+    "normal-guidance": [
+      [
+        150,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        443,
+        ""
+      ],
+      [
+        107,
+        "right"
+      ],
+      [
+        440,
+        ""
+      ]
+    ],
+    "hard-guidance": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        442,
+        ""
+      ],
+      [
+        107,
+        "right"
+      ],
+      [
+        291,
+        ""
+      ],
+      [
+        110,
+        "a"
+      ],
+      [
+        680,
+        "a"
+      ]
+    ],
+    "hard": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        442,
+        ""
+      ],
+      [
+        107,
+        "right"
+      ],
+      [
+        291,
+        ""
+      ],
+      [
+        10,
+        ""
+      ],
+      [
+        123,
+        "a"
+      ],
+      [
+        92,
+        "a"
+      ],
+      [
+        141,
+        "a"
+      ],
+      [
+        115,
+        "a"
+      ],
+      [
+        8,
+        ""
+      ],
+      [
+        47,
+        "a"
+      ],
+      [
+        10,
+        ""
+      ],
+      [
+        14,
+        "a"
+      ],
+      [
+        73,
+        ""
+      ],
+      [
+        107,
+        "left"
+      ],
+      [
+        273,
+        ""
+      ],
+      [
+        120,
+        "a"
+      ],
+      [
+        260,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        32,
+        ""
+      ],
+      [
+        45,
+        "b"
+      ],
+      [
+        8,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "down"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        90,
+        ""
+      ]
+    ],
+    "normal": [
+      [
+        150,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        443,
+        ""
+      ],
+      [
+        107,
+        "right"
+      ],
+      [
+        301,
+        ""
+      ],
+      [
+        45,
+        "a"
+      ],
+      [
+        66,
+        "a"
+      ],
+      [
+        318,
+        ""
+      ],
+      [
+        16,
+        ""
+      ],
+      [
+        8,
+        "a"
+      ],
+      [
+        30,
+        ""
+      ],
+      [
+        7,
+        "b"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "up"
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        90,
+        ""
+      ]
+    ]
+  }
+}

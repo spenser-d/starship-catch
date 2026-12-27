@@ -1,0 +1,38 @@
+{
+  "controls": "fueled side jets/braking, correct exhaust direction, shared/final/empty fuel, steering, bounds and edge escape passed",
+  "propulsion": {
+    "clock_phase_invariance": 24,
+    "held_and_tapped": [
+      6,
+      724,
+      167,
+      128,
+      8,
+      736,
+      177,
+      96
+    ],
+    "engine_reduction_and_recovery": "passed",
+    "mass_response": "passed",
+    "final_partial_burn": "passed",
+    "hover_updates_from_20t": 330
+  },
+  "catch_span": "Five distinct catches52/57/62/67/72px in both modes, score1000 and x retained; tower strike still fails",
+  "catch_regressions": "auto early-closure and hover reset fixed; rough Normal600; same Hard impact fails; off-target still fails",
+  "normal": {
+    "frames": 548,
+    "score": 1000,
+    "fuel": 78
+  },
+  "hard": {
+    "frames": 548,
+    "score": 1000,
+    "fuel": 78
+  },
+  "banana": {
+    "frames": 120,
+    "terminal_phase": 3,
+    "dynamic_catch_peak_objects": 10
+  },
+  "varied_state_parity": 2000
+}

@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "8c610638-3a96-5c8b-a837-34fde3b2365b",
+  "name": "Arrest",
+  "symbol": "sound_arrest",
+  "filename": "arrest.vgm",
+  "type": "vgm"
+}

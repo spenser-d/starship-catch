@@ -1,0 +1,229 @@
+{
+  "romSha256": "3cca5fa3419c13381c25115826da6f626e294322bcde161dde34acc13e4ea200",
+  "webSha256": "f3f19a7a7bd1f882c5b78d3f01de260bbd3af52e408aed19424aebff39898b54",
+  "hardwareTested": false,
+  "method": "PyBoy 2.7.0 from boot. Pairs are frames and held button. Side is randomized by launch timing.",
+  "normal": {
+    "inputs": [
+      [
+        120,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        451,
+        ""
+      ],
+      [
+        121,
+        "right"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ],
+      [
+        425,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        48,
+        ""
+      ]
+    ],
+    "score": 100,
+    "down": 7,
+    "side": 0,
+    "streak": 1
+  },
+  "normalRough": {
+    "inputs": [
+      [
+        120,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        451,
+        ""
+      ],
+      [
+        121,
+        "right"
+      ],
+      [
+        775,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        60,
+        ""
+      ]
+    ],
+    "score": 60,
+    "down": 60,
+    "side": 0
+  },
+  "hard": {
+    "inputs": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        450,
+        ""
+      ],
+      [
+        121,
+        "right"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ],
+      [
+        425,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        48,
+        ""
+      ],
+      [
+        6,
+        "a"
+      ],
+      [
+        55,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        80,
+        ""
+      ],
+      [
+        121,
+        "left"
+      ],
+      [
+        310,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ],
+      [
+        425,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        48,
+        ""
+      ]
+    ],
+    "first": {
+      "score": 100,
+      "down": 7,
+      "side": 0
+    },
+    "second": {
+      "score": 88,
+      "down": 18,
+      "side": 0,
+      "streak": 2
+    },
+    "frame": 2953,
+    "identicalFinalScreenBothExports": true
+  },
+  "clip": {
+    "file": "daylight.mp4",
+    "frames": [
+      755,
+      1727
+    ],
+    "fps": 60,
+    "scale": 6,
+    "reportHoldSeconds": 1.5,
+    "source": "Hard ROM replay, native stereo, DC filtering and gain"
+  },
+  "checks": [
+    "both towers in daylight",
+    "mast removed from approach and confirmation",
+    "full-width normal and perfect confirmation panels",
+    "compiled tile allocation",
+    "native HUD and audio tests",
+    "2000 varied parity states"
+  ]
+}

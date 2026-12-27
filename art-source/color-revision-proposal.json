@@ -1,0 +1,351 @@
+{
+  "status": "Implemented in tools/color_config.py and native source PNG generation. Palette-resource and tile-attribute integration belongs to the main assembler; no .gbsres, project settings or plugin changes were made by the art lane.",
+  "references_inspected": [
+    "starship-catch-art-v2/references/revised-art-direction.png",
+    "starship-catch-art-v2/references/ship-design.png",
+    "starship-catch/art-source/previews/art-board.png"
+  ],
+  "diagnosis": "All background tileColors are empty and all seven ordinary palette slots use one gray coast palette. Scene hue separation in the reference is therefore absent. Current ship midtone is also much darker than the silver reference.",
+  "color_encoding": "All listed RRGGBB colors are exact expanded RGB555 values: channel=(v5<<3)|(v5>>2). Color correction remains default; inspect real ROM frames after implementing.",
+  "palette_resource_colors": {
+    "sky_and_tower": [
+      "F7F7FF",
+      "7BBDEF",
+      "5A738C",
+      "102139"
+    ],
+    "ocean": [
+      "D6F7FF",
+      "7BBDEF",
+      "397BA5",
+      "183952"
+    ],
+    "marsh": [
+      "FFF7DE",
+      "94BD7B",
+      "63844A",
+      "294A39"
+    ],
+    "baked_steel_on_sky": [
+      "FFFFEF",
+      "B5C6DE",
+      "7BBDEF",
+      "182139"
+    ],
+    "baked_plume_on_sky": [
+      "FFFFF7",
+      "D69CFF",
+      "7BBDEF",
+      "FF9C52"
+    ],
+    "baked_plume_on_ocean": [
+      "FFFFF7",
+      "D69CFF",
+      "397BA5",
+      "FF9C52"
+    ],
+    "coastal_transition": [
+      "D6F7FF",
+      "7BBDEF",
+      "397BA5",
+      "294A39"
+    ],
+    "ui": [
+      "FFF7DE",
+      "BDD6EF",
+      "526B8C",
+      "102139"
+    ],
+    "sprite_steel": [
+      "FFFFEF",
+      "B5C6DE",
+      "B5C6DE",
+      "182139"
+    ],
+    "sprite_exhaust": [
+      "FFFFF7",
+      "D69CFF",
+      "D69CFF",
+      "FF9C52"
+    ],
+    "sprite_banana": [
+      "FFFF9C",
+      "FFD629",
+      "FFD629",
+      "8C4A18"
+    ]
+  },
+  "background_slot_order": [
+    "sky_and_tower",
+    "ocean",
+    "marsh",
+    "baked_steel_on_sky",
+    "baked_plume_on_sky",
+    "baked_plume_on_ocean",
+    "coastal_transition",
+    "ui"
+  ],
+  "sprite_slot_order": [
+    "sprite_steel",
+    "sprite_exhaust",
+    "sprite_banana",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel"
+  ],
+  "sprite_palette_warning": "GB Studio getSpritePalette emits [p0,p0,p1,p3], so source light/mid/dark use resource p0,p1,p3. Do not duplicate light into p1.",
+  "pixel_source_indices": {
+    "SRC3_E0F8CF": 0,
+    "SRC2_86C06C": 1,
+    "SRC1_306850": 2,
+    "SRC0_071821": 3
+  },
+  "tile_region_policy": "Coordinates are8x8 tiles. Fill slot0, then apply listed rectangles in order; later entries override earlier ones. Preserve all geometry and all protected UI cells. Verify exact tileColors encoding with current native tool/schema.",
+  "background_regions": {
+    "flight": {
+      "base_slot": 0,
+      "regions": [
+        {
+          "slot": 1,
+          "x": 0,
+          "y": 43,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 6,
+          "x": 0,
+          "y": 45,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "slot": 2,
+          "x": 0,
+          "y": 46,
+          "width": 20,
+          "height": 2
+        }
+      ]
+    },
+    "secured": {
+      "base_slot": 0,
+      "regions": [
+        {
+          "slot": 1,
+          "x": 0,
+          "y": 43,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 6,
+          "x": 0,
+          "y": 45,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "slot": 2,
+          "x": 0,
+          "y": 46,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 3,
+          "x": 9,
+          "y": 34,
+          "width": 2,
+          "height": 6
+        }
+      ],
+      "requires_source_reindex": "baked steel mask"
+    },
+    "intro_tower": {
+      "base_slot": 0,
+      "regions": [
+        {
+          "slot": 1,
+          "x": 0,
+          "y": 13,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 6,
+          "x": 0,
+          "y": 15,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "slot": 2,
+          "x": 0,
+          "y": 16,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 7,
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 7,
+          "x": 0,
+          "y": 17,
+          "width": 20,
+          "height": 1
+        }
+      ]
+    },
+    "intro_ship": {
+      "base_slot": 0,
+      "regions": [
+        {
+          "slot": 6,
+          "x": 0,
+          "y": 15,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "slot": 1,
+          "x": 0,
+          "y": 16,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "slot": 3,
+          "x": 8,
+          "y": 2,
+          "width": 4,
+          "height": 12
+        },
+        {
+          "slot": 7,
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 7,
+          "x": 0,
+          "y": 17,
+          "width": 20,
+          "height": 1
+        }
+      ],
+      "requires_source_reindex": "baked steel mask"
+    },
+    "title": {
+      "base_slot": 0,
+      "regions": [
+        {
+          "slot": 1,
+          "x": 0,
+          "y": 13,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 6,
+          "x": 0,
+          "y": 15,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "slot": 2,
+          "x": 0,
+          "y": 16,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "slot": 3,
+          "x": 12,
+          "y": 5,
+          "width": 2,
+          "height": 7
+        },
+        {
+          "slot": 4,
+          "x": 12,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "slot": 5,
+          "x": 12,
+          "y": 13,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "slot": 7,
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 4
+        },
+        {
+          "slot": 7,
+          "x": 0,
+          "y": 16,
+          "width": 20,
+          "height": 2
+        }
+      ],
+      "requires_source_reindex": "baked steel mask and baked plume mask"
+    }
+  },
+  "source_reindex_required_for_baked_objects": {
+    "problem": "Sky pixels and ship midtone currently both use SRC2/index1. Palette assignment alone would turn sky within ship-containing tiles gray and create visible rectangles. Preserve silhouettes and positions, but remap only sky/background pixels in those tiles from SRC2/index1 to SRC1/index2.",
+    "secured": {
+      "ship_origin": [
+        72,
+        272
+      ],
+      "ship_scale": 1,
+      "mask": "Union of exact opaque upright ship, closed rear arm and closed front-arm pixels in tile region(9,34,2,6); only outside that union remap SRC2 toSRC1."
+    },
+    "intro_ship": {
+      "ship_origin": [
+        64,
+        16
+      ],
+      "ship_scale": 2,
+      "mask": "Exact opaque lean-left ship drawing at2x. Only outside its mask within region(8,2,4,12) remapSRC2 toSRC1."
+    },
+    "title": {
+      "ship_origin": [
+        96,
+        45
+      ],
+      "ship_scale": 1,
+      "plume_origin": [
+        96,
+        91
+      ],
+      "mask": "Use opaque upright ship and flame masks. Remap only outside sprite masks in assigned object regions; source1 ocean is already index2.",
+      "mixed_tile_caveat": "Tile row11 contains both ship bottom and first plume rows. Four-color hardware cannot retain navy hull outline, orange flame, lavender flame, white highlights AND blue sky in this shared tile. Keep row11 on baked_steel_on_sky; first5 plume rows use navy base/steel midtone. No geometry change needed. Flame becomes full orange/lavender from row12."
+    }
+  },
+  "quick_safe_first_pass": "Apply sky/ocean/marsh/transition/UI regions and sprite palettes first. Leave baked object regions at slot0 until their sky-mask reindex is implemented; this avoids gray tile boxes. Prefer full second pass before visual acceptance.",
+  "visual_acceptance": [
+    "Sky reads clearly blue; ocean darker blue; ground green; ship bright silver with dark readable silhouette.",
+    "Exhaust visibly alternates white/lavender with orange engine base; banana particles visibly yellow.",
+    "No8x8 color rectangles around baked intro/title/secured ships.",
+    "Tower lattice and catch lugs retain contrast; HUD remains readable.",
+    "Palette changes preserve identical source geometry, actor anchors, collision bounds and native motion."
+  ]
+}

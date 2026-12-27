@@ -1,0 +1,572 @@
+{
+  "romSha256": "0d8687e4602c2e83d9bee254ab1bd3ac95b0f61b6cc788d5cdad89c3569888c9",
+  "webSha256": "f78eeeb43edf808a66108e7f7fd1dc6c8084e9f5a4516584a5f076dd1d48bd44",
+  "hardwareTested": false,
+  "method": "ModRetro source debugger for game state and sampled OAM. PyBoy screenshot replays at 160 by 144. Pairs give elapsed frames and held buttons starting at boot.",
+  "images": {
+    "burn": 1073,
+    "contact": 1201,
+    "flare": 1215,
+    "secured": 1300,
+    "wide": 1424,
+    "perfect": 1500
+  },
+  "normal": {
+    "contact": {
+      "phase": 3,
+      "timer": 48,
+      "tower_side": 0,
+      "mode": 0,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "altitude": 0,
+      "tick": 20,
+      "arms": 24,
+      "fuel": 78,
+      "score": 1000,
+      "reason": 0,
+      "input_latch": 0
+    },
+    "frame": 1198,
+    "afterContact": [
+      [
+        425,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        48,
+        ""
+      ],
+      [
+        6,
+        "a"
+      ],
+      [
+        55,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        80,
+        ""
+      ]
+    ],
+    "inputs": [
+      [
+        120,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        451,
+        ""
+      ],
+      [
+        121,
+        "left"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ]
+    ]
+  },
+  "hard": {
+    "contact": {
+      "phase": 3,
+      "timer": 48,
+      "tower_side": 1,
+      "mode": 1,
+      "x": 964,
+      "y": 7424,
+      "vx": 0,
+      "vy": 2,
+      "altitude": 0,
+      "tick": 20,
+      "arms": 24,
+      "fuel": 78,
+      "score": 1000,
+      "reason": 0,
+      "input_latch": 0
+    },
+    "frame": 1247,
+    "inputs": [
+      [
+        150,
+        ""
+      ],
+      [
+        6,
+        "down"
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        450,
+        ""
+      ],
+      [
+        121,
+        "right"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ]
+    ]
+  },
+  "oamSamples": {
+    "normal": {
+      "frame": 1198,
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    "flare": {
+      "frame": 1215,
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    "vent": {
+      "frame": 1300,
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    "bananas": {
+      "frame": 1474,
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "hard": {
+      "frame": 1247,
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    "right": {
+      "frame": 1340,
+      "peakObjects": 10,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    "steer": {
+      "frame": 614,
+      "peakObjects": 5,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "burning": {
+      "frame": 1073,
+      "peakObjects": 9,
+      "hardwareLimit": 10,
+      "overLimitScanlines": 0,
+      "peakScanlines": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  },
+  "additionalTests": {
+    "heldA": "Holding A for 425 frames past contact kept the results gate closed. Release for 8, press for 8, release for 48 to reach the score breakdown.",
+    "retry": {
+      "phase": 2,
+      "timer": 0,
+      "tower_side": 0,
+      "mode": 0,
+      "x": 1792,
+      "y": 944,
+      "vx": 0,
+      "vy": 10,
+      "altitude": 405,
+      "tick": 10,
+      "arms": 0,
+      "fuel": 180,
+      "score": 0,
+      "reason": 0,
+      "input_latch": 0
+    },
+    "coast": {
+      "inputs": [
+        [
+          120,
+          ""
+        ],
+        [
+          8,
+          "start"
+        ],
+        [
+          451,
+          ""
+        ],
+        [
+          101,
+          "left"
+        ],
+        [
+          860,
+          ""
+        ]
+      ],
+      "state": {
+        "phase": 3,
+        "timer": 64,
+        "tower_side": 0,
+        "mode": 0,
+        "x": 1108,
+        "y": 7424,
+        "vx": 0,
+        "vy": 16,
+        "altitude": 0,
+        "tick": 20,
+        "arms": 24,
+        "fuel": 171,
+        "score": 600,
+        "reason": 0,
+        "input_latch": 0
+      }
+    },
+    "miss": {
+      "inputs": [
+        [
+          120,
+          ""
+        ],
+        [
+          8,
+          "start"
+        ],
+        [
+          1100,
+          ""
+        ]
+      ],
+      "state": {
+        "phase": 5,
+        "timer": 48,
+        "tower_side": 0,
+        "mode": 0,
+        "x": 1792,
+        "y": 7437,
+        "vx": 0,
+        "vy": 16,
+        "altitude": 0,
+        "tick": 20,
+        "arms": 0,
+        "fuel": 180,
+        "score": 0,
+        "reason": 3,
+        "input_latch": 0
+      }
+    },
+    "rightCoast": {
+      "inputs": [
+        [
+          150,
+          ""
+        ],
+        [
+          6,
+          "down"
+        ],
+        [
+          14,
+          ""
+        ],
+        [
+          6,
+          "up"
+        ],
+        [
+          14,
+          ""
+        ],
+        [
+          8,
+          "start"
+        ],
+        [
+          451,
+          ""
+        ],
+        [
+          101,
+          "right"
+        ],
+        [
+          571,
+          ""
+        ]
+      ],
+      "state": {
+        "phase": 3,
+        "timer": 64,
+        "tower_side": 1,
+        "mode": 0,
+        "x": 1108,
+        "y": 7424,
+        "vx": 0,
+        "vy": 16,
+        "altitude": 0,
+        "tick": 20,
+        "arms": 24,
+        "fuel": 171,
+        "score": 600,
+        "reason": 0,
+        "input_latch": 0
+      }
+    },
+    "siteContinuity": "Comparing frames 1239 and 1377 on Normal, and 1288 and 1420 on Hard, with a 16-pixel camera shift. All 160 by 104 overlapping pixels match except the 200 moving mist pixels on each side.",
+    "descent": "The hull stayed connected across frames 161–283 and 312–527 on Normal and the same ranges 49 frames later on Hard. Entry used 13 poses from 45 degrees to upright.",
+    "steering": {
+      "clip": "steering.gif",
+      "inputs": [
+        [
+          120,
+          ""
+        ],
+        [
+          8,
+          "start"
+        ],
+        [
+          451,
+          ""
+        ],
+        [
+          75,
+          "left"
+        ],
+        [
+          100,
+          "right"
+        ],
+        [
+          12,
+          ""
+        ],
+        [
+          4,
+          "left"
+        ],
+        [
+          4,
+          "right"
+        ],
+        [
+          5,
+          "left"
+        ],
+        [
+          5,
+          "right"
+        ],
+        [
+          12,
+          ""
+        ],
+        [
+          33,
+          "left a"
+        ],
+        [
+          33,
+          "right a"
+        ],
+        [
+          25,
+          ""
+        ]
+      ],
+      "result": "The eight-pixel hull core stayed unchanged on all 318 frames from 570 to 887. Maximum horizontal displacement between successive frames was one pixel. The web export matched the cartridge replay."
+    },
+    "gimbal": "Native host tests cover both tower sides, counter-thrust and all three powered engine counts. Twelve updates of steering under thrust gave 4 lateral speed units above the final approach and 2 within the last 32 pixels. Releasing the D-pad retained full braking power."
+  },
+  "comparison": "Web and cartridge captures matched on both runs for frames 1 through 755 and from frame 1031 through retry. The frame 120 title matches the prior title capture.",
+  "replay": {
+    "file": "perfect-catch.mp4",
+    "sha256": "2f39262f98b509c6ec540e71d8278b3ec1fdb902a418e5d76c4c7acfcb5b2af7",
+    "frames": [
+      69,
+      1746
+    ],
+    "inputs": [
+      [
+        120,
+        ""
+      ],
+      [
+        8,
+        "start"
+      ],
+      [
+        451,
+        ""
+      ],
+      [
+        121,
+        "left"
+      ],
+      [
+        331,
+        ""
+      ],
+      [
+        139,
+        "a"
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        13,
+        "a"
+      ],
+      [
+        425,
+        ""
+      ],
+      [
+        7,
+        "a"
+      ],
+      [
+        116,
+        ""
+      ]
+    ],
+    "source": "PyBoy CGB with audio, scaled 6x nearest neighbor. Stereo audio resampled to match the native frame clock, high-pass filtered for DC offset and faded at the end."
+  }
+}

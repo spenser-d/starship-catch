@@ -1,0 +1,44 @@
+# Generated builds, except the current playable ROM and browser export.
+/build/*
+!/build/rom/
+/build/rom/*
+!/build/rom/starship-catch.gb
+!/build/web/
+/build/web/.codex-web-build.json
+
+# Local play, recording caches, and backups.
+/save-states/
+/artifacts/playtests/
+/artifacts/recording-archives/
+/artifacts/.recording-access/
+/artifacts/backups/
+
+# Machine-local files.
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Local credentials and private build output
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.keystore
+*.jks
+id_rsa
+id_ecdsa
+id_ed25519
+credentials.json
+.netrc
+.pypirc
+.next/

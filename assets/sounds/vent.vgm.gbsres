@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "86ed4c88-ca1b-5719-90d2-42c9230bbdf8",
+  "name": "Vent",
+  "symbol": "sound_vent",
+  "filename": "vent.vgm",
+  "type": "vgm"
+}

@@ -1,0 +1,169 @@
+{
+  "_resourceType": "sprite",
+  "id": "376a3025-d273-5a13-89ff-085d87e54765",
+  "name": "Banana",
+  "symbol": "sprite_banana",
+  "states": [
+    {
+      "id": "08085c7c-0695-5a6b-a5ee-c0dac97b1bc7",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "2ba38884-8903-57c7-8f70-99368feb183c",
+          "frames": [
+            {
+              "id": "515c8070-95b7-5163-95c2-380a251e552e",
+              "tiles": [
+                {
+                  "id": "7224dbd0-9da0-5938-a84a-470f77fe695a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "30c7df88-ac00-5d02-b17a-172c75d681b7",
+              "tiles": [
+                {
+                  "id": "7bf6abdc-fabb-5611-b762-09afd29c8252",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "c8447433-1bd4-51f4-b496-df15769f1627",
+              "tiles": [
+                {
+                  "id": "8b79db1e-269a-595f-a7a8-38bc7bb383a5",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "87f12590-dbd7-5106-864b-c11eb44df988",
+              "tiles": [
+                {
+                  "id": "b85414dd-9aeb-5dcd-ae19-4a05aeb9cfd7",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1b354328-b2d5-5b70-ad80-d0994e14547a",
+          "frames": [
+            {
+              "id": "7b52d9e4-980d-5be2-8b12-f3e25db73877",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b6fee109-d397-5ea0-b6bd-20ad6ab23c68",
+          "frames": [
+            {
+              "id": "7e85cbca-d6d1-53f5-800a-75f9b5966709",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6458438a-e9c1-5e15-b98e-a3766d39c09c",
+          "frames": [
+            {
+              "id": "f89aceb9-4f2d-5a5c-a3f1-49194b35cf6f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "53cac0a5-ad7b-5704-981b-a4af4547db24",
+          "frames": [
+            {
+              "id": "c708d882-2a8c-5777-8442-c8cce05732a3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ac0ea2c-9af3-5a5c-99b6-142afc8c3b71",
+          "frames": [
+            {
+              "id": "6250ae58-10ec-58e1-a6d2-0e9489915e3e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b063fcda-c1f7-537b-95d4-c58aecd6c8d1",
+          "frames": [
+            {
+              "id": "93b20b84-89af-5ddc-a424-3e54bea8e113",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12e1ddc6-0c39-536c-99bc-493c602c73a9",
+          "frames": [
+            {
+              "id": "991a3982-0c52-54b9-844c-df0829dac668",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": -8,
+  "canvasWidth": 8,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 8,
+  "boundsHeight": 8,
+  "animSpeed": 255,
+  "filename": "bananas.png",
+  "width": 32,
+  "height": 8
+}

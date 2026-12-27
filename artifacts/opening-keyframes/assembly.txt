@@ -1,0 +1,2 @@
+HUD: 63 native tiles, bold5x7 type, green/amber meters
+Assembled native project full

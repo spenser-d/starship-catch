@@ -1,0 +1,614 @@
+{
+  "provenance": "Native authored source art; not a gameplay capture.",
+  "palette_resource_colors": {
+    "sky_and_tower": [
+      "D6E7E7",
+      "425A73",
+      "A5BDD6",
+      "101831"
+    ],
+    "ocean": [
+      "DEE7DE",
+      "94AD9C",
+      "7394A5",
+      "4A6B63"
+    ],
+    "marsh": [
+      "D6E7E7",
+      "94AD94",
+      "638473",
+      "395A5A"
+    ],
+    "baked_steel_on_sky": [
+      "FFFFEF",
+      "B5C6DE",
+      "7BBDEF",
+      "182139"
+    ],
+    "baked_plume_on_sky": [
+      "FFFFF7",
+      "D69CFF",
+      "7BBDEF",
+      "FF9C52"
+    ],
+    "baked_plume_on_ocean": [
+      "FFFFF7",
+      "D69CFF",
+      "397BA5",
+      "FF9C52"
+    ],
+    "coastal_transition": [
+      "D6F7FF",
+      "7BBDEF",
+      "397BA5",
+      "294A39"
+    ],
+    "ui": [
+      "F7F7FF",
+      "FFD629",
+      "7BDEFF",
+      "081018"
+    ],
+    "sprite_steel": [
+      "FFF7D6",
+      "8CB5D6",
+      "8CB5D6",
+      "10294A"
+    ],
+    "sprite_exhaust": [
+      "FFF7EF",
+      "D6B5FF",
+      "D6B5FF",
+      "FFAD63"
+    ],
+    "sprite_banana": [
+      "FFFF9C",
+      "FFD629",
+      "FFD629",
+      "8C4A18"
+    ],
+    "upper_atmosphere": [
+      "7BDEFF",
+      "294A63",
+      "5A738C",
+      "102139"
+    ],
+    "middle_atmosphere": [
+      "D6F7FF",
+      "397BA5",
+      "5A738C",
+      "102139"
+    ],
+    "opening_flight": [
+      "FFF7D6",
+      "ADCEE7",
+      "5A9CCE",
+      "086BA5"
+    ],
+    "clouds": [
+      "F7F7DE",
+      "CED6DE",
+      "A5BDD6",
+      "8494AD"
+    ],
+    "high_haze": [
+      "FFF7D6",
+      "ADCEE7",
+      "5A9CCE",
+      "73B5E7"
+    ],
+    "sea_truss": [
+      "D6E7E7",
+      "425A73",
+      "7394A5",
+      "101831"
+    ],
+    "orbit_steel": [
+      "F7FFF7",
+      "9CADC6",
+      "9CADC6",
+      "39527B"
+    ],
+    "flight_steel": [
+      "E7F7EF",
+      "8494AD",
+      "8494AD",
+      "101831"
+    ],
+    "flight_jet": [
+      "FFFFEF",
+      "BD8CFF",
+      "BD8CFF",
+      "FF7B21"
+    ],
+    "catch_sky": [
+      "FFFFEF",
+      "D6EFF7",
+      "73B5E7",
+      "A5D6F7"
+    ],
+    "catch_tower": [
+      "EFF7EF",
+      "526373",
+      "73B5E7",
+      "101829"
+    ],
+    "catch_steel": [
+      "FFFFEF",
+      "8CA5B5",
+      "8CA5B5",
+      "102131"
+    ],
+    "catch_shadow": [
+      "B5CEDE",
+      "31425A",
+      "31425A",
+      "081021"
+    ],
+    "catch_lights": [
+      "FFE794",
+      "637B94",
+      "73B5E7",
+      "101831"
+    ],
+    "catch_type": [
+      "FFF7D6",
+      "FFD66B",
+      "6B94AD",
+      "101831"
+    ],
+    "catch_vent": [
+      "FFFFFF",
+      "EFF7F7",
+      "EFF7F7",
+      "C6DEE7"
+    ],
+    "bay_marsh": [
+      "C6EFDE",
+      "8CAD73",
+      "428CA5",
+      "427B63"
+    ],
+    "bay_pad": [
+      "FFF7DE",
+      "9CADB5",
+      "526B7B",
+      "21314A"
+    ],
+    "bay_truss": [
+      "FFF7DE",
+      "6B8494",
+      "428CA5",
+      "081829"
+    ],
+    "steel_logo": [
+      "FFF7DE",
+      "7BDEFF",
+      "2173B5",
+      "081831"
+    ],
+    "gold_logo": [
+      "FFF7AD",
+      "FFBD31",
+      "D64A21",
+      "081831"
+    ],
+    "title_ship": [
+      "F7F7E7",
+      "94ADBD",
+      "314A6B",
+      "081831"
+    ],
+    "title_flame": [
+      "FFF7EF",
+      "D6B5FF",
+      "FFAD63",
+      "081831"
+    ],
+    "title_rim": [
+      "D6FFFF",
+      "29DEEF",
+      "107BBD",
+      "081831"
+    ],
+    "title_water": [
+      "FFF7DE",
+      "8CCEE7",
+      "187BA5",
+      "083952"
+    ],
+    "sprite_mist": [
+      "F7FFFF",
+      "BDE7F7",
+      "BDE7F7",
+      "73B5CE"
+    ],
+    "sprite_marker": [
+      "FFD629",
+      "8CB5D6",
+      "8CB5D6",
+      "10294A"
+    ]
+  },
+  "background_slots": [
+    "catch_sky",
+    "bay_marsh",
+    "bay_pad",
+    "opening_flight",
+    "catch_tower",
+    "bay_truss",
+    "high_haze",
+    "ui"
+  ],
+  "title_slots": [
+    "steel_logo",
+    "gold_logo",
+    "title_ship",
+    "title_flame",
+    "title_rim",
+    "title_water",
+    "steel_logo",
+    "ui"
+  ],
+  "sprite_slots": [
+    "sprite_steel",
+    "sprite_exhaust",
+    "sprite_banana",
+    "sprite_mist",
+    "sprite_marker",
+    "sprite_steel",
+    "sprite_steel",
+    "sprite_steel"
+  ],
+  "masked_source_reindex_counts": {},
+  "backgrounds": {
+    "flight": {
+      "size": [
+        160,
+        576
+      ],
+      "unique_tiles": 363,
+      "palette_tile_counts": {
+        "0": 482,
+        "1": 102,
+        "3": 520,
+        "4": 38,
+        "5": 18,
+        "6": 280
+      }
+    },
+    "title": {
+      "size": [
+        160,
+        144
+      ],
+      "unique_tiles": 263,
+      "palette_tile_counts": {
+        "0": 148,
+        "1": 88,
+        "2": 60,
+        "3": 4,
+        "4": 40,
+        "5": 20
+      }
+    },
+    "secured": {
+      "size": [
+        160,
+        384
+      ],
+      "unique_tiles": 93,
+      "palette_tile_counts": {
+        "0": 745,
+        "1": 107,
+        "2": 8,
+        "4": 65,
+        "5": 35
+      },
+      "palette_layout": "secured",
+      "slots": [
+        "catch_sky",
+        "catch_tower",
+        "catch_lights",
+        "catch_type",
+        "bay_marsh",
+        "bay_truss",
+        "clouds",
+        "ui"
+      ],
+      "layers": [
+        "daylight tower",
+        "rear girder",
+        "upper machinery"
+      ],
+      "runtime_layers_required": [
+        "suspended 32x96 ship at catch offset",
+        "48x16 girder",
+        "two vapor actors"
+      ],
+      "note": "No baked ship or foreground arm; legacy world_ship_target is an art reference, not a required landing point."
+    },
+    "panorama": {
+      "size": [
+        160,
+        144
+      ],
+      "unique_tiles": 184,
+      "palette_layout": "panorama",
+      "slots": [
+        "catch_sky",
+        "bay_marsh",
+        "bay_pad",
+        "opening_flight",
+        "catch_tower",
+        "bay_truss",
+        "high_haze",
+        "ui"
+      ],
+      "layers": [
+        "bay",
+        "tidal flats",
+        "tank farm",
+        "tower"
+      ],
+      "runtime_layers_required": [
+        "rear arm tip",
+        "suspended flight ship",
+        "closed front arm"
+      ]
+    }
+  },
+  "sprites": {
+    "ship": {
+      "size": [
+        80,
+        48
+      ],
+      "frame": [
+        16,
+        48
+      ],
+      "unique_tiles": 38,
+      "sparse_8x16_objects": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "object_source_y": 0,
+      "frame_count": 5,
+      "frame_names": [
+        "upright",
+        "steer-right-1",
+        "steer-right-2",
+        "steer-left-2",
+        "steer-left-1"
+      ]
+    },
+    "exhaust": {
+      "size": [
+        768,
+        32
+      ],
+      "frame": [
+        16,
+        32
+      ],
+      "unique_tiles": 165,
+      "sparse_8x16_objects": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "object_source_y": 0,
+      "frame_count": 48,
+      "frame_groups": {
+        "axial": [
+          0,
+          11
+        ],
+        "shutdown": [
+          12,
+          19
+        ],
+        "steer_right": [
+          20,
+          25
+        ],
+        "steer_left": [
+          26,
+          31
+        ],
+        "trim_right": [
+          32,
+          37
+        ],
+        "trim_left": [
+          38,
+          43
+        ],
+        "short_right": [
+          44,
+          45
+        ],
+        "short_left": [
+          46,
+          47
+        ]
+      }
+    },
+    "arms": {
+      "size": [
+        192,
+        24
+      ],
+      "frame": [
+        48,
+        24
+      ],
+      "unique_tiles": 14,
+      "sparse_8x16_objects": [
+        4,
+        4,
+        5,
+        6
+      ],
+      "object_source_y": 8,
+      "frame_names": [
+        "open",
+        "closing-1",
+        "closing-2",
+        "closed"
+      ],
+      "reach_end_pixels": [
+        26,
+        30,
+        35,
+        39
+      ],
+      "source_origin": [
+        43,
+        272
+      ],
+      "animation_note": "Front tip sweeps13pixels; bright end pads show intermediate stages. Final closed pose unchanged."
+    },
+    "rear_tip": {
+      "size": [
+        64,
+        16
+      ],
+      "frame": [
+        16,
+        16
+      ],
+      "unique_tiles": 12,
+      "sparse_8x16_objects": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "object_source_y": 0,
+      "frame_names": [
+        "open",
+        "closing-1",
+        "closing-2",
+        "closed"
+      ],
+      "full_arm_reach_end_pixels": [
+        44,
+        42,
+        40,
+        39
+      ],
+      "source_crop": [
+        32,
+        0,
+        16,
+        16
+      ],
+      "world_origin": [
+        75,
+        272
+      ],
+      "animation_note": "Rear tip sweeps inward5pixels; all fourframes now use two objects."
+    },
+    "bananas": {
+      "size": [
+        32,
+        8
+      ],
+      "frame": [
+        8,
+        8
+      ],
+      "unique_tiles": 4,
+      "sparse_8x16_objects": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "object_source_y": 0
+    }
+  },
+  "anchors": {
+    "ship_pivot": [
+      8,
+      24
+    ],
+    "ship_catch_lugs": [
+      [
+        3,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "exhaust_origin": [
+      0,
+      46
+    ],
+    "world_ship_target": [
+      72,
+      272
+    ],
+    "world_arms_origin": [
+      43,
+      272
+    ],
+    "world_rear_tip_origin": [
+      75,
+      272
+    ],
+    "world_ship_target_note": "Base art reference; live catches use the full receiving span"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "7c3ca90b-da13-59ae-a430-e398119ff905",
+  "name": "Panorama Right",
+  "symbol": "bg_panorama_right",
+  "tileColors": "00e+043+0011+043+00c+048+00c+048+00c+048+00f+045+0011+043+003+01e+053+0111+053+0111+053+0111+053+0111+053+0111+053+013+0264+",
+  "filename": "panorama_right.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

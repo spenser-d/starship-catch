@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "5b34829b-49a1-5e76-85c9-a8e1c16a53e0",
+  "name": "Panorama",
+  "symbol": "bg_panorama",
+  "tileColors": "003+043+0011+043+0011+048+00c+048+00c+048+00c+045+00f+043+00e+013+053+0111+053+0111+053+0111+053+0111+053+0111+053+01e+0264+",
+  "filename": "panorama.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

@@ -1,0 +1,619 @@
+{
+  "romSha256": "ce850eb1ba099749482922488392b5a0b882676f5fbc1bea2973308709c4717d",
+  "holds": [
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 56,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 1,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 56,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 2,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 56,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 3,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 4,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 5,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 6,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 7,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 8,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 1000,
+      "impact": 3,
+      "fuel": 80,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 9,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 1000,
+      "impact": 3,
+      "fuel": 86,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 10,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 1000,
+      "impact": 7,
+      "fuel": 89,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 11,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 1000,
+      "impact": 7,
+      "fuel": 92,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 12,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 1000,
+      "impact": 7,
+      "fuel": 95,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 13,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 960,
+      "impact": 11,
+      "fuel": 98,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 14,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 960,
+      "impact": 11,
+      "fuel": 100,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 15,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 960,
+      "impact": 11,
+      "fuel": 102,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 16,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 960,
+      "impact": 11,
+      "fuel": 104,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 17,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 960,
+      "impact": 11,
+      "fuel": 106,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 18,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 920,
+      "impact": 15,
+      "fuel": 108,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 19,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 920,
+      "impact": 15,
+      "fuel": 111,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 20,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 880,
+      "impact": 18,
+      "fuel": 114,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 21,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 880,
+      "impact": 18,
+      "fuel": 117,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 22,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 119,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 23,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 121,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 24,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 123,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 25,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 800,
+      "impact": 26,
+      "fuel": 126,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 26,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 800,
+      "impact": 26,
+      "fuel": 128,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 27,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 760,
+      "impact": 30,
+      "fuel": 130,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 28,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 760,
+      "impact": 30,
+      "fuel": 132,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 29,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 33,
+      "fuel": 135,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 30,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 33,
+      "fuel": 137,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 31,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 37,
+      "fuel": 138,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 32,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 37,
+      "fuel": 140,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 33,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 41,
+      "fuel": 142,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 34,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 41,
+      "fuel": 144,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 35,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 41,
+      "fuel": 146,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 36,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 45,
+      "fuel": 147,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 37,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 45,
+      "fuel": 148,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 38,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 45,
+      "fuel": 150,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 39,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 48,
+      "fuel": 151,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 40,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 48,
+      "fuel": 153,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 41,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 48,
+      "fuel": 154,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 42,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 156,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 43,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 157,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 44,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 158,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 45,
+      "release": null,
+      "reverseEvery": 0,
+      "score": 0,
+      "impact": 52,
+      "fuel": 159,
+      "reason": 2,
+      "gaps": []
+    }
+  ],
+  "releaseTrials": [
+    {
+      "delay": 0,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 800,
+      "impact": 26,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 1,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 2,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 3,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 4,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 5,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 840,
+      "impact": 22,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 6,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 880,
+      "impact": 18,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    },
+    {
+      "delay": 7,
+      "release": 73,
+      "reverseEvery": 0,
+      "score": 880,
+      "impact": 18,
+      "fuel": 103,
+      "reason": 0,
+      "gaps": []
+    }
+  ],
+  "steering": [
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 3,
+      "score": 0,
+      "impact": 41,
+      "fuel": 0,
+      "reason": 3,
+      "gaps": []
+    },
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 6,
+      "score": 0,
+      "impact": 48,
+      "fuel": 0,
+      "reason": 2,
+      "gaps": []
+    },
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 9,
+      "score": 0,
+      "impact": 45,
+      "fuel": 0,
+      "reason": 3,
+      "gaps": []
+    },
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 12,
+      "score": 0,
+      "impact": 48,
+      "fuel": 0,
+      "reason": 3,
+      "gaps": []
+    },
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 15,
+      "score": 0,
+      "impact": 48,
+      "fuel": 0,
+      "reason": 3,
+      "gaps": []
+    },
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 18,
+      "score": 0,
+      "impact": 48,
+      "fuel": 0,
+      "reason": 3,
+      "gaps": []
+    },
+    {
+      "delay": 0,
+      "release": null,
+      "reverseEvery": 21,
+      "score": 0,
+      "impact": 48,
+      "fuel": 0,
+      "reason": 3,
+      "gaps": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "romSha256": "ce850eb1ba099749482922488392b5a0b882676f5fbc1bea2973308709c4717d",
+  "saveSha256": "a88462b47ec5c28d1378b3d417893dca514b403c6bb8aae738f90c22408405b4",
+  "coldBoots": 3,
+  "ticksMatched": 519,
+  "score": 1000,
+  "records": {
+    "catches": 1,
+    "best": [
+      1000,
+      0
+    ],
+    "streak": 1,
+    "missions": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "code": 0,
+    "ticks": 519,
+    "unlocked": 1,
+    "mode": 0,
+    "side": 1,
+    "mission": 0
+  },
+  "replayChangedSave": false,
+  "hardwareTested": false
+}

@@ -1,0 +1,64 @@
+{
+  "hud": "mirrored alignment, speed bands, reserve and closure meters passed",
+  "sound": "panning, stage changes, music gating, cutoff and restart passed",
+  "controls": "gimbaled steering, trim and braking, correct exhaust direction, shared/final/empty fuel, steering, bounds and edge escape passed",
+  "propulsion": {
+    "clock_phase_invariance": 24,
+    "held_and_tapped": [
+      6,
+      724,
+      167,
+      128,
+      8,
+      736,
+      177,
+      96
+    ],
+    "engine_reduction_and_recovery": "passed",
+    "mass_response": "passed",
+    "final_partial_burn": "passed",
+    "hover_updates_from_20t": 330
+  },
+  "catch_span": "Five distinct catches52/57/62/67/72px in both modes, score1000 and x retained; tower strike still fails",
+  "catch_regressions": "auto early-closure and hover reset fixed; Normal45 earns 600; speed60 fails both modes; off-target still fails",
+  "hard_perfect_delays_from_alt_60": {
+    "155": [
+      16,
+      20
+    ],
+    "169": [
+      15,
+      19
+    ],
+    "180": [
+      13,
+      18
+    ]
+  },
+  "mirrored_world": {
+    "hard_updates": 546,
+    "score": 1000,
+    "fuel": 83,
+    "controls_and_gimbal_direction": "passed",
+    "five_catch_positions": "passed",
+    "tower_clearance": "passed"
+  },
+  "normal": {
+    "frames": 546,
+    "score": 1000,
+    "fuel": 83
+  },
+  "hard": {
+    "frames": 546,
+    "score": 1000,
+    "fuel": 83
+  },
+  "shutdown": "42 updates, two flare pulses only after a paid burn",
+  "settle": "Both towers, edge and center offsets, six poses, vapor fade, 64 updates",
+  "banana": {
+    "frames": 120,
+    "terminal_phase": 3,
+    "dynamic_catch_peak_objects": 10
+  },
+  "varied_state_parity": 2000
+}
